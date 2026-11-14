@@ -46,6 +46,6 @@ Every official IKARUS is **signed by AyeJayS47**. Setup checks the signature and
 
 ## Something wrong?
 
-In IKARUS: **IKARUS Settings › System › Help › Report a bug**. It writes the report for you, takes your personal details out, and shows you every word before it goes. If IKARUS won't start, use the [bug form](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml) here instead.
+In IKARUS: the dashboard › **Help** › **Report a bug** (or IKARUS Settings › System › Help). It writes the report for you, takes your personal details out, and shows you every word before it goes. If IKARUS won't start, use the [bug form](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml) here instead.
 
 *IKARUS · made by AyeJayS47 [IKARUS Software]*

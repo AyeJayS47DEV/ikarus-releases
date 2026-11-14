@@ -1,36 +1,69 @@
-<p align="center"><img src="assets/ikarus-banner.svg" alt="IKARUS" width="760"></p>
+<p align="center"><img src="assets/ikarus-banner.svg" alt="IKARUS — the quality-of-life overhaul for KDE Plasma" width="100%"></p>
 
-# IKARUS 1.9.2
+<p align="center">
+<a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="46"></a>
+<a href="INSTALL.md"><img src="assets/btn-install.svg" alt="Install guide" height="46"></a>
+<a href="CHANGELOG.md"><img src="assets/btn-changelog.svg" alt="Changelog" height="46"></a>
+</p>
+<p align="center">
+<a href="https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml"><img src="assets/btn-bug.svg" alt="Report a bug" height="38"></a>
+<a href="https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=idea.yml"><img src="assets/btn-feature.svg" alt="Request a feature" height="38"></a>
+</p>
 
-**[Download](https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest) · [Install guide](INSTALL.md) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml) · [Ask for a feature](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=idea.yml) · [Licence](LICENSE)**
+<p align="center"><b>The ultimate quality-of-life overhaul for KDE Plasma and the Steam Deck.</b><br>A Dynamic Island, a full-screen glass dashboard, IKARUS Music, the Magic Dock, a voice assistant that runs on your own PC — and one liquid-glass look across the whole desktop.</p>
 
-**The ultimate quality-of-life overhaul for KDE Plasma** — a Dynamic Island, a full-screen glass dashboard, IKARUS Music, the Magic Dock, a voice assistant that runs on your own PC, and one liquid-glass look across the whole desktop.
+<p align="center"><sub>IKARUS · made by AyeJayS47 [IKARUS Software] · All rights reserved · Closed source · <a href="LICENSE">Licence</a> · <a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest">Download</a> · <a href="https://github.com/AyeJayS47DEV/ikarus-releases/issues">Issues</a></sub></p>
 
-*IKARUS · made by AyeJayS47 [IKARUS Software]. All rights reserved. Closed source.*
+---
 
-## Download
+## Get IKARUS in 3 steps
 
-The newest signed installer is on the [Releases page](https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest): `IKARUS-Setup-Public.run` + `SHA256SUMS.txt`.
+| 1 · Download | 2 · Run Setup | 3 · Done |
+|:--|:--|:--|
+| **IKARUS-Setup-Public.run** from the [newest release](https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest) | In **Konsole**: `bash ~/Downloads/IKARUS-Setup-Public.run` | Setup asks what IKARUS may change, then a short tour shows you around |
 
-```
-bash IKARUS-Setup-Public.run
-```
+New to Linux or GitHub? The **[install guide](INSTALL.md)** goes one step at a time. IKARUS updates itself after that — one click, your settings stay.
 
-IKARUS checks for new versions by itself and updates with one click (your settings stay). New to this? The [install guide](INSTALL.md) walks you through it step by step.
+## IKARUS 2.0 Beta by the numbers
 
-## IKARUS 1.9.2 by the numbers
+<p align="center"><img src="assets/ikarus-numbers.svg" alt="IKARUS 2.0 Beta by the numbers" width="100%"></p>
 
-- **147,088** lines of code written for IKARUS
+<details><summary>The numbers as text</summary>
+
+- **191,629** lines of code written for IKARUS
+- **132** features, each with its own switch
+- **474** options, every one with Default
+- **34** modules
 - **14** UIs in one IKARUS Glass look
 - **57** UI sounds
-- **725 MB** unpacked, everything included
-- **0.29 s** for the encrypted code to start (measured)
+- **11** things IKARUS AI can do for you
+- **729 MB** unpacked, everything included
+- **0.44 s** for the encrypted code to start (measured)
 
-*Counted from IKARUS's own files when the installer was built.*
+</details>
+
+*Counted from IKARUS's own files when the installer was built — never typed by hand.*
+
+## What's new in IKARUS 2.0 — IKARUS 2.0 · Part 1
+
+The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.
+
+- Welcome to IKARUS 2.0: the first time IKARUS starts after an upgrade from any older version (1.0 or later), a full-screen IKARUS Glass welcome says which version you came from and shows everything that's new since then — the totals, how much faster it got, every version since yours with all its changes — with a key for the full What's new. It shows once and you can skip it (Esc); a fresh install still gets the intro and the Welcome tour, and a small update still gets the "updated" pop-up
+- Drag anything onto the Magic Dock: an app, a folder, a file, a web link or a Flatpak app's id, from Dolphin, Firefox or the desktop. Drop it between your apps and it goes right there (an app you already have is just moved, never added twice, and a launcher whose program is missing is turned away with the reason); drop a file on an app's icon and it opens with that app — if that app opens that kind of file. While you hover, the dock says what letting go will do
+- IKARUS Calendar: a new IKARUS app. The island card has a Calendar tab (Yesterday · Today · Tomorrow, today marked), the dashboard a Calendar page (the month, the day's agenda, Add and edit), and events can be all day or at a time, months or years ahead, repeat (daily, weekdays, weekly, monthly, the last day of the month, yearly or every few days / weeks / months / years), with a reminder, a colour and notes. Public holidays for your region, export to .ics (import is there too, off until you switch it on). Say “put dentist on the 3rd at 2” or “remind me every Monday at 9 to put the bins out”, and Automations can start when an event does
+- Make the dashboard yours: in Edit every card has a Style key — a glass tint, its scale (or pinch it / Ctrl + scroll) and a Compact look; add your own text and pictures with frames (glass, black, white, wood, polaroid, sticker); make your own tabs with their own name and icon, rename and move the built-in ones, start from the Minimal, Music, Gamer or Work presets or save your own; widgets and the Widget Store on every page; and one "What shows where" list for the small island, the island card, the dashboard and the Magic Dock
+- Liquid glass on / off: one switch in Settings › System (also in System › Modules). Off draws your theme's own colours solid everywhere — the island, the dashboard, title bars, the panel, apps, Steam, the lock screen and the desktop widgets — and switches the desktop's glass effect off, which costs less. On brings IKARUS Glass back exactly as it was. Full Black never has glass either way
+- Tap any word in the lyrics and the song jumps right to that word — on the desktop, the dashboard, IKARUS Music, the fullscreen lyrics and the island card (tapping beside the words still jumps to the start of the line)
+- Notification stacks (off until you switch them on in Settings › Notifications): several from one app pile up behind the newest on the island — tap the stack and it fans out, one row each; tap a row to open that one
+- IKARUS Music shows what every song really is: a small tag on each song and on Now playing — MP3 320, AAC 256, FLAC 24/96 and so on (point at it for the full line: bits, sample rate, channels, bitrate)
+
+Every change in every version and update: the **[changelog](CHANGELOG.md)**.
 
 ## What's in it
 
-**Island**
+130 features, each with its own switch in IKARUS Settings. Click an area to open it.
+
+<details><summary><b>Island</b> · 35</summary>
 
 - **Island** — The glass pill at the top of the screen: size, place, screen, auto-hide, pin
 - **Small island** — Clock, now playing, the lyric line, status faces, widgets, spinning vinyl
@@ -68,7 +101,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Capture on the island** — Screenshot a region / window / screen and record (hardware encoder) from the card's Now tab, then crop, draw, point and blur on an IKARUS Glass sheet
 - **Send to phone** — One tap on the card's Phone tab sends the clipboard, a link or the last screenshot. Continue moves the song or video to the phone
 
-**Dashboard**
+</details>
+<details><summary><b>Dashboard</b> · 11</summary>
 
 - **Dashboard** — The full-screen glass home: size, place, look, 3D cards, edit mode
 - **Home layouts** — Orb first, Tight bento or Big hero
@@ -82,7 +116,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **System page** — This device, batteries, storage, care, benchmark
 - **Calendar page** — The dashboard's Calendar: the month, the day's agenda, add and edit events
 
-**Music**
+</details>
+<details><summary><b>Music</b> · 8</summary>
 
 - **IKARUS Music** — Your music library, played inside the island (the dashboard's Music page)
 - **Equaliser** — A preset + 5 bands for IKARUS Music, or for every app (Spotify too)
@@ -93,7 +128,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Feel** — Analog / Smooth / Plain volume, song bars and scrolling
 - **Smart speakers** — Pebble V3: IKARUS tuning + auto-switch
 
-**Games**
+</details>
+<details><summary><b>Games</b> · 19</summary>
 
 - **Games** — Every game you own from Steam, GOG, Epic and modpacks
 - **Games shelf** — Cases on a glass shelf, the IKARUS player and its sliding door
@@ -115,7 +151,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Save backups** — Your game saves backed up after every session with Ludusavi (a free app), “Restore yesterday's save” on a game's page
 - **Shelf on your phone** — A read-only page of your shelf for a phone on your Wi-Fi, on a secret link that works only on your network. Open it from Shelf ▾ › On my phone…
 
-**IKARUS AI**
+</details>
+<details><summary><b>IKARUS AI</b> · 11</summary>
 
 - **IKARUS AI** — Lite / Plus / Online brain, private mode and the one all-off switch
 - **Wake word** — Say “IKARUS, …” to talk. It listens with a light mic check only
@@ -129,14 +166,16 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Clip that** — “IKARUS clip that” keeps the last minutes of screen + sound
 - **Easter eggs** — Self-destruct, protocol 47, the pod bay doors …
 
-**Notifications**
+</details>
+<details><summary><b>Notifications</b> · 4</summary>
 
 - **Notification pop-ups** — On the island: who, how long, private, translated, quiet
 - **Reply from the island** — Phone messages through KDE Connect, from the island or the dashboard
 - **Messages** — Every chat from your notifications in one place, answered from the dashboard
 - **Island Messages** — WhatsApp and Snapchat replies through their web apps (off by default)
 
-**Your day**
+</details>
+<details><summary><b>Your day</b> · 8</summary>
 
 - **Welcome back** — After 5+ min away: what you were doing, weather, messages
 - **Morning brief** — Each morning: weather, reminders, to-dos
@@ -147,7 +186,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Copied on your phone** — A peek when what you copied on the phone arrives here (KDE Connect's clipboard sync)
 - **Weather alerts** — Rain within the hour, storms, snow, strong wind, frost or heat show as an island peek, from the forecast it already reads
 
-**Desktop**
+</details>
+<details><summary><b>Desktop</b> · 10</summary>
 
 - **Magic Dock** — Your apps along the bottom of the screen
 - **Sticky notes** — Notes and pinned pictures on your desktop
@@ -160,7 +200,8 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Shortcuts** — Every IKARUS key, rebindable
 - **Window places** — Each set of screens keeps its own window places: back by themselves on dock / undock, or a scene puts them back
 
-**System**
+</details>
+<details><summary><b>System</b> · 24</summary>
 
 - **Lockdown** — The desktop looks normal; the first touch locks the screen and tells your phone
 - **Heat guard** — Lowers the chip's power when it's too hot
@@ -187,9 +228,20 @@ IKARUS checks for new versions by itself and updates with one click (your settin
 - **Accessibility** — Larger text, reduced transparency, high contrast, outlined text, bigger touch targets and text labels on icon keys, on every IKARUS surface
 - **IKARUS Connect** — IKARUS drives Prism, Lutris and RetroArch by name, plus share my game (Tailscale, or a router port after a yes), OBS, Obsidian, qBittorrent, Jellyfin and Immich. Only the apps this PC has show up
 
+</details>
+
+## Before you install
+
+> [!IMPORTANT]
+> - IKARUS changes your KDE Plasma desktop: its look, layout, window effects, lock screen and shortcuts. Setup asks “What may IKARUS change?” first — untick any part to keep yours exactly as it is.
+> - It is made for KDE Plasma 6 (SteamOS on a Steam Deck, or any distro). Other desktops are not supported.
+> - IKARUS AI runs on your own PC and downloads its brain and voice (about 6 GB, 12 GB for IKARUS Plus).
+> - Only builds signed by AyeJayS47 are official. Setup checks the signature and labels anything else “unofficial / modified build”. Download it only from this page.
+> - Run the installer with `bash IKARUS-Setup-Public.run` ("Open with Konsole" does nothing). Updates keep your settings.
+
 ## What it changes
 
-Setup asks first — untick a part and IKARUS leaves it exactly as it is:
+<details><summary>Setup asks first — untick a part and IKARUS leaves it exactly as it is (12 parts)</summary>
 
 - Desktop theme: colours, glass Plasma theme, window frames, icons, cursor, fonts, sounds
 - Desktop layout: panels, dock, the IKARUS clock and the wallpaper (replaces your current layout)
@@ -204,15 +256,9 @@ Setup asks first — untick a part and IKARUS leaves it exactly as it is:
 - Prism Launcher: IKARUS Glass theme
 - Gaming Mode: Decky plugins, Decky settings and the IKARUS Steam theme
 
-## Before you install
+</details>
 
-- IKARUS changes your KDE Plasma desktop: its look, layout, window effects, lock screen and shortcuts. Setup asks “What may IKARUS change?” first — untick any part to keep yours exactly as it is.
-- It is made for KDE Plasma 6 (SteamOS on a Steam Deck, or any distro). Other desktops are not supported.
-- IKARUS AI runs on your own PC and downloads its brain and voice (about 6 GB, 12 GB for IKARUS Plus).
-- Only builds signed by AyeJayS47 are official. Setup checks the signature and labels anything else “unofficial / modified build”. Download it only from this page.
-- Run the installer with `bash IKARUS-Setup-Public.run` ("Open with Konsole" does nothing). Updates keep your settings.
-
-## What's new
+<details><summary><b>Earlier versions</b></summary>
 
 **1.9.2** · Music revamp, Keys & a dock you can shape
 - IKARUS Music, revamped: four clear views — Albums, Artists (new), Songs and Collections (new) — on one IKARUS Glass switch, each with its own sort; an album now flows from one song into the next with no silence (gapless, for real); drag any song onto the island and it plays there
@@ -252,15 +298,18 @@ Setup asks first — untick a part and IKARUS leaves it exactly as it is:
 **1.2** · Pick your apps
 - Setup has its own Apps screen with a tick box for every app (21 of them), including the ones that used to install silently: Spotify, Stremio, the Proton apps, Alpaca, Mission Center…
 
-Every change in every version and update: the [changelog](CHANGELOG.md).
+</details>
 
-## Bugs and ideas
+## Bugs and feature requests
 
-IKARUS Settings › System › Help › Report a bug / Request a feature opens a ready-made [issue](https://github.com/AyeJayS47DEV/ikarus-releases/issues) — you see every word before it goes. No IKARUS yet, or it won't start? Use the [bug form](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml) here.
+**From IKARUS (easiest):** the dashboard › **Help** › **Report a bug** or **Request a feature** (or IKARUS Settings › System › Help). IKARUS fills the form in for you, takes your personal details out, and shows you every word before it goes.
+
+**From here:** the [bug form](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml) or the [feature request form](https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=idea.yml) — bugs get the **bug** label, ideas the **feature request** label.
 
 ## Licence
 
-IKARUS is proprietary software: **Copyright (c) 2026 AyeJayS47 [IKARUS Software]. All rights reserved.** It is closed source — the public build's code is encrypted and bound to its licence. You may install and use the official build under the EULA that comes with it; you may not copy, rebrand, redistribute, decompile or feed its code to AI tools. Official builds are signed by AyeJayS47.
+> [!NOTE]
+> IKARUS is proprietary software: **Copyright (c) 2026 AyeJayS47 [IKARUS Software]. All rights reserved.** It is closed source — the public build's code is encrypted and bound to its licence. You may install and use the official build under the [EULA](LICENSE) that comes with it; you may not copy, rebrand, redistribute, decompile or feed its code to AI tools. Official builds are signed by AyeJayS47.
 
 Parts from other projects keep their own licences and credits:
 
@@ -271,4 +320,4 @@ Parts from other projects keep their own licences and credits:
 - Phosphor icons (MIT)
 - Ollama, Piper, Kokoro, sherpa-onnx, onnxruntime — each under its own licence
 
-*IKARUS · made by AyeJayS47 [IKARUS Software]*
+<p align="center"><sub>IKARUS · made by AyeJayS47 [IKARUS Software]</sub></p>

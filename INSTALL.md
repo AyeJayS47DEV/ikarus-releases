@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/head-install.svg" alt="Install IKARUS" width="100%"></p>
+
 # Installing IKARUS
 
 About 15 minutes, most of it waiting. You need a PC with **KDE Plasma 6** — a **Steam Deck** (in Desktop Mode) is perfect — and an internet connection.

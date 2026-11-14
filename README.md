@@ -33,7 +33,7 @@ New to Linux or GitHub? The **[install guide](INSTALL.md)** goes one step at a t
 
 <details><summary>The numbers as text</summary>
 
-- **193,287** lines of code written for IKARUS
+- **193,333** lines of code written for IKARUS
 - **132** features, each with its own switch
 - **474** options, every one with Default
 - **34** modules
@@ -41,7 +41,7 @@ New to Linux or GitHub? The **[install guide](INSTALL.md)** goes one step at a t
 - **57** UI sounds
 - **11** things IKARUS AI can do for you
 - **578 MB** unpacked, everything included
-- **0.30 s** for the encrypted code to start (measured)
+- **0.32 s** for the encrypted code to start (measured)
 
 </details>
 

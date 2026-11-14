@@ -1,0 +1,34 @@
+name: Bug
+description: Something in IKARUS broke or looks wrong
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping! Easiest way: IKARUS Settings › System › Help › Report a bug — it fills this in for you. Never paste passwords, e-mail addresses or anything private here: issues are public."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      description: The steps, one per line (optional)
+      placeholder: "1. Open the dashboard\n2. Click …\n3. …"
+  - type: input
+    id: version
+    attributes:
+      label: IKARUS version
+      description: IKARUS Settings › System › About (for example 2.0 Beta)
+  - type: dropdown
+    id: pc
+    attributes:
+      label: Your PC
+      options:
+        - Steam Deck
+        - Another PC with KDE Plasma 6
+        - Not sure

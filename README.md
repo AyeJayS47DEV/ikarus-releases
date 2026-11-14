@@ -29,25 +29,25 @@ New to Linux or GitHub? The **[install guide](INSTALL.md)** goes one step at a t
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-<p align="center"><img src="assets/ikarus-numbers.svg" alt="IKARUS 2.0 Beta by the numbers" width="100%"></p>
+<p align="center"><img src="assets/ikarus-numbers.svg" alt="IKARUS 2.0 Beta 2 by the numbers" width="100%"></p>
 
 <details><summary>The numbers as text</summary>
 
-- **191,651** lines of code written for IKARUS
+- **193,287** lines of code written for IKARUS
 - **132** features, each with its own switch
 - **474** options, every one with Default
 - **34** modules
 - **14** UIs in one IKARUS Glass look
 - **57** UI sounds
 - **11** things IKARUS AI can do for you
-- **730 MB** unpacked, everything included
-- **0.29 s** for the encrypted code to start (measured)
+- **578 MB** unpacked, everything included
+- **0.30 s** for the encrypted code to start (measured)
 
 </details>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-## What's new in IKARUS 2.0 Beta — Part 1
+## What's new in IKARUS 2.0 Beta 2 — Part 1
 
 **The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.**
 
@@ -256,7 +256,7 @@ Open an area to see every feature in it:
 - **Cool mode** — Wallpapers rest, background work waits; by hand, on battery or when hot
 - **Freshen Steam** — Reloads Steam's hidden screens when they've grown big
 - **Liquid glass** — IKARUS Glass on every surface and app. When off, the theme's colours are solid everywhere and the desktop's glass effect is off, which is faster
-- **Updates** — New IKARUS versions from its GitHub page, every 3 h; What's new
+- **Updates** — New IKARUS versions from its GitHub page, every hour; What's new
 - **Tours** — Welcome after installing, What's new once after each update, and the Grand Tour of everything. Replay any of them from System › Help
 - **Arrival intro** — IKARUS flies out of the boot screen into the island
 - **Plugins** — Add-ons anyone can make, like Home cards, live cards and Spotlight results. Each stays off until you switch it on

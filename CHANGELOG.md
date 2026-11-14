@@ -2,81 +2,118 @@
 
 # IKARUS changelog
 
-Every IKARUS version since the very first, newest first. Each version lists its release and every update and hotfix it got after. IKARUS shows the same list in **What's new** on your PC.
+Every IKARUS version since the very first, newest first: the big things on top, everything else grouped underneath (tap a group to open it). IKARUS shows the same in **What's new** on your PC.
 
 [Download the newest](https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest) · [Install guide](INSTALL.md) · [Back to IKARUS](README.md)
 
-## IKARUS 2.0 Beta — Part 1
+## IKARUS 2.0 Beta 2 — Part 1
 
-*14 Nov 2026*
+*14 Nov 2026 · 2 updates and hotfixes since*
 
 The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.
 
-### 2.0 (release) — IKARUS 2.0 · Part 1 · 14 Nov 2026
+**The big things**
 
-**Highlights**
-
-- Welcome to IKARUS 2.0: the first time IKARUS starts after an upgrade from any older version (1.0 or later), a full-screen IKARUS Glass welcome says which version you came from and shows everything that's new since then — the totals, how much faster it got, every version since yours with all its changes — with a key for the full What's new. It shows once and you can skip it (Esc); a fresh install still gets the intro and the Welcome tour, and a small update still gets the "updated" pop-up
-- Drag anything onto the Magic Dock: an app, a folder, a file, a web link or a Flatpak app's id, from Dolphin, Firefox or the desktop. Drop it between your apps and it goes right there (an app you already have is just moved, never added twice, and a launcher whose program is missing is turned away with the reason); drop a file on an app's icon and it opens with that app — if that app opens that kind of file. While you hover, the dock says what letting go will do
-- IKARUS Calendar: a new IKARUS app. The island card has a Calendar tab (Yesterday · Today · Tomorrow, today marked), the dashboard a Calendar page (the month, the day's agenda, Add and edit), and events can be all day or at a time, months or years ahead, repeat (daily, weekdays, weekly, monthly, the last day of the month, yearly or every few days / weeks / months / years), with a reminder, a colour and notes. Public holidays for your region, export to .ics (import is there too, off until you switch it on). Say “put dentist on the 3rd at 2” or “remind me every Monday at 9 to put the bins out”, and Automations can start when an event does
-- Make the dashboard yours: in Edit every card has a Style key — a glass tint, its scale (or pinch it / Ctrl + scroll) and a Compact look; add your own text and pictures with frames (glass, black, white, wood, polaroid, sticker); make your own tabs with their own name and icon, rename and move the built-in ones, start from the Minimal, Music, Gamer or Work presets or save your own; widgets and the Widget Store on every page; and one "What shows where" list for the small island, the island card, the dashboard and the Magic Dock
-- Liquid glass on / off: one switch in Settings › System (also in System › Modules). Off draws your theme's own colours solid everywhere — the island, the dashboard, title bars, the panel, apps, Steam, the lock screen and the desktop widgets — and switches the desktop's glass effect off, which costs less. On brings IKARUS Glass back exactly as it was. Full Black never has glass either way
+- **Welcome to IKARUS 2.0** — the first time IKARUS starts after an upgrade from any older version (1.0 or later), a full-screen IKARUS Glass welcome says which version you came from and shows everything that's new since then — the totals, how much faster it got, every version since yours with all its changes — with a key for the full What's new. It shows once and you can skip it (Esc); a fresh install still gets the intro and the Welcome tour, and a small update still gets the "updated" pop-up
+- **Drag anything onto the Magic Dock** — an app, a folder, a file, a web link or a Flatpak app's id, from Dolphin, Firefox or the desktop. Drop it between your apps and it goes right there (an app you already have is just moved, never added twice, and a launcher whose program is missing is turned away with the reason); drop a file on an app's icon and it opens with that app — if that app opens that kind of file. While you hover, the dock says what letting go will do
+- **IKARUS Calendar** — a new IKARUS app. The island card has a Calendar tab (Yesterday · Today · Tomorrow, today marked), the dashboard a Calendar page (the month, the day's agenda, Add and edit), and events can be all day or at a time, months or years ahead, repeat (daily, weekdays, weekly, monthly, the last day of the month, yearly or every few days / weeks / months / years), with a reminder, a colour and notes. Public holidays for your region, export to .ics (import is there too, off until you switch it on). Say “put dentist on the 3rd at 2” or “remind me every Monday at 9 to put the bins out”, and Automations can start when an event does
+- **Make the dashboard yours** — in Edit every card has a Style key — a glass tint, its scale (or pinch it / Ctrl + scroll) and a Compact look; add your own text and pictures with frames (glass, black, white, wood, polaroid, sticker); make your own tabs with their own name and icon, rename and move the built-in ones, start from the Minimal, Music, Gamer or Work presets or save your own; widgets and the Widget Store on every page; and one "What shows where" list for the small island, the island card, the dashboard and the Magic Dock
+- **Liquid glass on / off** — one switch in Settings › System (also in System › Modules). Off draws your theme's own colours solid everywhere — the island, the dashboard, title bars, the panel, apps, Steam, the lock screen and the desktop widgets — and switches the desktop's glass effect off, which costs less. On brings IKARUS Glass back exactly as it was. Full Black never has glass either way
 - Tap any word in the lyrics and the song jumps right to that word — on the desktop, the dashboard, IKARUS Music, the fullscreen lyrics and the island card (tapping beside the words still jumps to the start of the line)
-- Notification stacks (off until you switch them on in Settings › Notifications): several from one app pile up behind the newest on the island — tap the stack and it fans out, one row each; tap a row to open that one
-- IKARUS Music shows what every song really is: a small tag on each song and on Now playing — MP3 320, AAC 256, FLAC 24/96 and so on (point at it for the full line: bits, sample rate, channels, bitrate)
-- The dashboard grows out of the island: open it from the island and the card you pressed (or the pill) pours out into the whole dashboard as one piece of glass while the island folds back into its pill — and closing, the dashboard shrinks back into the pill. It follows Settings › Island › Morphing island
-- A new boot splash: the IKARUS wing gathers from its pixels, IKARUS OS rises in letter by letter, and the ring under it now fills as your desktop starts up
-- Steam+: the IKARUS card on a game's page now shows how long it takes to beat, the best deal right now (and the lowest price ever) and your IKARUS play time across all your PCs
-- Game session summary (off until you switch it on in Settings › Games › While you play): when a game closes, one pop-up tells you how long you played, the how-many-th session today, the achievements you gained and your average fps (when MangoHud logged it) instead of just "Closed"
-- What IKARUS remembers: a new list in Settings › IKARUS AI with everything he keeps — every fact (rewrite one in your own words, or forget it), the likes waiting for your yes, and one line for each day of what you talked about (ask “what did we talk about on Monday?”). Forget everything is there too, and it all stays on this PC
-- IKARUS's own wake model (off until you switch it on in Settings › IKARUS AI › Voice): a tiny model made just for “IKARUS” listens first, so the speech engine only wakes up when it sounds like his name — about 70 % less CPU (and heat) for everything else said near the PC: chats, calls, music
-- Volume per app (off until you switch it on in Settings › System › Sound outputs): every app playing sound gets its own slider — in the dashboard's Control Centre, and under the island card's volume behind its new mixer key; tap an app's icon to mute just that app
+- **Notification stacks (off until you switch them on in Settings › Notifications)** — several from one app pile up behind the newest on the island — tap the stack and it fans out, one row each; tap a row to open that one
+- **IKARUS Music shows what every song really is** — a small tag on each song and on Now playing — MP3 320, AAC 256, FLAC 24/96 and so on (point at it for the full line: bits, sample rate, channels, bitrate)
+- **The dashboard grows out of the island** — open it from the island and the card you pressed (or the pill) pours out into the whole dashboard as one piece of glass while the island folds back into its pill — and closing, the dashboard shrinks back into the pill. It follows Settings › Island › Morphing island
+- **A new boot splash** — the IKARUS wing gathers from its pixels, IKARUS OS rises in letter by letter, and the ring under it now fills as your desktop starts up
+- **Steam+** — the IKARUS card on a game's page now shows how long it takes to beat, the best deal right now (and the lowest price ever) and your IKARUS play time across all your PCs
+- **Game session summary (off until you switch it on in Settings › Games › While you play)** — when a game closes, one pop-up tells you how long you played, the how-many-th session today, the achievements you gained and your average fps (when MangoHud logged it) instead of just "Closed"
+- **What IKARUS remembers** — a new list in Settings › IKARUS AI with everything he keeps — every fact (rewrite one in your own words, or forget it), the likes waiting for your yes, and one line for each day of what you talked about (ask “what did we talk about on Monday?”). Forget everything is there too, and it all stays on this PC
+- **IKARUS's own wake model (off until you switch it on in Settings › IKARUS AI › Voice)** — a tiny model made just for “IKARUS” listens first, so the speech engine only wakes up when it sounds like his name — about 70 % less CPU (and heat) for everything else said near the PC: chats, calls, music
+- **Volume per app (off until you switch it on in Settings › System › Sound outputs)** — every app playing sound gets its own slider — in the dashboard's Control Centre, and under the island card's volume behind its new mixer key; tap an app's icon to mute just that app
 - Capture on the island (off until you switch it on in Settings › Automations › Phone + capture): screenshot a region, a window or the screen, record the screen, a window or a region (with your mic if you like) while the island counts the time, then Stop — and mark a screenshot up with crop, pen, arrow and blur on an IKARUS Glass sheet before you save, copy or send it. Or just say “IKARUS, screenshot this window”, “record the screen”, “stop recording”
-- Continue on your phone: what's playing carries on there (a YouTube video at the same second, a Spotify song on its page) and the PC pauses — “IKARUS, continue on my phone”. And an optional “Copied on your phone” pop-up when something you copied on the phone arrives here
-- The IKARUS Store: widgets, plugins and themes in one store (Settings › Widgets). Themes come as .iktheme files — only colours, no code — and show next to the three built-in themes; anything signed by AyeJayS47 says Verified
-- Accessibility: a new page in Settings, every option off until you switch it on. Larger text (110, 125 or 150 %) grows the text in the island, its card, the dashboard, IKARUS Music, Settings and Spotlight at once; Reduce transparency makes the glass solid so nothing shows through (the light on the edges stays); High contrast gives pure white (or black) text on a denser body that reads over any wallpaper and puts a clear edge round every key — the page shows how readable your text is now and with it on; High-legibility text draws a thin outline round all text; Bigger touch targets makes every button, switch and field at least 40 px; Text labels on icon keys writes what a key does beside its icon
-- IKARUS memory 3: IKARUS's memory moved into one fast store, searched by words and by meaning together. It now finds what fits even when you don't say "my" — "what should I cook?" brings up "I'm vegetarian" — while timers, lists and other commands still get no memory mixed in. A fact you say out loud is read back first ("Shall I remember that you …, sir?") so a misheard word never becomes a fact (Settings › IKARUS AI › What IKARUS remembers › Ask before keeping, on). When something changes ("my dog is called Max" after "… Rex") the old fact is kept as history with the day it stopped being true, so "what was my dog called before?" works. Pin a fact to have it always in mind (Profile card, off until you switch it on); Tidy while idle (off) lets the AI write better day summaries and suggest preferences for your yes while the PC is locked, cool and plugged in. Your old memory is brought over by itself on the first start
-- IKARUS Brain: everything IKARUS remembers is now a folder of plain notes you can read and edit — in Obsidian (it opens with a simplified IKARUS Glass look that follows your theme: clear glass on Light Glass, dark on Dark Glass, black on Full Black) or any text editor. One note per fact, your profile, People and Places it links facts to, a note per day with what you talked about, things waiting for your yes, and a Home page that lists it all. If it isn't in the vault, IKARUS doesn't know it: change a note and IKARUS knows the new version, delete one and it's forgotten, write a new note in Facts and it becomes a fact (in your own words — "My sister is called Anna" works), move a waiting note into Facts to say yes or delete it to say no. Write your own rules for IKARUS in Rules › IKARUS Rules and he keeps them in mind for every answer. Settings › IKARUS AI › What IKARUS remembers › Brain vault (on: the notes stay on this PC in Documents › IKARUS Brain): pick the folder, Open in Obsidian, Set up Obsidian (adds the vault to Obsidian's list — your other vaults stay as they are), Rebuild memory from the vault
-- Memory tidy: misheard, out-of-date, unused and doubled facts are moved to the brain vault's Archive instead of being kept forever — never deleted: each one says when and why, a log lists them all, and moving a note back into Facts brings it back. A fact that stopped being true goes after 30 days, one never brought up after 6 months (pinned facts never), doubles are merged into the oldest, and a fact IKARUS misheard in an older version goes too. Facts that only look misheard are listed in Waiting › Archive these? for you to tick. IKARUS tidies once a day, or press Tidy memory now; both times can be changed (0 = never)
-- LocalSend, finished: send several files or whole folders, a PIN when the other side asks for one, Cancel, clear messages when something goes wrong, and sends wait their turn instead of being dropped. New: Receive with IKARUS — phones can send to IKARUS, which asks you first on the island and saves to Downloads (Settings › Routines, off until you switch it on; it stays off while the LocalSend app is open)
-- IKARUS Connect: IKARUS drives the apps it finds on your PC, by voice or typed, no AI needed — “launch” a Prism Launcher instance by name (and join a server), start Lutris and RetroArch games, “share my game” (it sees the game you're hosting and tells you the address friends on Tailscale join; for friends who aren't, it can open the port on your router for 2 hours, only after you say yes, and closes it when the game does), Tailscale's status, who's online and sending files, OBS (record, go live, save the replay, switch scenes, mute the mic), Obsidian (add to today's daily note, new notes, open your vault), qBittorrent downloads, and Jellyfin / Immich searches. Only the apps you have show up, each has its own switch in Settings › Connect, keys stay in your system keyring, and it's all off until you switch it on
-- IKARUS Online: the cloud brain is now called Online (IKARUS's three brains: Lite · Plus · Online), and it picks the right Claude for each job — a chat goes to Sonnet 5.5 (quick and natural), apps, games, code, research and long jobs go to Opus 5.5, and when your PC is too hot for the brain on this PC, Haiku 5.5 answers online instead of IKARUS going quiet. Instant commands still answer with no AI at all, and anything that needs this PC (your screen, webcam, notes, files) stays on Lite / Plus. Pick them in Settings › IKARUS AI › Brain: Talking (Sonnet 5.5, Haiku 5.5, Opus 5.5, Fable 5.2 or On this PC), Coding (Opus 5.5, Fable 5.2 or Sonnet 5.5) and When the PC is too hot (Haiku 5.5 or wait). One daily budget covers them all, each counted at its own price. IKARUS keeps nothing from Online chats — no transcripts, logs or chat files; only IKARUS's own memory keeps what matters (Claude's own privacy setting: claude.ai › Settings › Privacy)
-- "Make me a little snake game": IKARUS builds it — Opus 5.5 writes it online, IKARUS saves it in IKARUS Projects and opens it when it's ready. Without Online it tells you so plainly instead of pretending
-- Phrase routines: "IKARUS, I'm home" or "IKARUS, good night" — your own words start your own routine at once: lights on or off, a song or playlist, the volume, apps, a Connect action, and a greeting that can tell you the weather, today's calendar and what came in. Two examples come ready to edit (off until you switch them on in Settings › Automations — Bring back the presets shows them); add your own with When › I say. "IKARUS" always has to come first, so room chatter never sets one off
-- "IKARUS, wake up": switches IKARUS's AI on, gets the brain ready and greets you
-- Lights: IKARUS switches the smart lights on your home network, no cloud account needed — WiZ bulbs, Philips Hue (pair with the bridge's round button), Shelly and the lights in Home Assistant. "Turn off the bedroom lights", "dim the lights to 30 %", "make the desk lamp blue", "warm light" — the rooms and names come from the lights themselves, and IKARUS only says it's done when they answered. Settings › Connect › Lights › Find lights (IKARUS Connect on first)
+- **Continue on your phone** — what's playing carries on there (a YouTube video at the same second, a Spotify song on its page) and the PC pauses — “IKARUS, continue on my phone”. And an optional “Copied on your phone” pop-up when something you copied on the phone arrives here
+- **The IKARUS Store** — widgets, plugins and themes in one store (Settings › Widgets). Themes come as .iktheme files — only colours, no code — and show next to the three built-in themes; anything signed by AyeJayS47 says Verified
+- **Accessibility** — a new page in Settings, every option off until you switch it on. Larger text (110, 125 or 150 %) grows the text in the island, its card, the dashboard, IKARUS Music, Settings and Spotlight at once; Reduce transparency makes the glass solid so nothing shows through (the light on the edges stays); High contrast gives pure white (or black) text on a denser body that reads over any wallpaper and puts a clear edge round every key — the page shows how readable your text is now and with it on; High-legibility text draws a thin outline round all text; Bigger touch targets makes every button, switch and field at least 40 px; Text labels on icon keys writes what a key does beside its icon
+- **IKARUS memory 3** — IKARUS's memory moved into one fast store, searched by words and by meaning together. It now finds what fits even when you don't say "my" — "what should I cook?" brings up "I'm vegetarian" — while timers, lists and other commands still get no memory mixed in. A fact you say out loud is read back first ("Shall I remember that you …, sir?") so a misheard word never becomes a fact (Settings › IKARUS AI › What IKARUS remembers › Ask before keeping, on). When something changes ("my dog is called Max" after "… Rex") the old fact is kept as history with the day it stopped being true, so "what was my dog called before?" works. Pin a fact to have it always in mind (Profile card, off until you switch it on); Tidy while idle (off) lets the AI write better day summaries and suggest preferences for your yes while the PC is locked, cool and plugged in. Your old memory is brought over by itself on the first start
+- **IKARUS Brain** — everything IKARUS remembers is now a folder of plain notes you can read and edit — in Obsidian (it opens with a simplified IKARUS Glass look that follows your theme: clear glass on Light Glass, dark on Dark Glass, black on Full Black) or any text editor. One note per fact, your profile, People and Places it links facts to, a note per day with what you talked about, things waiting for your yes, and a Home page that lists it all. If it isn't in the vault, IKARUS doesn't know it: change a note and IKARUS knows the new version, delete one and it's forgotten, write a new note in Facts and it becomes a fact (in your own words — "My sister is called Anna" works), move a waiting note into Facts to say yes or delete it to say no. Write your own rules for IKARUS in Rules › IKARUS Rules and he keeps them in mind for every answer. Settings › IKARUS AI › What IKARUS remembers › Brain vault (on: the notes stay on this PC in Documents › IKARUS Brain): pick the folder, Open in Obsidian, Set up Obsidian (adds the vault to Obsidian's list — your other vaults stay as they are), Rebuild memory from the vault
+- **Memory tidy** — misheard, out-of-date, unused and doubled facts are moved to the brain vault's Archive instead of being kept forever — never deleted: each one says when and why, a log lists them all, and moving a note back into Facts brings it back. A fact that stopped being true goes after 30 days, one never brought up after 6 months (pinned facts never), doubles are merged into the oldest, and a fact IKARUS misheard in an older version goes too. Facts that only look misheard are listed in Waiting › Archive these? for you to tick. IKARUS tidies once a day, or press Tidy memory now; both times can be changed (0 = never)
+- **LocalSend, finished** — send several files or whole folders, a PIN when the other side asks for one, Cancel, clear messages when something goes wrong, and sends wait their turn instead of being dropped. New: Receive with IKARUS — phones can send to IKARUS, which asks you first on the island and saves to Downloads (Settings › Routines, off until you switch it on; it stays off while the LocalSend app is open)
+- **IKARUS Connect** — IKARUS drives the apps it finds on your PC, by voice or typed, no AI needed — “launch” a Prism Launcher instance by name (and join a server), start Lutris and RetroArch games, “share my game” (it sees the game you're hosting and tells you the address friends on Tailscale join; for friends who aren't, it can open the port on your router for 2 hours, only after you say yes, and closes it when the game does), Tailscale's status, who's online and sending files, OBS (record, go live, save the replay, switch scenes, mute the mic), Obsidian (add to today's daily note, new notes, open your vault), qBittorrent downloads, and Jellyfin / Immich searches. Only the apps you have show up, each has its own switch in Settings › Connect, keys stay in your system keyring, and it's all off until you switch it on
+- **IKARUS Online** — the cloud brain is now called Online (IKARUS's three brains: Lite · Plus · Online), and it picks the right Claude for each job — a chat goes to Sonnet 5.5 (quick and natural), apps, games, code, research and long jobs go to Opus 5.5, and when your PC is too hot for the brain on this PC, Haiku 5.5 answers online instead of IKARUS going quiet. Instant commands still answer with no AI at all, and anything that needs this PC (your screen, webcam, notes, files) stays on Lite / Plus. Pick them in Settings › IKARUS AI › Brain: Talking (Sonnet 5.5, Haiku 5.5, Opus 5.5, Fable 5.2 or On this PC), Coding (Opus 5.5, Fable 5.2 or Sonnet 5.5) and When the PC is too hot (Haiku 5.5 or wait). One daily budget covers them all, each counted at its own price. IKARUS keeps nothing from Online chats — no transcripts, logs or chat files; only IKARUS's own memory keeps what matters (Claude's own privacy setting: claude.ai › Settings › Privacy)
+- **"Make me a little snake game"** — IKARUS builds it — Opus 5.5 writes it online, IKARUS saves it in IKARUS Projects and opens it when it's ready. Without Online it tells you so plainly instead of pretending
+- **Phrase routines** — "IKARUS, I'm home" or "IKARUS, good night" — your own words start your own routine at once: lights on or off, a song or playlist, the volume, apps, a Connect action, and a greeting that can tell you the weather, today's calendar and what came in. Two examples come ready to edit (off until you switch them on in Settings › Automations — Bring back the presets shows them); add your own with When › I say. "IKARUS" always has to come first, so room chatter never sets one off
+- **"IKARUS, wake up"** — switches IKARUS's AI on, gets the brain ready and greets you
+- **Lights** — IKARUS switches the smart lights on your home network, no cloud account needed — WiZ bulbs, Philips Hue (pair with the bridge's round button), Shelly and the lights in Home Assistant. "Turn off the bedroom lights", "dim the lights to 30 %", "make the desk lamp blue", "warm light" — the rooms and names come from the lights themselves, and IKARUS only says it's done when they answered. Settings › Connect › Lights › Find lights (IKARUS Connect on first)
+- **A tidy What's new** — each version opens on its main changes as little cards with previews — tap one to read all of it — and everything else waits underneath in groups (Hotfixes, Bug fixes, Changed, More new, Tweaks, Backend changes, How much faster), one open at a time; the speed charts and IKARUS by the numbers moved to the bottom
+- **Updates found by themselves** — IKARUS looks for a new version every hour (was every 3 hours) and soon after your PC wakes or its internet comes back — never during a game or on a metered connection — and What's new opens with a live update row: up to date with a Check now key, or the new version with Update now and its progress
+- **IKARUS Brain looks like a brain** — in Obsidian it's black and blue in dark mode, with a centre, a hub for each region (Me, Rules, Facts, People, Places, Days, Waiting, Archive) in its own blue, every memory linked to its region, and topics like #weather linking memories across regions
+- **Previews in Add a card** — on every dashboard page, every card shows a live preview before you add it (the orb as a small orb; webcam, gallery and feeds as their own icon; New text and New image as they start)
 
-**New**
+<details><summary><b>Hotfixes</b> · 3</summary>
 
-- Welcome to IKARUS 2.0: the first time IKARUS starts after an upgrade from any older version (1.0 or later), a full-screen IKARUS Glass welcome says which version you came from and shows everything that's new since then — the totals, how much faster it got, every version since yours with all its changes — with a key for the full What's new. It shows once and you can skip it (Esc); a fresh install still gets the intro and the Welcome tour, and a small update still gets the "updated" pop-up
-- Drag anything onto the Magic Dock: an app, a folder, a file, a web link or a Flatpak app's id, from Dolphin, Firefox or the desktop. Drop it between your apps and it goes right there (an app you already have is just moved, never added twice, and a launcher whose program is missing is turned away with the reason); drop a file on an app's icon and it opens with that app — if that app opens that kind of file. While you hover, the dock says what letting go will do
-- IKARUS Calendar: a new IKARUS app. The island card has a Calendar tab (Yesterday · Today · Tomorrow, today marked), the dashboard a Calendar page (the month, the day's agenda, Add and edit), and events can be all day or at a time, months or years ahead, repeat (daily, weekdays, weekly, monthly, the last day of the month, yearly or every few days / weeks / months / years), with a reminder, a colour and notes. Public holidays for your region, export to .ics (import is there too, off until you switch it on). Say “put dentist on the 3rd at 2” or “remind me every Monday at 9 to put the bins out”, and Automations can start when an event does
-- Make the dashboard yours: in Edit every card has a Style key — a glass tint, its scale (or pinch it / Ctrl + scroll) and a Compact look; add your own text and pictures with frames (glass, black, white, wood, polaroid, sticker); make your own tabs with their own name and icon, rename and move the built-in ones, start from the Minimal, Music, Gamer or Work presets or save your own; widgets and the Widget Store on every page; and one "What shows where" list for the small island, the island card, the dashboard and the Magic Dock
-- Liquid glass on / off: one switch in Settings › System (also in System › Modules). Off draws your theme's own colours solid everywhere — the island, the dashboard, title bars, the panel, apps, Steam, the lock screen and the desktop widgets — and switches the desktop's glass effect off, which costs less. On brings IKARUS Glass back exactly as it was. Full Black never has glass either way
-- Tap any word in the lyrics and the song jumps right to that word — on the desktop, the dashboard, IKARUS Music, the fullscreen lyrics and the island card (tapping beside the words still jumps to the start of the line)
-- Notification stacks (off until you switch them on in Settings › Notifications): several from one app pile up behind the newest on the island — tap the stack and it fans out, one row each; tap a row to open that one
-- IKARUS Music shows what every song really is: a small tag on each song and on Now playing — MP3 320, AAC 256, FLAC 24/96 and so on (point at it for the full line: bits, sample rate, channels, bitrate)
-- The dashboard grows out of the island: open it from the island and the card you pressed (or the pill) pours out into the whole dashboard as one piece of glass while the island folds back into its pill — and closing, the dashboard shrinks back into the pill. It follows Settings › Island › Morphing island
-- A new boot splash: the IKARUS wing gathers from its pixels, IKARUS OS rises in letter by letter, and the ring under it now fills as your desktop starts up
-- Steam+: the IKARUS card on a game's page now shows how long it takes to beat, the best deal right now (and the lowest price ever) and your IKARUS play time across all your PCs
-- Game session summary (off until you switch it on in Settings › Games › While you play): when a game closes, one pop-up tells you how long you played, the how-many-th session today, the achievements you gained and your average fps (when MangoHud logged it) instead of just "Closed"
-- What IKARUS remembers: a new list in Settings › IKARUS AI with everything he keeps — every fact (rewrite one in your own words, or forget it), the likes waiting for your yes, and one line for each day of what you talked about (ask “what did we talk about on Monday?”). Forget everything is there too, and it all stays on this PC
-- IKARUS's own wake model (off until you switch it on in Settings › IKARUS AI › Voice): a tiny model made just for “IKARUS” listens first, so the speech engine only wakes up when it sounds like his name — about 70 % less CPU (and heat) for everything else said near the PC: chats, calls, music
-- Volume per app (off until you switch it on in Settings › System › Sound outputs): every app playing sound gets its own slider — in the dashboard's Control Centre, and under the island card's volume behind its new mixer key; tap an app's icon to mute just that app
-- Capture on the island (off until you switch it on in Settings › Automations › Phone + capture): screenshot a region, a window or the screen, record the screen, a window or a region (with your mic if you like) while the island counts the time, then Stop — and mark a screenshot up with crop, pen, arrow and blur on an IKARUS Glass sheet before you save, copy or send it. Or just say “IKARUS, screenshot this window”, “record the screen”, “stop recording”
-- Continue on your phone: what's playing carries on there (a YouTube video at the same second, a Spotify song on its page) and the PC pauses — “IKARUS, continue on my phone”. And an optional “Copied on your phone” pop-up when something you copied on the phone arrives here
-- The IKARUS Store: widgets, plugins and themes in one store (Settings › Widgets). Themes come as .iktheme files — only colours, no code — and show next to the three built-in themes; anything signed by AyeJayS47 says Verified
-- Accessibility: a new page in Settings, every option off until you switch it on. Larger text (110, 125 or 150 %) grows the text in the island, its card, the dashboard, IKARUS Music, Settings and Spotlight at once; Reduce transparency makes the glass solid so nothing shows through (the light on the edges stays); High contrast gives pure white (or black) text on a denser body that reads over any wallpaper and puts a clear edge round every key — the page shows how readable your text is now and with it on; High-legibility text draws a thin outline round all text; Bigger touch targets makes every button, switch and field at least 40 px; Text labels on icon keys writes what a key does beside its icon
-- IKARUS memory 3: IKARUS's memory moved into one fast store, searched by words and by meaning together. It now finds what fits even when you don't say "my" — "what should I cook?" brings up "I'm vegetarian" — while timers, lists and other commands still get no memory mixed in. A fact you say out loud is read back first ("Shall I remember that you …, sir?") so a misheard word never becomes a fact (Settings › IKARUS AI › What IKARUS remembers › Ask before keeping, on). When something changes ("my dog is called Max" after "… Rex") the old fact is kept as history with the day it stopped being true, so "what was my dog called before?" works. Pin a fact to have it always in mind (Profile card, off until you switch it on); Tidy while idle (off) lets the AI write better day summaries and suggest preferences for your yes while the PC is locked, cool and plugged in. Your old memory is brought over by itself on the first start
-- IKARUS Brain: everything IKARUS remembers is now a folder of plain notes you can read and edit — in Obsidian (it opens with a simplified IKARUS Glass look that follows your theme: clear glass on Light Glass, dark on Dark Glass, black on Full Black) or any text editor. One note per fact, your profile, People and Places it links facts to, a note per day with what you talked about, things waiting for your yes, and a Home page that lists it all. If it isn't in the vault, IKARUS doesn't know it: change a note and IKARUS knows the new version, delete one and it's forgotten, write a new note in Facts and it becomes a fact (in your own words — "My sister is called Anna" works), move a waiting note into Facts to say yes or delete it to say no. Write your own rules for IKARUS in Rules › IKARUS Rules and he keeps them in mind for every answer. Settings › IKARUS AI › What IKARUS remembers › Brain vault (on: the notes stay on this PC in Documents › IKARUS Brain): pick the folder, Open in Obsidian, Set up Obsidian (adds the vault to Obsidian's list — your other vaults stay as they are), Rebuild memory from the vault
-- Memory tidy: misheard, out-of-date, unused and doubled facts are moved to the brain vault's Archive instead of being kept forever — never deleted: each one says when and why, a log lists them all, and moving a note back into Facts brings it back. A fact that stopped being true goes after 30 days, one never brought up after 6 months (pinned facts never), doubles are merged into the oldest, and a fact IKARUS misheard in an older version goes too. Facts that only look misheard are listed in Waiting › Archive these? for you to tick. IKARUS tidies once a day, or press Tidy memory now; both times can be changed (0 = never)
-- LocalSend, finished: send several files or whole folders, a PIN when the other side asks for one, Cancel, clear messages when something goes wrong, and sends wait their turn instead of being dropped. New: Receive with IKARUS — phones can send to IKARUS, which asks you first on the island and saves to Downloads (Settings › Routines, off until you switch it on; it stays off while the LocalSend app is open)
-- IKARUS Connect: IKARUS drives the apps it finds on your PC, by voice or typed, no AI needed — “launch” a Prism Launcher instance by name (and join a server), start Lutris and RetroArch games, “share my game” (it sees the game you're hosting and tells you the address friends on Tailscale join; for friends who aren't, it can open the port on your router for 2 hours, only after you say yes, and closes it when the game does), Tailscale's status, who's online and sending files, OBS (record, go live, save the replay, switch scenes, mute the mic), Obsidian (add to today's daily note, new notes, open your vault), qBittorrent downloads, and Jellyfin / Immich searches. Only the apps you have show up, each has its own switch in Settings › Connect, keys stay in your system keyring, and it's all off until you switch it on
-- IKARUS Online: the cloud brain is now called Online (IKARUS's three brains: Lite · Plus · Online), and it picks the right Claude for each job — a chat goes to Sonnet 5.5 (quick and natural), apps, games, code, research and long jobs go to Opus 5.5, and when your PC is too hot for the brain on this PC, Haiku 5.5 answers online instead of IKARUS going quiet. Instant commands still answer with no AI at all, and anything that needs this PC (your screen, webcam, notes, files) stays on Lite / Plus. Pick them in Settings › IKARUS AI › Brain: Talking (Sonnet 5.5, Haiku 5.5, Opus 5.5, Fable 5.2 or On this PC), Coding (Opus 5.5, Fable 5.2 or Sonnet 5.5) and When the PC is too hot (Haiku 5.5 or wait). One daily budget covers them all, each counted at its own price. IKARUS keeps nothing from Online chats — no transcripts, logs or chat files; only IKARUS's own memory keeps what matters (Claude's own privacy setting: claude.ai › Settings › Privacy)
-- "Make me a little snake game": IKARUS builds it — Opus 5.5 writes it online, IKARUS saves it in IKARUS Projects and opens it when it's ready. Without Online it tells you so plainly instead of pretending
-- Phrase routines: "IKARUS, I'm home" or "IKARUS, good night" — your own words start your own routine at once: lights on or off, a song or playlist, the volume, apps, a Connect action, and a greeting that can tell you the weather, today's calendar and what came in. Two examples come ready to edit (off until you switch them on in Settings › Automations — Bring back the presets shows them); add your own with When › I say. "IKARUS" always has to come first, so room chatter never sets one off
-- "IKARUS, wake up": switches IKARUS's AI on, gets the brain ready and greets you
-- Lights: IKARUS switches the smart lights on your home network, no cloud account needed — WiZ bulbs, Philips Hue (pair with the bridge's round button), Shelly and the lights in Home Assistant. "Turn off the bedroom lights", "dim the lights to 30 %", "make the desk lamp blue", "warm light" — the rooms and names come from the lights themselves, and IKARUS only says it's done when they answered. Settings › Connect › Lights › Find lights (IKARUS Connect on first)
+- The Welcome to IKARUS 2.0 screen now says the version you're really on — "Welcome to IKARUS 2.0 Beta" — and it shows on your PC the first time IKARUS starts on 2.0
+- Four of 2.0's speed numbers in What's new didn't say how they were measured — now every measured number does
+- IKARUS's GitHub page looked off: it's black and blue now — one row of keys (Download, Install guide, Changelog, Report a bug, Request a feature), a 3-step install card, IKARUS 2.0 Beta by the numbers, a map of everything inside and short What's new lines
+
+</details>
+
+<details><summary><b>Bug fixes</b> · 26</summary>
+
+- What's new no longer mentions six lyric styles — since 1.9 the lyrics have one IKARUS look
+- Magic Dock: with several windows of one app, the window list no longer closes the moment you move onto it (and the dock no longer jumps around under it)
+- No more white highlights on selected items: drop-down choices, ticked boxes and the calendar's picked day used the accent colour (white by default) as a fill
+- Dashboard glass keys no longer shrink when pressed (that could draw a dark line through small keys); Control Centre labels stay readable when a tile is on
+- Konsole's light profile showed black text on a black terminal: it now gets a light terminal
+- Glass keys that are switched on no longer shrink and bounce when released (that could draw a dark line through small keys); menus and tooltips in Prism Launcher no longer show black corners
+- A big mic key could get a frosted rounded square around it with the island set larger than 100 %: its window now never grows past the round glass
+- LocalSend works again with today's LocalSend apps — they now ask every sender for its own certificate, so IKARUS's sends and device search were refused; IKARUS has its own identity now ("IKARUS · your PC's name"), finds phones even with a VPN on, and only says "Sent" when the other side really took it
+- Downloading an AI brain no longer breaks halfway — IKARUS no longer stops the brain engine while a download (or anything else) is still using it, and the AI setup carries on where it stopped if the connection drops
+- "queue up Blinding Lights after this one" queues Blinding Lights (it used to search for "Blinding Lights after this one"); "up next" and "when this song ends" work too
+- The brain can no longer claim it booked, reserved or scheduled something when nothing was done ("Your table has been reserved", "I've booked it", "the meeting is now scheduled") — and when the online brain says it did a task without doing it, IKARUS says so right after
+- The dashboard's page warm-up no longer hits an error when you've already visited every page yourself
+- Updating a widget now updates the copies you already placed — on Home and beside the island they show the new version straight away instead of after a restart; removing a widget takes it off Home and the island at once
+- Pressed glass keys in the island, the dock and the pin chip no longer shrink (a leftover rule scaled every button — the cause of dark lines through small keys); dashboard chips and quick keys too
+- No blurred dark inner shadows left anywhere (switch tracks, sliders, fields, segmented controls, reply / IKARUS / calendar fields, message bubbles, the Games shelf door, the AI ink effect) — the edges are crisp and never draw a seam
+- The dashboard greeting follows the theme's text colour (it stayed white on IKARUS Light)
+- With a panel showing at the top, the island no longer pops out again every 4 seconds
+- Spotlight keeps its rounded corners and its motion if the island's look can't be loaded (it fell back to square corners)
+- Clearing the dashboard's notifications now sticks after a restart (they came back)
+- LocalSend only trusts a device after IKARUS's own secure handshake proved who it is. A device pretending to be one of yours is marked unverified and is never picked by itself, and "Forget LocalSend devices" checks each one again instead of clearing them all
+- Every wallpaper is in your Wallpapers folder once again — IKARUS's 30 / 60 fps copies sit in a hidden folder, installs and updates no longer bring a second set, and stock-video names read cleanly ("Snowfall in Forest")
+- The pin and search buttons' size really changes now — right-click either one › Size (a live slider, ↺ back to 100 %), or › Edit the island… to drag its edge; the slider stops where the button can't get any bigger and stay round
+- The island card's System, Claude and Alerts keys no longer draw their icon inside a second little tinted button of its own
+- An older brain vault gets the new look even while Obsidian has another vault open
+- Messages and Feeds have their one-line description in Add a card
+- What's new was missing three things 2.0 brought — the "what changed since your version" timeline, the one text scale and the plain-words Settings — they're listed now
+
+</details>
+
+<details><summary><b>Changed</b> · 20</summary>
+
+- Gaming Mode's IKARUS look fits every screen: the Steam menu and Quick Access keep their size at 1280 × 800 and on a docked screen (their glass can't stick out past them), and the in-game panels, the settings list and the tab bar follow your theme colour (Light Glass gets dark grey glass under Steam's white text)
+- One motion everywhere: the Calm motion and Reduce motion settings are gone — the island, dashboard, games shelf, tour, Spotlight and IKARUS Settings all move the same way. KDE's own Animation speed › Instant still turns movement off. The orb's Liquid motion is now Lively or Wild (a saved Calm becomes Lively), and the battery saver no longer slows the orb
+- IKARUS Glass outside the island, exactly like the island in every theme: IKARUS Settings (the main buttons, ticked boxes, the selected page, page icons, the small round keys), IKARUS Music (every pill, filter chip, search field, button and the play button) and the lock screen's music keys. Their glass now follows your theme automatically
+- Every selected tab in the dashboard is IKARUS Glass: the rail and the sliding tabs match the island's selection exactly (a soft glint instead of a white streak, sitting inside its capsule), and so do the Games lists, search results, Messages chats, the calendar's picked day and drop-down menus
+- Pressing a glass key feels like liquid glass: it lights up under your finger, leans a little toward it and springs back, and a soft ripple runs out from where you pressed
+- Liquid switches and sliders: a switch's knob stretches toward where it's going while you hold it and springs back round as it slides; a slider's knob stretches while you drag it and wobbles back
+- Prism Launcher is proper IKARUS Glass: glass capsule buttons, fields, tabs, lists and menus in your theme's colours, following every theme change (and switched to the IKARUS Glass theme when you were on one of Prism's own built-in looks; a theme of your own stays)
+- The desktop widgets (the glass clock, calendar, weather and the rest) and Control Station follow every theme: with Full Black or Liquid glass off they turn solid in your theme's colours instead of black glass, and Control Station's switched-on keys are glass a step brighter instead of white discs
+- Keys in a screen corner (the mic key, Pause everything, and the Magic Dock's launcher, Control Station and tray keys at the top) now tuck into a faint curved black corner instead of a sliver: they slide out on hover and stay out about a second after you leave. Right-click › Pin keeps one out; a muted mic or a running pause always stays out so you can see it
+- An album's record is now its turntable: it turns while that album plays, and you can scratch it to move through the song
+- The orb looks better: the dark venom liquid is glossy black with violet edges and fine glints instead of a flat grey surface, the light theme's oil slick has calmer, broader colour bands, and the orb's bubble while IKARUS speaks is round instead of a sharp spike
+- Edit mode on the dashboard and the Magic Dock: cards and apps wiggle while you edit (they rest when you leave them alone); a card you drag lifts into your hand with a soft shadow, and its place becomes a glass slot that moves to where it will land while the other cards glide aside — let go anywhere else and everything glides back. Done melts into a ✓ before the edit bar goes
+- Wallpapers are never converted behind your back: a video plays as it is, and one that would run lighter gets a Convert to 30 fps key on its card (in 60 fps mode a big 60 fps video gets Make a 1080p 60 fps copy instead). The badge still shows each video's frame rate — 60 → 30 fps once its copy plays
+- A calmer lock screen: one glass card with a short greeting (plus the one thing that needs you, if anything), the weather in one line, at most three quiet lines and a small footer for batteries and sound — no typing-out text, no blinking cursor. It follows your theme (clear glass on Light, dark glass on Dark, solid on Full Black), and the card, the turntable and the notices glide in instead of glitching
+- Setup looks like IKARUS now: every Setup window is IKARUS Glass — the logo, step dots, glass switches for the choices, the wallpaper pictures — and it wears the theme you pick while you pick it. "Classic windows" (or a PC without GTK 4) keeps the plain KDE windows
+- The credits now also name the icon set, the noise in the AI orb, the controller pictures and the listening and voice parts IKARUS downloads for its AI
+- Notch mode is gone — the island no longer turns into a notch hanging from the top edge (its switch, its colour choice and the Notch key on the card's Layout tab are gone with it). A PC that used it gets the normal island back by itself, at its own top margin
+- The pin, search and key buttons beside the island now join it as one piece instead of floating next to it
+- Report a bug and Request a feature are now two keys in the dashboard's Help (and in Settings › System › Help). Each opens its own GitHub form with every box already filled in and the right label (bug or feature request), and the dashboard steps aside so you can see it. You still read every word before you press Submit
+- The brain vault opens on "IKARUS Brain", the centre of the graph, whatever look your desktop has
+
+</details>
+
+<details><summary><b>More new</b> · 102</summary>
+
 - Snap a window from the Magic Dock: right-click an open app › Snap window — left or right half, a quarter, or maximise (and KZones' zones when you use KZones)
 - The Magic Dock bounces an app as it opens (when the dock is pinned, until its window shows) and three times when one of its windows needs you; the reflection of the app you point at ripples like water. Both can be switched off in Settings › Magic Dock
 - New widgets that come with IKARUS: Today (your calendar's day), Days until (a countdown) and World clock — for the Magic Dock, beside the island or on Home
@@ -177,30 +214,72 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - IKARUS's brain: say "IKARUS, show me your brain" (or "IKARUS memories") and Obsidian opens on one black and blue map of everything IKARUS remembers — each memory a dot, joined to the memories it relates to. Click one to read it and see what it's linked to; no tabs, nothing else on screen. Your vault gets the new look once, the next time Obsidian is closed, and Setup now offers Obsidian (ticked)
 - IKARUS has its own GitHub page: a download key, a 3-step install guide, IKARUS by the numbers, What's new and every version's changelog. Every update shows up there by itself, and IKARUS finds new versions there
 - IKARUS has a proper home on GitHub: a branded page with an easy install guide anyone can follow, the full changelog of every version and update since the very first, the licence, and simple Bug and Idea forms — Report a bug and Request a feature in IKARUS land there too. Only the signed installer and the page ever go up, never the code
+- What changed since your version: in What's new, pick the IKARUS you had and you get one stop per version from yours to the one you're on — each with its main changes, its fixes and how much faster it got, opening one at a time (the Welcome to 2.0 opens on it too)
+- A small dot on the dashboard's Help key while a new IKARUS version waits; it goes once you open Help
 
-**Changed**
+</details>
 
-- Gaming Mode's IKARUS look fits every screen: the Steam menu and Quick Access keep their size at 1280 × 800 and on a docked screen (their glass can't stick out past them), and the in-game panels, the settings list and the tab bar follow your theme colour (Light Glass gets dark grey glass under Steam's white text)
-- One motion everywhere: the Calm motion and Reduce motion settings are gone — the island, dashboard, games shelf, tour, Spotlight and IKARUS Settings all move the same way. KDE's own Animation speed › Instant still turns movement off. The orb's Liquid motion is now Lively or Wild (a saved Calm becomes Lively), and the battery saver no longer slows the orb
-- IKARUS Glass outside the island, exactly like the island in every theme: IKARUS Settings (the main buttons, ticked boxes, the selected page, page icons, the small round keys), IKARUS Music (every pill, filter chip, search field, button and the play button) and the lock screen's music keys. Their glass now follows your theme automatically
-- Every selected tab in the dashboard is IKARUS Glass: the rail and the sliding tabs match the island's selection exactly (a soft glint instead of a white streak, sitting inside its capsule), and so do the Games lists, search results, Messages chats, the calendar's picked day and drop-down menus
-- Pressing a glass key feels like liquid glass: it lights up under your finger, leans a little toward it and springs back, and a soft ripple runs out from where you pressed
-- Liquid switches and sliders: a switch's knob stretches toward where it's going while you hold it and springs back round as it slides; a slider's knob stretches while you drag it and wobbles back
-- Prism Launcher is proper IKARUS Glass: glass capsule buttons, fields, tabs, lists and menus in your theme's colours, following every theme change (and switched to the IKARUS Glass theme when you were on one of Prism's own built-in looks; a theme of your own stays)
-- The desktop widgets (the glass clock, calendar, weather and the rest) and Control Station follow every theme: with Full Black or Liquid glass off they turn solid in your theme's colours instead of black glass, and Control Station's switched-on keys are glass a step brighter instead of white discs
-- Keys in a screen corner (the mic key, Pause everything, and the Magic Dock's launcher, Control Station and tray keys at the top) now tuck into a faint curved black corner instead of a sliver: they slide out on hover and stay out about a second after you leave. Right-click › Pin keeps one out; a muted mic or a running pause always stays out so you can see it
-- An album's record is now its turntable: it turns while that album plays, and you can scratch it to move through the song
-- The orb looks better: the dark venom liquid is glossy black with violet edges and fine glints instead of a flat grey surface, the light theme's oil slick has calmer, broader colour bands, and the orb's bubble while IKARUS speaks is round instead of a sharp spike
-- Edit mode on the dashboard and the Magic Dock: cards and apps wiggle while you edit (they rest when you leave them alone); a card you drag lifts into your hand with a soft shadow, and its place becomes a glass slot that moves to where it will land while the other cards glide aside — let go anywhere else and everything glides back. Done melts into a ✓ before the edit bar goes
-- Wallpapers are never converted behind your back: a video plays as it is, and one that would run lighter gets a Convert to 30 fps key on its card (in 60 fps mode a big 60 fps video gets Make a 1080p 60 fps copy instead). The badge still shows each video's frame rate — 60 → 30 fps once its copy plays
-- A calmer lock screen: one glass card with a short greeting (plus the one thing that needs you, if anything), the weather in one line, at most three quiet lines and a small footer for batteries and sound — no typing-out text, no blinking cursor. It follows your theme (clear glass on Light, dark glass on Dark, solid on Full Black), and the card, the turntable and the notices glide in instead of glitching
-- Setup looks like IKARUS now: every Setup window is IKARUS Glass — the logo, step dots, glass switches for the choices, the wallpaper pictures — and it wears the theme you pick while you pick it. "Classic windows" (or a PC without GTK 4) keeps the plain KDE windows
-- The credits now also name the icon set, the noise in the AI orb, the controller pictures and the listening and voice parts IKARUS downloads for its AI
-- Notch mode is gone — the island no longer turns into a notch hanging from the top edge (its switch, its colour choice and the Notch key on the card's Layout tab are gone with it). A PC that used it gets the normal island back by itself, at its own top margin
-- The pin, search and key buttons beside the island now join it as one piece instead of floating next to it
-- Report a bug and Request a feature are now two keys in the dashboard's Help (and in Settings › System › Help). Each opens its own GitHub form with every box already filled in and the right label (bug or feature request), and the dashboard steps aside so you can see it. You still read every word before you press Submit
+<details><summary><b>Tweaks</b> · 23</summary>
 
-**Faster**
+- Changing the theme (or day / night) now fades smoothly from the old colours to the new ones instead of snapping
+- A wrong entry (a reminder time, a link) now gives a quick shake, the same everywhere
+- Notifications drop into the island and land with a little bounce, and the volume level is liquid in a glass tube: it runs to the new level and settles (both can be switched off)
+- The daily brief greets you with the time of day (good morning / afternoon / evening)
+- When the song changes, the record flips over to show the new cover (the Music page, the island and the dashboard)
+- The dashboard's cards come in one after another when it opens
+- Dashboard pages slide in like a pane of glass, a soft band of light running across the page as it arrives
+- Vision look: the selection on the floating rail is a liquid bead — it runs thin between the keys and lands round
+- Cards that are still loading (the weather, feeds, smart home, the busiest apps) show the shape of what's coming with a soft shimmer instead of "Loading…"
+- The dashboard's header lifts into glass only while a page is scrolled under it
+- Settings › Magic Dock: Reflections and Keys at the top have their own switches now; Key layout › Reset also brings keys back down from the top corners
+- One setting for the small island during a song: Settings › Lyrics › Small island (the island's own "With music" choice is gone; a "Title + progress" choice moves over by itself)
+- More apps than the Magic Dock shows at once: a small glass arrow at each end moves the row a page — no scrolling needed (off by default — Settings › Magic Dock › Arrows when apps don't fit)
+- The island's own buttons beside it — the pin, the search key and any key you put next to it — now look like one piece with the island: the island's height, the same glass, the same glyph size, and they all grow out of the island's end the same way and follow it as it grows on hover. Dragged into the island, a button becomes part of the island (its symbol on the island's glass, lit only when you point at it or it's on) instead of a separate button sitting on it
+- The same kind of key has the same shape everywhere: square-ish glass keys and tiles 18 px (were 16 or 18), cards 22 px (were 20 or 22, also in Settings), pills fully round
+- One timing for hover and state changes everywhere (200 ms; most were 160–220), one press and one settle timing, one set of curves
+- One focus ring for keyboard and gamepad on every key (the glass keys' ring was fainter than the dashboard's)
+- IKARUS Light: the dashboard's dock bar, the Magic Dock inside the dashboard, photo-look cards and message bubbles are clear glass now (they had a white wash)
+- The lock screen's media keys draw exactly the island's glass light at rest and on hover (they were a touch dimmer)
+- Spotlight's Quick Look panel is a glass card instead of an outlined box
+- Spotlight reads your settings once as it opens, not on every letter you type
+- One text scale everywhere: every text in the island, the dashboard, IKARUS Music, Settings and Spotlight now uses one of seven sizes, so every page reads evenly
+- Settings speak plain sentences: option names and their descriptions were rewritten in everyday words
+
+</details>
+
+<details><summary><b>Backend changes</b> · 27</summary>
+
+- Settings › System › Modules now shows what each part of IKARUS costs, measured live while you look: how often it wakes the island and how much of its time it takes, and the memory of parts that run as their own program — for every part, not just the few the old benchmark covered
+- Cleaner logs: the desktop lyrics and the island no longer write a warning about an outdated call every time they start
+- For tinkerers: one command line and D-Bus door for all of IKARUS — `ikarus show dashboard:games`, `ikarus call island Action dashboard`, `ikarus watch` (see what happens live) and `ikarus emit` (post your own events from scripts, Decky or KWin). `ikarus call` lists everything you can call, with its argument types. Everything that talked to IKARUS before keeps working as it did
+- The installer you share keeps your own things on your PCs: your name, your phone's and PCs' names, your home Wi-Fi, priority people, calendar link, keys for online services, weather place, clocks and countdowns, picture folders and your routines stay out of it, and so do your dashboard's own text and picture cards, your own tabs, the names you gave tabs and your saved presets — friends get your layout, not your content. Their “Count me in” and “Send my name” start off until they choose them
+- The shared installer is checked before it's made: every part of IKARUS's own code has to be protected, the licence, the EULA and the credits have to be in it, and it's always signed by AyeJayS47 — if anything is missing, it isn't built
+- Leftovers from older versions cleaned out: styles nothing used any more and an unused icon
+- Upgrading from any older IKARUS — 1.0 or later — fully replaces IKARUS's program files: Setup now keeps a list of every file each version installs, removes the ones the new version no longer has (never your settings, layout, wallpapers, notes, play time, AI memory or anything else of yours) and runs one migration step per version
+- Every settings save is safely on the disk (fsynced) before it replaces the old file, and a burst of changes is merged with what another IKARUS program wrote meanwhile — a crash loses at most the last tenth of a second
+- KWin tells the island where windows cover the pinned dashboard, and only when that changes — so its orb and a game's spinning disc stop drawing under them and carry on the moment you can see them
+- The Magic Dock keeps every tile that didn't move as a ready-made drawing and only draws what changed — checked pixel for pixel against the old drawing in every scene, side and look
+- Album art and record labels have memory limits now: the least recently used goes first, the playing song's art always stays
+- The island's Music, Games, phone and wake-word helpers start one by one right after its first frame (all ready about a tenth of a second later); its D-Bus name and notification server still start first, so nothing that talks to it waits
+- Tried and left out, honestly: redrawing only the changed part of a window saves nothing under KWin's glass (it repaints the whole blurred area), and starting Spotlight on first use took 0.54–0.77 s — too slow for Alt + Space, so it stays a small background helper
+- IKARUS Glass is defined once: one token set in css/05-glass.css (radii, spacing, motion, focus ring, the glass light) used by the island, the dashboard, IKARUS Music, Settings and Spotlight, and written from the same numbers into IKARUS Music and the lock screen's glass keys
+- The 126 hand-pasted press-zone rules (light from the fingertip, the lean, the release ripple) are written from one small grid at load — the stylesheets are 3 858 → 3 657 lines and 315 → 274 KB
+- The background programs keep at most two memory pools for their worker threads (as the island already did), and Spotlight hands the memory a search used back a few seconds after it closes
+- One home for all of IKARUS's code: what used to be several separate project histories (the island, the Decky plugin and the rest) is now one history with every past version tagged (1.0 → 1.9.2), a clean test copy can be made in one step, and a guard stops installers, keys and huge files from ever being saved into it
+- One store for IKARUS's memory: facts, chat lines, days and your notes' search index now live in one small database that is written a row at a time (no more rewriting a whole file after every answer), searched by words and by meaning together and blended into one ranking, with a version number so future changes upgrade it safely
+- The brain vault is the truth: IKARUS writes every memory to a plain note in your vault and reads your edits back (a deleted note is forgotten, a new note in Facts becomes a fact); a content check stops it from re-reading its own writes, notes you edited are never overwritten, and a safety brake refuses to forget more than half of everything at once
+- The brains have one rule table: which brain answers (instant, Lite / Plus, Online for talking, Online for coding, the too-hot backup) is decided in one tested place, and Online is a list of providers — Claude first — so another AI can be added as one entry; each Online model keeps its own fixed start so the provider's cache stays warm, and nothing of an Online chat is stored on the PC
+- IKARUS Connect is one package of small drivers (one per app or device), found only when the app is installed, each with its own switch; the AI sees one small tool for all of them, everyday phrases skip the AI entirely, and passwords / keys go to the system keyring, never into settings files
+- LocalSend now has its own certificate made once on each PC and pinned per device, looks only at real home networks (not VPN tunnels) and streams files in chunks instead of loading them whole
+- Personal data never ships: the memory database, the brain vault, LocalSend's private key, router-port records and every server address you type are kept out of the public build by checked lists, with tests that fail if one is missing
+- A brain test bench: 62 real IKARUS requests (tool calls, chat and trick questions that catch made-up actions) that score any local brain on accuracy and speed — it only runs while the PC is locked, cool and free, and stops at 90 °C
+- Slow network code is loaded only when it's first needed, not while IKARUS starts (the AI part loads in 50 ms instead of 78 ms)
+- IKARUS's search skips the brain's own map pages, so only real memories are found
+- Every update and hotfix in the changelog says whether it has main features, so What's new sorts it right
+
+</details>
+
+<details><summary><b>How much faster</b> · 31</summary>
 
 - Changing a setting no longer makes the island reload its whole look. A change that doesn't touch the look used to cost about 96 ms (the look read again and redrawn everywhere); now about half a millisecond. Changing the theme or day / night only swaps the colours (about 96 ms → under half a millisecond, then the redraw as before) — it looks exactly the same
 - Changing the theme swaps only its colours (96 → 0.43 ms)
@@ -234,138 +313,33 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Typing in Spotlight: the result rows already on show are kept for the next letter instead of being made again (4.0–5.6 ms → 2.8–3.5 ms a letter, median, measured on a Steam Deck)
 - KWin's window watch tells the island and the desktop lyrics again every 30 seconds instead of every 4 when nothing changed (a restarted island is told at once, as before); the island card's alert count follows the notifications instead of looking every 5 seconds (not measured)
 
-**Bugs fixed**
+</details>
 
-- What's new no longer mentions six lyric styles — since 1.9 the lyrics have one IKARUS look
-- Magic Dock: with several windows of one app, the window list no longer closes the moment you move onto it (and the dock no longer jumps around under it)
-- No more white highlights on selected items: drop-down choices, ticked boxes and the calendar's picked day used the accent colour (white by default) as a fill
-- Dashboard glass keys no longer shrink when pressed (that could draw a dark line through small keys); Control Centre labels stay readable when a tile is on
-- Konsole's light profile showed black text on a black terminal: it now gets a light terminal
-- Glass keys that are switched on no longer shrink and bounce when released (that could draw a dark line through small keys); menus and tooltips in Prism Launcher no longer show black corners
-- A big mic key could get a frosted rounded square around it with the island set larger than 100 %: its window now never grows past the round glass
-- LocalSend works again with today's LocalSend apps — they now ask every sender for its own certificate, so IKARUS's sends and device search were refused; IKARUS has its own identity now ("IKARUS · your PC's name"), finds phones even with a VPN on, and only says "Sent" when the other side really took it
-- Downloading an AI brain no longer breaks halfway — IKARUS no longer stops the brain engine while a download (or anything else) is still using it, and the AI setup carries on where it stopped if the connection drops
-- "queue up Blinding Lights after this one" queues Blinding Lights (it used to search for "Blinding Lights after this one"); "up next" and "when this song ends" work too
-- The brain can no longer claim it booked, reserved or scheduled something when nothing was done ("Your table has been reserved", "I've booked it", "the meeting is now scheduled") — and when the online brain says it did a task without doing it, IKARUS says so right after
-- The dashboard's page warm-up no longer hits an error when you've already visited every page yourself
-- Updating a widget now updates the copies you already placed — on Home and beside the island they show the new version straight away instead of after a restart; removing a widget takes it off Home and the island at once
-- Pressed glass keys in the island, the dock and the pin chip no longer shrink (a leftover rule scaled every button — the cause of dark lines through small keys); dashboard chips and quick keys too
-- No blurred dark inner shadows left anywhere (switch tracks, sliders, fields, segmented controls, reply / IKARUS / calendar fields, message bubbles, the Games shelf door, the AI ink effect) — the edges are crisp and never draw a seam
-- The dashboard greeting follows the theme's text colour (it stayed white on IKARUS Light)
-- With a panel showing at the top, the island no longer pops out again every 4 seconds
-- Spotlight keeps its rounded corners and its motion if the island's look can't be loaded (it fell back to square corners)
-- Clearing the dashboard's notifications now sticks after a restart (they came back)
-- LocalSend only trusts a device after IKARUS's own secure handshake proved who it is. A device pretending to be one of yours is marked unverified and is never picked by itself, and "Forget LocalSend devices" checks each one again instead of clearing them all
+<details><summary><b>Updates &amp; hotfixes</b> · 2</summary>
 
-**Tweaks**
+- **2.0 fix** — Welcome to 2.0 Beta + a black and blue GitHub page · 14 Nov 2026
+- **2.0 update** — Beta 2: a tidy What's new, updates found by themselves, a brain that looks like one · 14 Nov 2026
 
-- Changing the theme (or day / night) now fades smoothly from the old colours to the new ones instead of snapping
-- A wrong entry (a reminder time, a link) now gives a quick shake, the same everywhere
-- Notifications drop into the island and land with a little bounce, and the volume level is liquid in a glass tube: it runs to the new level and settles (both can be switched off)
-- The daily brief greets you with the time of day (good morning / afternoon / evening)
-- When the song changes, the record flips over to show the new cover (the Music page, the island and the dashboard)
-- The dashboard's cards come in one after another when it opens
-- Dashboard pages slide in like a pane of glass, a soft band of light running across the page as it arrives
-- Vision look: the selection on the floating rail is a liquid bead — it runs thin between the keys and lands round
-- Cards that are still loading (the weather, feeds, smart home, the busiest apps) show the shape of what's coming with a soft shimmer instead of "Loading…"
-- The dashboard's header lifts into glass only while a page is scrolled under it
-- Settings › Magic Dock: Reflections and Keys at the top have their own switches now; Key layout › Reset also brings keys back down from the top corners
-- One setting for the small island during a song: Settings › Lyrics › Small island (the island's own "With music" choice is gone; a "Title + progress" choice moves over by itself)
-- More apps than the Magic Dock shows at once: a small glass arrow at each end moves the row a page — no scrolling needed (off by default — Settings › Magic Dock › Arrows when apps don't fit)
-- The island's own buttons beside it — the pin, the search key and any key you put next to it — now look like one piece with the island: the island's height, the same glass, the same glyph size, and they all grow out of the island's end the same way and follow it as it grows on hover. Dragged into the island, a button becomes part of the island (its symbol on the island's glass, lit only when you point at it or it's on) instead of a separate button sitting on it
-- The same kind of key has the same shape everywhere: square-ish glass keys and tiles 18 px (were 16 or 18), cards 22 px (were 20 or 22, also in Settings), pills fully round
-- One timing for hover and state changes everywhere (200 ms; most were 160–220), one press and one settle timing, one set of curves
-- One focus ring for keyboard and gamepad on every key (the glass keys' ring was fainter than the dashboard's)
-- IKARUS Light: the dashboard's dock bar, the Magic Dock inside the dashboard, photo-look cards and message bubbles are clear glass now (they had a white wash)
-- The lock screen's media keys draw exactly the island's glass light at rest and on hover (they were a touch dimmer)
-- Spotlight's Quick Look panel is a glass card instead of an outlined box
-- Spotlight reads your settings once as it opens, not on every letter you type
-
-**Under the hood**
-
-- Settings › System › Modules now shows what each part of IKARUS costs, measured live while you look: how often it wakes the island and how much of its time it takes, and the memory of parts that run as their own program — for every part, not just the few the old benchmark covered
-- Cleaner logs: the desktop lyrics and the island no longer write a warning about an outdated call every time they start
-- For tinkerers: one command line and D-Bus door for all of IKARUS — `ikarus show dashboard:games`, `ikarus call island Action dashboard`, `ikarus watch` (see what happens live) and `ikarus emit` (post your own events from scripts, Decky or KWin). `ikarus call` lists everything you can call, with its argument types. Everything that talked to IKARUS before keeps working as it did
-- The installer you share keeps your own things on your PCs: your name, your phone's and PCs' names, your home Wi-Fi, priority people, calendar link, keys for online services, weather place, clocks and countdowns, picture folders and your routines stay out of it, and so do your dashboard's own text and picture cards, your own tabs, the names you gave tabs and your saved presets — friends get your layout, not your content. Their “Count me in” and “Send my name” start off until they choose them
-- The shared installer is checked before it's made: every part of IKARUS's own code has to be protected, the licence, the EULA and the credits have to be in it, and it's always signed by AyeJayS47 — if anything is missing, it isn't built
-- Leftovers from older versions cleaned out: styles nothing used any more and an unused icon
-- Upgrading from any older IKARUS — 1.0 or later — fully replaces IKARUS's program files: Setup now keeps a list of every file each version installs, removes the ones the new version no longer has (never your settings, layout, wallpapers, notes, play time, AI memory or anything else of yours) and runs one migration step per version
-- Every settings save is safely on the disk (fsynced) before it replaces the old file, and a burst of changes is merged with what another IKARUS program wrote meanwhile — a crash loses at most the last tenth of a second
-- KWin tells the island where windows cover the pinned dashboard, and only when that changes — so its orb and a game's spinning disc stop drawing under them and carry on the moment you can see them
-- The Magic Dock keeps every tile that didn't move as a ready-made drawing and only draws what changed — checked pixel for pixel against the old drawing in every scene, side and look
-- Album art and record labels have memory limits now: the least recently used goes first, the playing song's art always stays
-- The island's Music, Games, phone and wake-word helpers start one by one right after its first frame (all ready about a tenth of a second later); its D-Bus name and notification server still start first, so nothing that talks to it waits
-- Tried and left out, honestly: redrawing only the changed part of a window saves nothing under KWin's glass (it repaints the whole blurred area), and starting Spotlight on first use took 0.54–0.77 s — too slow for Alt + Space, so it stays a small background helper
-- IKARUS Glass is defined once: one token set in css/05-glass.css (radii, spacing, motion, focus ring, the glass light) used by the island, the dashboard, IKARUS Music, Settings and Spotlight, and written from the same numbers into IKARUS Music and the lock screen's glass keys
-- The 126 hand-pasted press-zone rules (light from the fingertip, the lean, the release ripple) are written from one small grid at load — the stylesheets are 3 858 → 3 657 lines and 315 → 274 KB
-- The background programs keep at most two memory pools for their worker threads (as the island already did), and Spotlight hands the memory a search used back a few seconds after it closes
-- One home for all of IKARUS's code: what used to be several separate project histories (the island, the Decky plugin and the rest) is now one history with every past version tagged (1.0 → 1.9.2), a clean test copy can be made in one step, and a guard stops installers, keys and huge files from ever being saved into it
-- One store for IKARUS's memory: facts, chat lines, days and your notes' search index now live in one small database that is written a row at a time (no more rewriting a whole file after every answer), searched by words and by meaning together and blended into one ranking, with a version number so future changes upgrade it safely
-- The brain vault is the truth: IKARUS writes every memory to a plain note in your vault and reads your edits back (a deleted note is forgotten, a new note in Facts becomes a fact); a content check stops it from re-reading its own writes, notes you edited are never overwritten, and a safety brake refuses to forget more than half of everything at once
-- The brains have one rule table: which brain answers (instant, Lite / Plus, Online for talking, Online for coding, the too-hot backup) is decided in one tested place, and Online is a list of providers — Claude first — so another AI can be added as one entry; each Online model keeps its own fixed start so the provider's cache stays warm, and nothing of an Online chat is stored on the PC
-- IKARUS Connect is one package of small drivers (one per app or device), found only when the app is installed, each with its own switch; the AI sees one small tool for all of them, everyday phrases skip the AI entirely, and passwords / keys go to the system keyring, never into settings files
-- LocalSend now has its own certificate made once on each PC and pinned per device, looks only at real home networks (not VPN tunnels) and streams files in chunks instead of loading them whole
-- Personal data never ships: the memory database, the brain vault, LocalSend's private key, router-port records and every server address you type are kept out of the public build by checked lists, with tests that fail if one is missing
-- A brain test bench: 62 real IKARUS requests (tool calls, chat and trick questions that catch made-up actions) that score any local brain on accuracy and speed — it only runs while the PC is locked, cool and free, and stops at 90 °C
-- Slow network code is loaded only when it's first needed, not while IKARUS starts (the AI part loads in 50 ms instead of 78 ms)
-
-### 2.0 fix — Welcome to 2.0 Beta + a black and blue GitHub page · 14 Nov 2026
-
-**Bugs fixed**
-
-- The Welcome to IKARUS 2.0 screen now says the version you're really on — "Welcome to IKARUS 2.0 Beta" — and it shows on your PC the first time IKARUS starts on 2.0
-- Four of 2.0's speed numbers in What's new didn't say how they were measured — now every measured number does
-- IKARUS's GitHub page looked off: it's black and blue now — one row of keys (Download, Install guide, Changelog, Report a bug, Request a feature), a 3-step install card, IKARUS 2.0 Beta by the numbers, a map of everything inside and short What's new lines
+</details>
 
 ## IKARUS 1.9.2 — Music revamp, Keys & a dock you can shape
 
 *13 Nov 2026*
 
-**Highlights**
+**The big things**
 
-- IKARUS Music, revamped: four clear views — Albums, Artists (new), Songs and Collections (new) — on one IKARUS Glass switch, each with its own sort; an album now flows from one song into the next with no silence (gapless, for real); drag any song onto the island and it plays there
-- Collections: make your own, name them, give each one your own picture as its cover, pin them to the top, keep them in folders and in your own order, add / remove / reorder their songs (drag them, or Move up / down); Spotify songs can sit in them too (add the song Spotify is playing, or search Spotify) and play in Spotify; your old playlists come along by themselves
-- Fullscreen lyrics: the ⛶ key on Now playing or on the dashboard's Lyrics card — with the album or lyrics only, previous / play / next, shuffle, repeat, seek and volume on one glass bar that fades away when you don't touch it; press ⛶ again (or F) for the whole screen; works for IKARUS Music and for Spotify or your browser (a key the player can't do is greyed out); on a controller A plays / pauses, LB / RB skip, Y shuffles, X repeats, B leaves
-- Equaliser (off until you turn it on): a preset or your own 5-band curve for IKARUS Music's songs — or for every app, Spotify included — in Settings › Music › Equaliser or with the EQ key on Now playing
-- One lyric look everywhere — the IKARUS look: the sung words fill letter by letter with a soft glow, the lines around them fade softer, round dots count down the breaks, and in a duet the lead singer sits on the left edge and the second singer on the right edge, found by itself — on the desktop, the dashboard, IKARUS Music, the island card, the small island and the lock screen. The style lists are gone: Settings › Lyrics › Where lyrics show has one switch per place (a place you had switched off stays off)
-- Magic Dock layout, straight on the dock (Edit Magic Dock): drag its edges to make it taller / shorter and wider / narrower, drag it along its edge (it snaps back to the centre) or push it onto another screen edge — bottom, top, left or right, where it becomes a column with its dots, reflections and names turned to suit — show more or fewer apps with − / +, pin it so it always stays out (right-click › Pin; windows can keep clear of it), drag an app onto the desktop for a launcher there, Reset layout; the Pick apps list is one simple list now (your apps first, drag to reorder, then every app A–Z) and its scrolling no longer sticks
-- Keys, one system for every button: the mic button is IKARUS Glass now and lives with the island — drag it to any screen corner (it snaps in, on any screen), beside the island or onto the Magic Dock (and off again), right-click for the corners, bigger / smaller and Hide; it still mutes / unmutes with the red slash, keeps an Elgato Wave in step and follows mutes made anywhere; it comes back where you had it
-- Resize anything in edit mode: press the rim of a key (the mic, pin and search buttons, the keys inside the island, the dock's round keys) or the island's round ends and drag, or pinch on a touch screen — each keeps its own size, all listed in Settings › Island › Buttons and sizes with ↺
-- Tidier settings: Settings › Lyrics starts with the lyrics switch, then Where lyrics show, Look, Timing and gaps, Text and colour, Desktop lyrics and Two singers — four style drop-downs became three switches; rows that did nothing you could see (Glitch-write new lines, Duet lean) and engine settings (Get pages ready, Free unused pages after, Give memory back — they keep running at their best setting) are gone, and settings left over from removed features are cleared from your config by themselves
-- Playtime stickers in your game cases look like real stickers now: die-cut with a white edge, glossy, a little crooked, one corner peeling up, a soft shadow on the case — and they're earned in metal tiers: 10 hours bronze, 50 hours silver, 100 hours diamond and 1000 hours platinum (holographic foil). The "first session" one is gone
+- **IKARUS Music, revamped** — four clear views — Albums, Artists (new), Songs and Collections (new) — on one IKARUS Glass switch, each with its own sort; an album now flows from one song into the next with no silence (gapless, for real); drag any song onto the island and it plays there
+- **Collections** — make your own, name them, give each one your own picture as its cover, pin them to the top, keep them in folders and in your own order, add / remove / reorder their songs (drag them, or Move up / down); Spotify songs can sit in them too (add the song Spotify is playing, or search Spotify) and play in Spotify; your old playlists come along by themselves
+- **Fullscreen lyrics** — the ⛶ key on Now playing or on the dashboard's Lyrics card — with the album or lyrics only, previous / play / next, shuffle, repeat, seek and volume on one glass bar that fades away when you don't touch it; press ⛶ again (or F) for the whole screen; works for IKARUS Music and for Spotify or your browser (a key the player can't do is greyed out); on a controller A plays / pauses, LB / RB skip, Y shuffles, X repeats, B leaves
+- **Equaliser (off until you turn it on)** — a preset or your own 5-band curve for IKARUS Music's songs — or for every app, Spotify included — in Settings › Music › Equaliser or with the EQ key on Now playing
+- **One lyric look everywhere — the IKARUS look** — the sung words fill letter by letter with a soft glow, the lines around them fade softer, round dots count down the breaks, and in a duet the lead singer sits on the left edge and the second singer on the right edge, found by itself — on the desktop, the dashboard, IKARUS Music, the island card, the small island and the lock screen. The style lists are gone: Settings › Lyrics › Where lyrics show has one switch per place (a place you had switched off stays off)
+- **Magic Dock layout, straight on the dock (Edit Magic Dock)** — drag its edges to make it taller / shorter and wider / narrower, drag it along its edge (it snaps back to the centre) or push it onto another screen edge — bottom, top, left or right, where it becomes a column with its dots, reflections and names turned to suit — show more or fewer apps with − / +, pin it so it always stays out (right-click › Pin; windows can keep clear of it), drag an app onto the desktop for a launcher there, Reset layout; the Pick apps list is one simple list now (your apps first, drag to reorder, then every app A–Z) and its scrolling no longer sticks
+- **Keys, one system for every button** — the mic button is IKARUS Glass now and lives with the island — drag it to any screen corner (it snaps in, on any screen), beside the island or onto the Magic Dock (and off again), right-click for the corners, bigger / smaller and Hide; it still mutes / unmutes with the red slash, keeps an Elgato Wave in step and follows mutes made anywhere; it comes back where you had it
+- **Resize anything in edit mode** — press the rim of a key (the mic, pin and search buttons, the keys inside the island, the dock's round keys) or the island's round ends and drag, or pinch on a touch screen — each keeps its own size, all listed in Settings › Island › Buttons and sizes with ↺
+- **Tidier settings** — Settings › Lyrics starts with the lyrics switch, then Where lyrics show, Look, Timing and gaps, Text and colour, Desktop lyrics and Two singers — four style drop-downs became three switches; rows that did nothing you could see (Glitch-write new lines, Duet lean) and engine settings (Get pages ready, Free unused pages after, Give memory back — they keep running at their best setting) are gone, and settings left over from removed features are cleared from your config by themselves
+- **Playtime stickers in your game cases look like real stickers now** — die-cut with a white edge, glossy, a little crooked, one corner peeling up, a soft shadow on the case — and they're earned in metal tiers: 10 hours bronze, 50 hours silver, 100 hours diamond and 1000 hours platinum (holographic foil). The "first session" one is gone
 
-**New**
-
-- IKARUS Music, revamped: four clear views — Albums, Artists (new), Songs and Collections (new) — on one IKARUS Glass switch, each with its own sort; an album now flows from one song into the next with no silence (gapless, for real); drag any song onto the island and it plays there
-- Collections: make your own, name them, give each one your own picture as its cover, pin them to the top, keep them in folders and in your own order, add / remove / reorder their songs (drag them, or Move up / down); Spotify songs can sit in them too (add the song Spotify is playing, or search Spotify) and play in Spotify; your old playlists come along by themselves
-- Fullscreen lyrics: the ⛶ key on Now playing or on the dashboard's Lyrics card — with the album or lyrics only, previous / play / next, shuffle, repeat, seek and volume on one glass bar that fades away when you don't touch it; press ⛶ again (or F) for the whole screen; works for IKARUS Music and for Spotify or your browser (a key the player can't do is greyed out); on a controller A plays / pauses, LB / RB skip, Y shuffles, X repeats, B leaves
-- Equaliser (off until you turn it on): a preset or your own 5-band curve for IKARUS Music's songs — or for every app, Spotify included — in Settings › Music › Equaliser or with the EQ key on Now playing
-- One lyric look everywhere — the IKARUS look: the sung words fill letter by letter with a soft glow, the lines around them fade softer, round dots count down the breaks, and in a duet the lead singer sits on the left edge and the second singer on the right edge, found by itself — on the desktop, the dashboard, IKARUS Music, the island card, the small island and the lock screen. The style lists are gone: Settings › Lyrics › Where lyrics show has one switch per place (a place you had switched off stays off)
-- Magic Dock layout, straight on the dock (Edit Magic Dock): drag its edges to make it taller / shorter and wider / narrower, drag it along its edge (it snaps back to the centre) or push it onto another screen edge — bottom, top, left or right, where it becomes a column with its dots, reflections and names turned to suit — show more or fewer apps with − / +, pin it so it always stays out (right-click › Pin; windows can keep clear of it), drag an app onto the desktop for a launcher there, Reset layout; the Pick apps list is one simple list now (your apps first, drag to reorder, then every app A–Z) and its scrolling no longer sticks
-- Keys, one system for every button: the mic button is IKARUS Glass now and lives with the island — drag it to any screen corner (it snaps in, on any screen), beside the island or onto the Magic Dock (and off again), right-click for the corners, bigger / smaller and Hide; it still mutes / unmutes with the red slash, keeps an Elgato Wave in step and follows mutes made anywhere; it comes back where you had it
-- Resize anything in edit mode: press the rim of a key (the mic, pin and search buttons, the keys inside the island, the dock's round keys) or the island's round ends and drag, or pinch on a touch screen — each keeps its own size, all listed in Settings › Island › Buttons and sizes with ↺
-- Tidier settings: Settings › Lyrics starts with the lyrics switch, then Where lyrics show, Look, Timing and gaps, Text and colour, Desktop lyrics and Two singers — four style drop-downs became three switches; rows that did nothing you could see (Glitch-write new lines, Duet lean) and engine settings (Get pages ready, Free unused pages after, Give memory back — they keep running at their best setting) are gone, and settings left over from removed features are cleared from your config by themselves
-- Playtime stickers in your game cases look like real stickers now: die-cut with a white edge, glossy, a little crooked, one corner peeling up, a soft shadow on the case — and they're earned in metal tiers: 10 hours bronze, 50 hours silver, 100 hours diamond and 1000 hours platinum (holographic foil). The "first session" one is gone
-- The Music page's Queue card: move a song up or down, take it out, clear the queue, and see Recently played under it
-- Duet lyrics on your desktop: move each singer on their own — in the island card's lyrics panel pick Move: Both, Left singer or Right singer, and the arrows move just that side (hold to keep going); Reset puts both singers back
-- Lyrics in the island card on / off: a switch right under the Desktop lyrics one in the card's lyrics panel (and in Settings › Lyrics); turning it back on brings them back as they were
-- You can tell the island is pinned: a small, faint pin mark sits in the island's round end while it's pinned, and the pin button beside it glows in its ON glass with a filled pin — gone the moment you unpin (the button, the card's pin or Settings). Settings › Island › Behaviour › "Show that it is pinned"
-- The island makes way for the app launcher, Control Station and the tray: when one opens where the island is (from the Magic Dock, the Meta key or a panel), the island tucks away — pinned too, and a song change or a notification doesn't bring it out over it — and comes back the moment it closes. Settings › Island › Behaviour › "Make way for pop-ups"
-- Switching pages in IKARUS Settings morphs: the page you leave eases out as the new one rises in with a slight scale and fade (Settings › Island › Look › Page morph)
-- What's new shows what changed under the hood: every version says in plain words what was rebuilt underneath and why it's faster, lighter or safer, with then-vs-now cards side by side (the old number, the new one counting down to it, bars that glide from one to the other); Everything since 1.0 adds a chart of every measured speed-up from 1.0 to now and a then-vs-now card for each. Every number is marked measured, combined or not timed (where nothing was timed it says so), and every speed view says it was measured on a Steam Deck (LCD, SteamOS) — your PC can be very different
-
-**Changed**
-
-- The Music page is simpler: the CD, Turntable, Jukebox and Pills views and the "Views in the bar" menu are gone (the records, dragging a song onto the island and scratching a record stay); its view switch and song bar are IKARUS Glass (no more white pill or white knob)
-- The small island's lyrics now glow and move like the big ones: the sung letters glow in the singer's colour (or white), each letter lifts a touch and settles as it's sung, and every new line glides in — with no more repaints of the island than before (fewer, in fact). Settings › Lyrics: "Glow in the island" and "Letter rise in the island"
-- A little more room inside the island: covers, video thumbnails, the call keys, the pin / search keys inside it and notification photos keep an even gap from the island's round ends at every Island size (nothing sits right on the edge any more), and a new card no longer makes the island resize twice — it morphs to its final size in one motion
-- Pins read at a glance everywhere: an outline pin when something isn't pinned, a filled one when it is (the dashboard, the pin chip, the key inside the island, the Magic Dock), and the pin chip morphs in and out without a flicker
-- The Magic Dock's corner keys (the app launcher and Control Station at the top) tuck away into their screen corner unless you hold or pin them (right-click › Pin): they slide in diagonally and wait there as a thin black sliver, like the island
-- IKARUS Light Glass is clear glass now — no tint, no white wash, clear key bodies — and the Transparent theme is gone (if you used it, you're on Light Glass)
-- The dashboard stays open while you're on the Magic Dock
-- A little faster everywhere: the island gets to its first frame sooner (its app mode is made the first time you scroll on it), a notification from an app you've already seen shows its badge at once instead of drawing it again, and the Magic Dock draws each frame about a fifth faster while the icons magnify — the same picture, pixel for pixel
-
-**Bugs fixed**
+<details><summary><b>Bug fixes</b> · 9</summary>
 
 - Pressed or held buttons no longer show a thin black line down the middle: the dark themes' inner shadows are drawn without the blur that left a seam, and glass keys no longer shrink when pressed
 - Opening a game case: no more black line — the empty player tray that slides out had a dark stripe down its middle, and the case's lid showed as a thin black line as it swung past upright; the lid now shows its plastic edge
@@ -377,50 +351,63 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - The search orb beside the island always shows up after IKARUS starts — it could lose a race with the pin chip at start-up
 - The mic button no longer ends up off the screen after you leave a bigger monitor: it stays on the screen it's on, and your spot on the big screen is kept for when it's back
 
+</details>
+
+<details><summary><b>Changed</b> · 8</summary>
+
+- The Music page is simpler: the CD, Turntable, Jukebox and Pills views and the "Views in the bar" menu are gone (the records, dragging a song onto the island and scratching a record stay); its view switch and song bar are IKARUS Glass (no more white pill or white knob)
+- The small island's lyrics now glow and move like the big ones: the sung letters glow in the singer's colour (or white), each letter lifts a touch and settles as it's sung, and every new line glides in — with no more repaints of the island than before (fewer, in fact). Settings › Lyrics: "Glow in the island" and "Letter rise in the island"
+- A little more room inside the island: covers, video thumbnails, the call keys, the pin / search keys inside it and notification photos keep an even gap from the island's round ends at every Island size (nothing sits right on the edge any more), and a new card no longer makes the island resize twice — it morphs to its final size in one motion
+- Pins read at a glance everywhere: an outline pin when something isn't pinned, a filled one when it is (the dashboard, the pin chip, the key inside the island, the Magic Dock), and the pin chip morphs in and out without a flicker
+- The Magic Dock's corner keys (the app launcher and Control Station at the top) tuck away into their screen corner unless you hold or pin them (right-click › Pin): they slide in diagonally and wait there as a thin black sliver, like the island
+- IKARUS Light Glass is clear glass now — no tint, no white wash, clear key bodies — and the Transparent theme is gone (if you used it, you're on Light Glass)
+- The dashboard stays open while you're on the Magic Dock
+- A little faster everywhere: the island gets to its first frame sooner (its app mode is made the first time you scroll on it), a notification from an app you've already seen shows its badge at once instead of drawing it again, and the Magic Dock draws each frame about a fifth faster while the icons magnify — the same picture, pixel for pixel
+
+</details>
+
+<details><summary><b>More new</b> · 7</summary>
+
+- The Music page's Queue card: move a song up or down, take it out, clear the queue, and see Recently played under it
+- Duet lyrics on your desktop: move each singer on their own — in the island card's lyrics panel pick Move: Both, Left singer or Right singer, and the arrows move just that side (hold to keep going); Reset puts both singers back
+- Lyrics in the island card on / off: a switch right under the Desktop lyrics one in the card's lyrics panel (and in Settings › Lyrics); turning it back on brings them back as they were
+- You can tell the island is pinned: a small, faint pin mark sits in the island's round end while it's pinned, and the pin button beside it glows in its ON glass with a filled pin — gone the moment you unpin (the button, the card's pin or Settings). Settings › Island › Behaviour › "Show that it is pinned"
+- The island makes way for the app launcher, Control Station and the tray: when one opens where the island is (from the Magic Dock, the Meta key or a panel), the island tucks away — pinned too, and a song change or a notification doesn't bring it out over it — and comes back the moment it closes. Settings › Island › Behaviour › "Make way for pop-ups"
+- Switching pages in IKARUS Settings morphs: the page you leave eases out as the new one rises in with a slight scale and fade (Settings › Island › Look › Page morph)
+- What's new shows what changed under the hood: every version says in plain words what was rebuilt underneath and why it's faster, lighter or safer, with then-vs-now cards side by side (the old number, the new one counting down to it, bars that glide from one to the other); Everything since 1.0 adds a chart of every measured speed-up from 1.0 to now and a then-vs-now card for each. Every number is marked measured, combined or not timed (where nothing was timed it says so), and every speed view says it was measured on a Steam Deck (LCD, SteamOS) — your PC can be very different
+
+</details>
+
 ## IKARUS 1.9 — IKARUS Overhaul · Part 2
 
 *13 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - Three themes — IKARUS Light Glass (clear glass, no tint anywhere), Dark Glass (one dark tint everywhere, title bars too) and Full Black — plus one Global tint colour on top of any of them, all picked in Settings › Look & sound › Theme; your own themes are one small file each and show up there too
-- Day / night: a sun / moon tile in the dashboard's Control Centre (and a switch in Settings) swaps Light Glass and Dark Glass at once and keeps your tint; changing by the clock (sunrise / sunset or your own times) is there too, off until you switch it on
-- The IKARUS orb is remade: clear liquid glass with a thin bright rim (no dark outline) and real liquid inside — blood deep red and thick, slime glowing, venom black and glossy, water clear with moving caustics, prismatic oil as a smooth rainbow slick — with a bright meniscus where it meets the glass; it leans toward your pointer, wobbles when you click it and bounces with IKARUS's voice, and it costs about half as much graphics power as before
-- IKARUS greets you when you log in and every time you unlock: the 5-second intro plays again (IKARUS OS turns into WELCOME BACK, "Good evening, sir", then the wing flies into the island). Any key or click skips it; Settings has a switch for each
-- Edit Magic Dock: right-click the dock or one of its round keys › Edit Magic Dock (or add the pencil Edit key). The dock stays up, every app and key gets a small × to take it off, drag apps and keys to move them, and a glass bar above the dock has Add (a library of live previews: the keys that aren't on, a sun / moon day-night key, your apps), Reset to default and Done (or Esc). The small island's widgets edit the same way: drag one beside the island to move it (past the middle it changes side), × removes it, + opens the same library with live previews, ↺ resets, ✓ is done — the dashboard, the dock and the island now share one edit mode, and every change saves at once
+- **Day / night** — a sun / moon tile in the dashboard's Control Centre (and a switch in Settings) swaps Light Glass and Dark Glass at once and keeps your tint; changing by the clock (sunrise / sunset or your own times) is there too, off until you switch it on
+- **The IKARUS orb is remade** — clear liquid glass with a thin bright rim (no dark outline) and real liquid inside — blood deep red and thick, slime glowing, venom black and glossy, water clear with moving caustics, prismatic oil as a smooth rainbow slick — with a bright meniscus where it meets the glass; it leans toward your pointer, wobbles when you click it and bounces with IKARUS's voice, and it costs about half as much graphics power as before
+- **IKARUS greets you when you log in and every time you unlock** — the 5-second intro plays again (IKARUS OS turns into WELCOME BACK, "Good evening, sir", then the wing flies into the island). Any key or click skips it; Settings has a switch for each
+- **Edit Magic Dock** — right-click the dock or one of its round keys › Edit Magic Dock (or add the pencil Edit key). The dock stays up, every app and key gets a small × to take it off, drag apps and keys to move them, and a glass bar above the dock has Add (a library of live previews: the keys that aren't on, a sun / moon day-night key, your apps), Reset to default and Done (or Esc). The small island's widgets edit the same way: drag one beside the island to move it (past the middle it changes side), × removes it, + opens the same library with live previews, ↺ resets, ✓ is done — the dashboard, the dock and the island now share one edit mode, and every change saves at once
 - The pin chip and the search orb beside the island each have their own pin (right-click › Pin · always beside the island). Pinning the island no longer decides whether they show; unpinned they still appear on hover
-- A game's page in the Library opens with its facts already there: time to beat (main, + extras, 100 %), the SteamDB rating, ProtonDB, the Deck rating, size, last played and achievements as small glass chips — anything still on its way fades into its own spot as it arrives, all at once instead of one after another
-- New liquid glass everywhere (island, dashboard, Magic Dock, Spotlight, IKARUS Settings): clear glass with a thin bright rim lit from the top left and a softer catch-light at the bottom right, light bending in along the edges, round glass buttons, capsule switches with a glass knob that turns into a dark lens when on, capsule sliders with a lit fill and a glass knob, and glass search capsules — on every tint, with Pure Black staying flat and solid
-- Tours: a short Welcome tour after installing (the island, the Magic Dock, the dashboard, IKARUS's voice and Settings) and a What's new tour once after an update — each new thing shown for real on your own screen. Replay any of them, or the Grand Tour, from IKARUS Settings › System › Help › Tours
-- What's new for every version, from 1.0 to 1.9: each one tells you what changed, shows it to you for real on your own screen, and lists what got faster with the measured numbers (before → after). After an update only the new version's one plays, once — every version stays in What's new as a glass timeline with Show me and Faster
-- The IKARUS guide, rewritten as a proper user guide: getting started, every part, IKARUS Settings page by page, things to say, automations and Lockdown, widgets and plugins, troubleshooting with IKARUS Doctor, and what stays on your PC
-- Safe mode: if the island crashes twice in a row, it starts without plugins and installed widgets and tells you which one was loading — IKARUS Settings › System › Safe mode turns them back on (on by default: it's protection)
-- Restore points: dated copies of IKARUS's settings (“Yesterday 21:40 · Today 09:12”) in IKARUS Settings › System › Restore — see which settings changed, restore one (it asks first and only restarts what it has to) or delete it; switch Keep restore points on to have the autosave make them, they stay on this PC
+- **A game's page in the Library opens with its facts already there** — time to beat (main, + extras, 100 %), the SteamDB rating, ProtonDB, the Deck rating, size, last played and achievements as small glass chips — anything still on its way fades into its own spot as it arrives, all at once instead of one after another
+- **New liquid glass everywhere (island, dashboard, Magic Dock, Spotlight, IKARUS Settings)** — clear glass with a thin bright rim lit from the top left and a softer catch-light at the bottom right, light bending in along the edges, round glass buttons, capsule switches with a glass knob that turns into a dark lens when on, capsule sliders with a lit fill and a glass knob, and glass search capsules — on every tint, with Pure Black staying flat and solid
+- **Tours** — a short Welcome tour after installing (the island, the Magic Dock, the dashboard, IKARUS's voice and Settings) and a What's new tour once after an update — each new thing shown for real on your own screen. Replay any of them, or the Grand Tour, from IKARUS Settings › System › Help › Tours
+- **What's new for every version, from 1.0 to 1.9** — each one tells you what changed, shows it to you for real on your own screen, and lists what got faster with the measured numbers (before → after). After an update only the new version's one plays, once — every version stays in What's new as a glass timeline with Show me and Faster
+- **The IKARUS guide, rewritten as a proper user guide** — getting started, every part, IKARUS Settings page by page, things to say, automations and Lockdown, widgets and plugins, troubleshooting with IKARUS Doctor, and what stays on your PC
+- **Safe mode** — if the island crashes twice in a row, it starts without plugins and installed widgets and tells you which one was loading — IKARUS Settings › System › Safe mode turns them back on (on by default: it's protection)
+- **Restore points** — dated copies of IKARUS's settings (“Yesterday 21:40 · Today 09:12”) in IKARUS Settings › System › Restore — see which settings changed, restore one (it asks first and only restarts what it has to) or delete it; switch Keep restore points on to have the autosave make them, they stay on this PC
 
-**New**
+<details><summary><b>Bug fixes</b> · 4</summary>
 
-- Three themes — IKARUS Light Glass (clear glass, no tint anywhere), Dark Glass (one dark tint everywhere, title bars too) and Full Black — plus one Global tint colour on top of any of them, all picked in Settings › Look & sound › Theme; your own themes are one small file each and show up there too
-- Day / night: a sun / moon tile in the dashboard's Control Centre (and a switch in Settings) swaps Light Glass and Dark Glass at once and keeps your tint; changing by the clock (sunrise / sunset or your own times) is there too, off until you switch it on
-- The IKARUS orb is remade: clear liquid glass with a thin bright rim (no dark outline) and real liquid inside — blood deep red and thick, slime glowing, venom black and glossy, water clear with moving caustics, prismatic oil as a smooth rainbow slick — with a bright meniscus where it meets the glass; it leans toward your pointer, wobbles when you click it and bounces with IKARUS's voice, and it costs about half as much graphics power as before
-- IKARUS greets you when you log in and every time you unlock: the 5-second intro plays again (IKARUS OS turns into WELCOME BACK, "Good evening, sir", then the wing flies into the island). Any key or click skips it; Settings has a switch for each
-- Edit Magic Dock: right-click the dock or one of its round keys › Edit Magic Dock (or add the pencil Edit key). The dock stays up, every app and key gets a small × to take it off, drag apps and keys to move them, and a glass bar above the dock has Add (a library of live previews: the keys that aren't on, a sun / moon day-night key, your apps), Reset to default and Done (or Esc). The small island's widgets edit the same way: drag one beside the island to move it (past the middle it changes side), × removes it, + opens the same library with live previews, ↺ resets, ✓ is done — the dashboard, the dock and the island now share one edit mode, and every change saves at once
-- The pin chip and the search orb beside the island each have their own pin (right-click › Pin · always beside the island). Pinning the island no longer decides whether they show; unpinned they still appear on hover
-- A game's page in the Library opens with its facts already there: time to beat (main, + extras, 100 %), the SteamDB rating, ProtonDB, the Deck rating, size, last played and achievements as small glass chips — anything still on its way fades into its own spot as it arrives, all at once instead of one after another
-- New liquid glass everywhere (island, dashboard, Magic Dock, Spotlight, IKARUS Settings): clear glass with a thin bright rim lit from the top left and a softer catch-light at the bottom right, light bending in along the edges, round glass buttons, capsule switches with a glass knob that turns into a dark lens when on, capsule sliders with a lit fill and a glass knob, and glass search capsules — on every tint, with Pure Black staying flat and solid
-- Tours: a short Welcome tour after installing (the island, the Magic Dock, the dashboard, IKARUS's voice and Settings) and a What's new tour once after an update — each new thing shown for real on your own screen. Replay any of them, or the Grand Tour, from IKARUS Settings › System › Help › Tours
-- What's new for every version, from 1.0 to 1.9: each one tells you what changed, shows it to you for real on your own screen, and lists what got faster with the measured numbers (before → after). After an update only the new version's one plays, once — every version stays in What's new as a glass timeline with Show me and Faster
-- The IKARUS guide, rewritten as a proper user guide: getting started, every part, IKARUS Settings page by page, things to say, automations and Lockdown, widgets and plugins, troubleshooting with IKARUS Doctor, and what stays on your PC
-- Safe mode: if the island crashes twice in a row, it starts without plugins and installed widgets and tells you which one was loading — IKARUS Settings › System › Safe mode turns them back on (on by default: it's protection)
-- Restore points: dated copies of IKARUS's settings (“Yesterday 21:40 · Today 09:12”) in IKARUS Settings › System › Restore — see which settings changed, restore one (it asks first and only restarts what it has to) or delete it; switch Keep restore points on to have the autosave make them, they stay on this PC
-- Edit libraries open faster: previews load in the background and stay ready for a moment if you open the library again
-- A tour that starts by itself never takes your keyboard (click its card to use the keys), never starts during a game or while you type, What's new shows only once after a real update (never after a restart); its keys are the same liquid-glass keys as the rest of IKARUS
-- IKARUS Settings › Lock & login now has the welcome back's own switches: when you log in, and when you unlock
-- What's new opens on “You're on IKARUS 1.9” and a 1.0 → 1.9 card with how much faster IKARUS got — start-up, idle CPU, memory and frame times — from the measured numbers of every version, each figure marked measured or combined
-- What's new shows each version's major features first, then one Fixes & tweaks row with an arrow that opens to every bug fix, hotfix and tweak
-- Everything since 1.0: one view with every version's major features in order, each with its Fixes & tweaks row, and the total speed-up on top — Settings › System › Help and What's new in the dashboard's Help
-- Coming next: IKARUS Overhaul Part 3 is IKARUS 2.0 — to be announced
+- The Magic Dock's app icons no longer sit in translucent squares: App tiles is now None by default (Glass and Outline are still in Settings › Dock › Look)
+- The Magic Dock's round keys (the IKARUS wing, KDE Control Station, the tray arrow) the pin chip and the search orb beside the island no longer show a faint square inside their circle
+- Every button in the island card, the dashboard (Vision too), Games and IKARUS Music is now the same liquid-glass key — a clear lens with a bright rim and an inner indent — and an ON or main key (play / pause, a pinned pin, a lit toggle, a selected tab) is brighter glass with a soft glow in your theme's light instead of a solid white disc, on every theme
+- The highlight on the island card's Now page fits inside its capsule again — no shadow spilling over the rounded edge — and every capsule in the card, the hub and the dashboard does the same
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 23</summary>
 
 - The island and its big card are now built from small, tidy parts — one for the voice, the commands, the orb, the pop-ups, each tab of the card … — with the same look and behaviour, so every part is easier to customise and extend
 - The Magic Dock is shorter (90 px instead of 101 at full size) and, with no tiles behind them, its app icons are about 30 % bigger: they fill their slot instead of leaving room for a tile (Settings › Magic Dock › Icon size, 60–100 %), and a key whose pop-up is open stays lit — the tray arrow turns over on a spring while the tray is open
@@ -446,60 +433,143 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - The island itself is now built from small, separate parts — its window and screens, hiding away, its look, shortcuts and controllers, notifications and alerts, away and welcome back, the lock screen's summary — so new features slot in cleanly; it works exactly as before and starts just as fast
 - The island's settings are now built from small, separate parts, one per page, so new pages and options slot in cleanly; every page looks and works exactly as before, and each one only loads the first time you open it
 
-**Bugs fixed**
+</details>
 
-- The Magic Dock's app icons no longer sit in translucent squares: App tiles is now None by default (Glass and Outline are still in Settings › Dock › Look)
-- The Magic Dock's round keys (the IKARUS wing, KDE Control Station, the tray arrow) the pin chip and the search orb beside the island no longer show a faint square inside their circle
-- Every button in the island card, the dashboard (Vision too), Games and IKARUS Music is now the same liquid-glass key — a clear lens with a bright rim and an inner indent — and an ON or main key (play / pause, a pinned pin, a lit toggle, a selected tab) is brighter glass with a soft glow in your theme's light instead of a solid white disc, on every theme
-- The highlight on the island card's Now page fits inside its capsule again — no shadow spilling over the rounded edge — and every capsule in the card, the hub and the dashboard does the same
+<details><summary><b>More new</b> · 7</summary>
+
+- Edit libraries open faster: previews load in the background and stay ready for a moment if you open the library again
+- A tour that starts by itself never takes your keyboard (click its card to use the keys), never starts during a game or while you type, What's new shows only once after a real update (never after a restart); its keys are the same liquid-glass keys as the rest of IKARUS
+- IKARUS Settings › Lock & login now has the welcome back's own switches: when you log in, and when you unlock
+- What's new opens on “You're on IKARUS 1.9” and a 1.0 → 1.9 card with how much faster IKARUS got — start-up, idle CPU, memory and frame times — from the measured numbers of every version, each figure marked measured or combined
+- What's new shows each version's major features first, then one Fixes & tweaks row with an arrow that opens to every bug fix, hotfix and tweak
+- Everything since 1.0: one view with every version's major features in order, each with its Fixes & tweaks row, and the total speed-up on top — Settings › System › Help and What's new in the dashboard's Help
+- Coming next: IKARUS Overhaul Part 3 is IKARUS 2.0 — to be announced
+
+</details>
 
 ## IKARUS 1.8 — IKARUS Overhaul · Part 1
 
 *13 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - Lyrics that feel sung — each word lights up and its letters rise as it's sung, round dots count down the breaks and in a duet each singer has their own side and colour — on the desktop, the dashboard + IKARUS Music, the island card and the small island (1.9 made them one IKARUS look)
-- The Grand Tour: one guided tour of the Dynamic Island and all of IKARUS OS in four chapters — IKARUS arriving on your desktop, the island, every part of IKARUS OS shown for real, and the numbers
-- Three layouts for the dashboard's Home, switched live with a smooth glide: Orb first (the new default — IKARUS big in the middle, Now playing and lyrics on the left, the clock and your devices on the right), Tight bento (Now playing across the top, the cards packed under it) and Big hero (a big album and clock scene on top, small cards underneath)
-- Every dashboard page is made of cards now, like Home: IKARUS, Music, Wallpapers, Shopping, Chats and Connect — in Edit drag a card anywhere (the others glide out of the way and it stays in the column you put it in), drag its corner to resize it (it snaps to Small, Medium, Large or Wide, and down to the page's bottom edge), or use its S M L W and ↕ keys, fold it to its title, or hide it with × and bring it back with Add a card
-- Game cases that show their life: the games you play a lot look used — rubbed corners, scuffs along the hinge, fine scratches in the clear sleeve — and cases you haven't touched in months gather a little dust (taking one off the shelf wipes it)
-- Games shelf: arrange it your way from Shelf ▾ › Arrange — By drive (a shelf for each drive with how full it is printed on its edge, then the games you own that aren't installed), By series (sequels stand together between metal bookends), By colour (the rainbow shelf, from each cover's colour) or A – Z
-- Shelf ▾ › Stats: a glass sheet with your whole collection — games, hours, per store, per drive, most played, never played and finished
-- Messages in the dashboard: every chat IKARUS has seen in one place — WhatsApp, Snapchat, texts from your phone, Telegram, Discord and more — newest first, with unread counts, a search box and pinned chats on top (right-click or hold a chat)
-- Dashboard cards open into their page: tap Now playing, Playing now or Jump back in, System, This device, Storage, Batteries or Messages on Home and the card grows into its page as one piece of glass — its own content fades as it grows, the page settles in once it's nearly there, and the other cards stay exactly where they are. Esc, B on a controller, the mouse's back key or Home on the rail shrinks the page back into the same card, and going back halfway turns it round smoothly. Settings › Dashboard › Cards open into their page (on) switches it off
-- The island morphs: a notification, the volume, a new song or a timer no longer swaps in — the pill stretches into it as one capsule of glass on a soft spring (wider first, then taller, a little stretch as it moves), the pill's content fades away early and the new content fades in once the island is most of the way there, then it shrinks back into the pill the same way. Opening and closing the big card does the same, and so do the AI orb, the app dock and the pill changing cards. A second notification arriving while one shows changes in place with a small swell, the volume just updates as you scroll, and anything can change its mind halfway and turn round smoothly. It never moves while it's tucked away; Settings › Island › Morphing island (on) switches it off
-- Plugins: anyone can now add to IKARUS — a card on the dashboard's Home, a live card or a pop-up on the island, results in Spotlight, or something that reacts to songs, games and timers — without touching IKARUS itself; every plugin stays off until you switch it on, and Settings shows what it asks for first
-- A new dashboard look, Vision (IKARUS Settings › Dashboard › Look): the glass sits only behind the content, the page rail floats on its own as a glass pill of big round keys to the left of it (Help, Pin and Close at its foot), no header row, the regular Magic Dock with a round Edit key beside it, and the rail floats in from the left a beat after the dashboard opens; moving, resizing, Dashboard size and pinning work as before
-- Automations: “when this happens, if that's true, do these” — no AI needed. When you go away (after a few idle minutes or when the screen locks), come back, lock or unlock, a game starts or closes, a time of day, the battery runs low, you plug in or unplug, a song starts, an app opens, a Bluetooth device or your phone connects
-- Lockdown: the desktop looks completely normal, but the first touch — a key, the mouse, the screen or a game pad — locks the screen and tells your phone “Someone touched your device — locked at 14:02”
-- Widgets for the Magic Dock, the island and Home: one kind of widget that works in all three places, added from each place's Edit library — every widget shows a preview of what it looks like before you add it
-- The Widget Store in IKARUS Settings › Widgets: your widgets with their picture, who made them, their version, what they ask for and a Verified / Unverified badge, Update and Remove — plus widgets from a store address you can set (empty by default, so nothing goes online)
-- Heat guard on the Steam Deck: when the Deck passes 90 °C outside a game, IKARUS turns its power down a step and gives back exactly your own setting once it's under 80 °C; in a game it only steps in at 98 °C, just before the Deck would switch itself off — on by default, IKARUS Settings › System › Power + heat
-- Cool mode: live wallpapers rest behind windows and IKARUS's own background work waits, to keep the PC cooler and quieter — switch it on yourself, or let it start by itself on battery or when it's hot; the island tells you when it starts and ends, and everything goes back exactly as it was
-- Freshen Steam: when Steam has been hidden for hours and its screens have grown big, IKARUS reloads them once (never during a game) to give the memory back — plus a Freshen Steam key on the System page
+- **The Grand Tour** — one guided tour of the Dynamic Island and all of IKARUS OS in four chapters — IKARUS arriving on your desktop, the island, every part of IKARUS OS shown for real, and the numbers
+- **Three layouts for the dashboard's Home, switched live with a smooth glide** — Orb first (the new default — IKARUS big in the middle, Now playing and lyrics on the left, the clock and your devices on the right), Tight bento (Now playing across the top, the cards packed under it) and Big hero (a big album and clock scene on top, small cards underneath)
+- **Every dashboard page is made of cards now, like Home** — IKARUS, Music, Wallpapers, Shopping, Chats and Connect — in Edit drag a card anywhere (the others glide out of the way and it stays in the column you put it in), drag its corner to resize it (it snaps to Small, Medium, Large or Wide, and down to the page's bottom edge), or use its S M L W and ↕ keys, fold it to its title, or hide it with × and bring it back with Add a card
+- **Game cases that show their life** — the games you play a lot look used — rubbed corners, scuffs along the hinge, fine scratches in the clear sleeve — and cases you haven't touched in months gather a little dust (taking one off the shelf wipes it)
+- **Games shelf** — arrange it your way from Shelf ▾ › Arrange — By drive (a shelf for each drive with how full it is printed on its edge, then the games you own that aren't installed), By series (sequels stand together between metal bookends), By colour (the rainbow shelf, from each cover's colour) or A – Z
+- **Shelf ▾ › Stats** — a glass sheet with your whole collection — games, hours, per store, per drive, most played, never played and finished
+- **Messages in the dashboard** — every chat IKARUS has seen in one place — WhatsApp, Snapchat, texts from your phone, Telegram, Discord and more — newest first, with unread counts, a search box and pinned chats on top (right-click or hold a chat)
+- **Dashboard cards open into their page** — tap Now playing, Playing now or Jump back in, System, This device, Storage, Batteries or Messages on Home and the card grows into its page as one piece of glass — its own content fades as it grows, the page settles in once it's nearly there, and the other cards stay exactly where they are. Esc, B on a controller, the mouse's back key or Home on the rail shrinks the page back into the same card, and going back halfway turns it round smoothly. Settings › Dashboard › Cards open into their page (on) switches it off
+- **The island morphs** — a notification, the volume, a new song or a timer no longer swaps in — the pill stretches into it as one capsule of glass on a soft spring (wider first, then taller, a little stretch as it moves), the pill's content fades away early and the new content fades in once the island is most of the way there, then it shrinks back into the pill the same way. Opening and closing the big card does the same, and so do the AI orb, the app dock and the pill changing cards. A second notification arriving while one shows changes in place with a small swell, the volume just updates as you scroll, and anything can change its mind halfway and turn round smoothly. It never moves while it's tucked away; Settings › Island › Morphing island (on) switches it off
+- **Plugins** — anyone can now add to IKARUS — a card on the dashboard's Home, a live card or a pop-up on the island, results in Spotlight, or something that reacts to songs, games and timers — without touching IKARUS itself; every plugin stays off until you switch it on, and Settings shows what it asks for first
+- **A new dashboard look, Vision (IKARUS Settings › Dashboard › Look)** — the glass sits only behind the content, the page rail floats on its own as a glass pill of big round keys to the left of it (Help, Pin and Close at its foot), no header row, the regular Magic Dock with a round Edit key beside it, and the rail floats in from the left a beat after the dashboard opens; moving, resizing, Dashboard size and pinning work as before
+- **Automations** — “when this happens, if that's true, do these” — no AI needed. When you go away (after a few idle minutes or when the screen locks), come back, lock or unlock, a game starts or closes, a time of day, the battery runs low, you plug in or unplug, a song starts, an app opens, a Bluetooth device or your phone connects
+- **Lockdown** — the desktop looks completely normal, but the first touch — a key, the mouse, the screen or a game pad — locks the screen and tells your phone “Someone touched your device — locked at 14:02”
+- **Widgets for the Magic Dock, the island and Home** — one kind of widget that works in all three places, added from each place's Edit library — every widget shows a preview of what it looks like before you add it
+- **The Widget Store in IKARUS Settings › Widgets** — your widgets with their picture, who made them, their version, what they ask for and a Verified / Unverified badge, Update and Remove — plus widgets from a store address you can set (empty by default, so nothing goes online)
+- **Heat guard on the Steam Deck** — when the Deck passes 90 °C outside a game, IKARUS turns its power down a step and gives back exactly your own setting once it's under 80 °C; in a game it only steps in at 98 °C, just before the Deck would switch itself off — on by default, IKARUS Settings › System › Power + heat
+- **Cool mode** — live wallpapers rest behind windows and IKARUS's own background work waits, to keep the PC cooler and quieter — switch it on yourself, or let it start by itself on battery or when it's hot; the island tells you when it starts and ends, and everything goes back exactly as it was
+- **Freshen Steam** — when Steam has been hidden for hours and its screens have grown big, IKARUS reloads them once (never during a game) to give the memory back — plus a Freshen Steam key on the System page
 
-**New**
+<details><summary><b>Bug fixes</b> · 24</summary>
 
-- Lyrics that feel sung — each word lights up and its letters rise as it's sung, round dots count down the breaks and in a duet each singer has their own side and colour — on the desktop, the dashboard + IKARUS Music, the island card and the small island (1.9 made them one IKARUS look)
-- The Grand Tour: one guided tour of the Dynamic Island and all of IKARUS OS in four chapters — IKARUS arriving on your desktop, the island, every part of IKARUS OS shown for real, and the numbers
-- Three layouts for the dashboard's Home, switched live with a smooth glide: Orb first (the new default — IKARUS big in the middle, Now playing and lyrics on the left, the clock and your devices on the right), Tight bento (Now playing across the top, the cards packed under it) and Big hero (a big album and clock scene on top, small cards underneath)
-- Every dashboard page is made of cards now, like Home: IKARUS, Music, Wallpapers, Shopping, Chats and Connect — in Edit drag a card anywhere (the others glide out of the way and it stays in the column you put it in), drag its corner to resize it (it snaps to Small, Medium, Large or Wide, and down to the page's bottom edge), or use its S M L W and ↕ keys, fold it to its title, or hide it with × and bring it back with Add a card
-- Game cases that show their life: the games you play a lot look used — rubbed corners, scuffs along the hinge, fine scratches in the clear sleeve — and cases you haven't touched in months gather a little dust (taking one off the shelf wipes it)
-- Games shelf: arrange it your way from Shelf ▾ › Arrange — By drive (a shelf for each drive with how full it is printed on its edge, then the games you own that aren't installed), By series (sequels stand together between metal bookends), By colour (the rainbow shelf, from each cover's colour) or A – Z
-- Shelf ▾ › Stats: a glass sheet with your whole collection — games, hours, per store, per drive, most played, never played and finished
-- Messages in the dashboard: every chat IKARUS has seen in one place — WhatsApp, Snapchat, texts from your phone, Telegram, Discord and more — newest first, with unread counts, a search box and pinned chats on top (right-click or hold a chat)
-- Dashboard cards open into their page: tap Now playing, Playing now or Jump back in, System, This device, Storage, Batteries or Messages on Home and the card grows into its page as one piece of glass — its own content fades as it grows, the page settles in once it's nearly there, and the other cards stay exactly where they are. Esc, B on a controller, the mouse's back key or Home on the rail shrinks the page back into the same card, and going back halfway turns it round smoothly. Settings › Dashboard › Cards open into their page (on) switches it off
-- The island morphs: a notification, the volume, a new song or a timer no longer swaps in — the pill stretches into it as one capsule of glass on a soft spring (wider first, then taller, a little stretch as it moves), the pill's content fades away early and the new content fades in once the island is most of the way there, then it shrinks back into the pill the same way. Opening and closing the big card does the same, and so do the AI orb, the app dock and the pill changing cards. A second notification arriving while one shows changes in place with a small swell, the volume just updates as you scroll, and anything can change its mind halfway and turn round smoothly. It never moves while it's tucked away; Settings › Island › Morphing island (on) switches it off
-- Plugins: anyone can now add to IKARUS — a card on the dashboard's Home, a live card or a pop-up on the island, results in Spotlight, or something that reacts to songs, games and timers — without touching IKARUS itself; every plugin stays off until you switch it on, and Settings shows what it asks for first
-- A new dashboard look, Vision (IKARUS Settings › Dashboard › Look): the glass sits only behind the content, the page rail floats on its own as a glass pill of big round keys to the left of it (Help, Pin and Close at its foot), no header row, the regular Magic Dock with a round Edit key beside it, and the rail floats in from the left a beat after the dashboard opens; moving, resizing, Dashboard size and pinning work as before
-- Automations: “when this happens, if that's true, do these” — no AI needed. When you go away (after a few idle minutes or when the screen locks), come back, lock or unlock, a game starts or closes, a time of day, the battery runs low, you plug in or unplug, a song starts, an app opens, a Bluetooth device or your phone connects
-- Lockdown: the desktop looks completely normal, but the first touch — a key, the mouse, the screen or a game pad — locks the screen and tells your phone “Someone touched your device — locked at 14:02”
-- Widgets for the Magic Dock, the island and Home: one kind of widget that works in all three places, added from each place's Edit library — every widget shows a preview of what it looks like before you add it
-- The Widget Store in IKARUS Settings › Widgets: your widgets with their picture, who made them, their version, what they ask for and a Verified / Unverified badge, Update and Remove — plus widgets from a store address you can set (empty by default, so nothing goes online)
-- Heat guard on the Steam Deck: when the Deck passes 90 °C outside a game, IKARUS turns its power down a step and gives back exactly your own setting once it's under 80 °C; in a game it only steps in at 98 °C, just before the Deck would switch itself off — on by default, IKARUS Settings › System › Power + heat
-- Cool mode: live wallpapers rest behind windows and IKARUS's own background work waits, to keep the PC cooler and quieter — switch it on yourself, or let it start by itself on battery or when it's hot; the island tells you when it starts and ends, and everything goes back exactly as it was
-- Freshen Steam: when Steam has been hidden for hours and its screens have grown big, IKARUS reloads them once (never during a game) to give the memory back — plus a Freshen Steam key on the System page
+- Games shelf: a case opens at once even when its disc has to be made first; the disc clicks onto its hub a moment later instead of the case waiting half-open
+- Lyrics are on time with music from a web browser: the browser only says where the song is in whole seconds, which left the lyrics up to a second behind — IKARUS now finds the exact moment and keeps to it
+- Music in a web browser (Spotify, YouTube Music …): each new song gets its own lyrics — it used to keep the lyrics and the timing of the song before, or show none
+- Holding a volume key: the volume stops when you let go — it no longer keeps moving for a moment afterwards
+- Pinned dashboard: no more clear, unblurred square in the glass and no dark strip on the left edge of Now playing
+- The tour no longer crashes the island when it highlights something (it could happen on the very first start)
+- Pausing a song no longer keeps the IKARUS Music page redrawing for several seconds: the record now brakes to a stop in about a second, then nothing moves
+- Opening IKARUS Music with a controller (LB / RB) starts on the view buttons instead of the search box, and an empty search box no longer keeps a blinking cursor that redrew the page 60 times a second
+- Games shelf: no more grey squares behind the cases, the drawer's pull or the disc sleeves under the pointer — a case catches a little more light instead
+- A fresh install and Settings now agree on every default: the wake word shows as on, the brain as automatic, and the turntable speed and an old orange accent no longer slip back in
+- Games shelf: screenshots saved with transparency now get their small copy for a case's booklet like the rest (they were scaled down from the full picture every time a page turned)
+- Settings: a “&” in a setting's description (e.g. “Look & feel”) no longer blanks the whole text
+- The island no longer has a thin dark line along its top edge: its glassy highlight now starts at the very edge instead of a pixel inside it
+- The pin next to the island no longer flashes nearly white on hover: it lights up as gently as the island does
+- Lyrics: as a word is sung its letters now rise one by one and settle back, with a soft glow behind the letter being sung (Settings › Lyrics › Letters rise one by one)
+- Lyrics: the dots in instrumental breaks are now round, softly lit balls — each one lights up, rises and lands in turn — on the desktop, the dashboard, the island card and the small island
+- Desktop lyrics no longer freeze for a moment when a new song starts
+- Lyrics: each singer's colour can come from the album, a colour you pick, or plain white (Settings › Lyrics › Two singers)
+- Lyrics: every place has its own text size — desktop, dashboard + IKARUS Music, island card, small island and lock screen
+- Desktop lyrics now sit on the left of the screen by default (lyrics you already moved stay where you put them); Settings › Lyrics › Where they sit
+- Two-singer songs split left and right in every lyrics style, Focus included, and lines sung together light up together
+- The lyrics in the big island move more smoothly under the liquid glass
+- The small island's lyric line uses the same unsung brightness as the big lyrics
+- Desktop lyrics can be resized from the island: the lyrics key's panel has − / + (hold to keep going) next to the move arrows, and an on / off switch at the top
+
+</details>
+
+<details><summary><b>Changed</b> · 61</summary>
+
+- Gaming Mode looks like IKARUS glass: the Steam menu and Quick Access now sit flush on the screen edge they slide out of (no floating cards with gaps), with rounded inner corners, bright glass rims and Monocraft text on every Big Picture page and the keyboard; the heavy blurs are gone, so nothing in it costs anything while a game runs. Desktop Steam keeps Steam's own font
+- Lyrics are fully lit right on time: every lift, glide and fade finishes exactly when the line or word is sung instead of starting then, and every place lyrics show runs on the same clock
+- Lyrics cost less: nothing is redrawn while the music is paused, hidden or covered, text is laid out once per song, and glows are made once instead of on every frame
+- IKARUS looks for a new version every 3 hours (it costs about a thousandth of a second) — Check now in Settings looks at once
+- Games shelf: every bit of text is in the IKARUS pixel font now — case titles, the page inside the case, the disc player's labels and the titles printed on discs
+- Inside a game case: a little stamp with how long you've played and when you last did
+- Small game cases (several open at once on a small screen): the signature and the “47” no longer overlap, and the play-time stamp takes a shorter wording instead of running off the page
+- “Biggest” order in the game library now counts Minecraft modpacks too
+- The island card's quick keys (sound, mic, screenshot, clipboard, talk) sit in one snug pill around the keys instead of being spread across the card — Settings › Island › Card › Quick keys across the card brings the wide one back
+- Home's cards are exactly as tall as what they show: no more half-empty cards, one even gap, and nothing cut off at the bottom of the window on a Steam Deck or a big screen
+- A song without synced lyrics, or nothing playing at all, shrinks to one slim line and the other cards move up
+- The version label in the corner never sits on top of a card any more
+- The tour never starts or carries on during a game, on the lock screen or while the PC is running hot — it steps aside and picks up later
+- Cards that move on by themselves stay up long enough to read, and “IKARUS close” ends the tour like Skip
+- Setup is easier to get through: the first screen asks “Everything (recommended)” or “Let me choose” — Everything goes straight to a summary, so most people are done choosing in two clicks after the licence
+- Every Setup window says where you are (“step 3 of 8”) and what it decides, in short plain sentences that fit a Steam Deck screen
+- Back works on every Setup screen and keeps what you already picked; Cancel always asks once and leaves without changing anything
+- A summary before anything is installed: the apps it adds, what IKARUS changes and what it keeps as it is, the theme, the wallpaper, the AI preset and what needs your password — Install to go, Back to change something
+- While Setup runs, one window shows what it is doing right now (“Copying IKARUS”, “Installing modules 12 / 34”, “Building the glass effect” …) with a ticking timer, so it never looks stuck — and where the full log is
+- The last Setup window is sorted into Done, Needs you (what only you can switch on, and where) and Problems (each with the exact fix), with keys to start the Grand Tour or open IKARUS Settings
+- On a Steam Deck, Setup reminds you once that STEAM + X opens the on-screen keyboard
+- IKARUS Music and the dashboard's lyrics cost less while a song plays: the turning record, the words filling with colour, the album backdrop and the music visualiser now move together on one calm beat, so the screen is redrawn about half as often, and the album backdrop is only redrawn when it has really moved
+- The small island's lyric line moves on the same calm beat
+- The desktop lyrics now use the same lyrics as everywhere else, with the round dots, the rising letters, a colour per singer and their own size. The old 3D desktop layouts (Tilt, Wheel, Slant, Stairs, Spotlight, Float) are gone. If you used one, your desktop lyrics switch by themselves to Scroll, or to Duet if you used the old two-singer layout
+- The dashboard's lyrics show the song the moment the card appears
+- Games: the library and the shelf put their games out a few at a time, one screen frame each, so opening Games, hiding a game or going back to the Library no longer freezes the dashboard for a moment
+- Games shelf: the glass door slides smoothly — the frosted shelf behind it is made once instead of on every frame
+- Think boost on the Steam Deck now asks Steam's own power service for the faster graphics clock instead of a password helper — quicker, and it never leaves the clock raised
+- Voice calls no longer make the island busy: it used to start a few small helper programs for every sound change a Discord call makes; now it listens to the sound system directly and starts none — measured on a Steam Deck by replaying a call's sound changes (15 a second for 20 s): about 36 % of one CPU core before, 0.3 % now, and no helper programs instead of 500 (without the direct link, on PCs that lack it: 1.7 %)
+- The island uses much less memory over a long session — measured on a Steam Deck: 278 MB plus 93 MB pushed into swap after 3 hours before, 161 MB and none in swap after more than 5 hours now
+- The volume, the microphone key and call mode answer straight from the sound system, and a volume sweep no longer starts a helper program for every step
+- The island's small background checks now wake up together on one shared beat instead of each on its own, pause while what they feed is hidden or a game is running, and a tucked-away island no longer re-slides itself every second — measured with the same timers on a Steam Deck: 2.3 wake-ups a second before, 0.2 now
+- The desktop lyrics now come back by themselves within 2 seconds if they ever crash (the island already did), and the island runs with a memory budget — games and apps you start from the island are never counted against it
+- The dashboard uses less memory: a page you haven't opened for 5 minutes lets go of what it holds and is made again (as you left it) the next time you visit — never the page you're on, never Music while it plays, never IKARUS mid-answer
+- Album covers, chat badges and notification pictures are kept in memory only up to a limit, and the covers are let go when the dashboard closes; freed memory is handed back to the system a few seconds later
+- Settings › System › Modules now lists every part of IKARUS that can be switched off — the lyric styles, Feel, every games shelf switch, Messages history, the Magic Dock and the power switches — grouped by where they live, each with its options folded underneath
+- The mic button no longer gets busy during voice calls: it used to start a helper program for every sound change a call makes; now it ignores the changes that aren't about its microphone and checks once per burst — measured by replaying a call's sound changes (20 a second for 10 s): 100 helper programs and 7 % of one CPU core before, none now; while a call's auto-gain keeps moving the mic level, 1.6 % instead of 7 %. It also stops checking every 10 s for an Elgato Wave that isn't plugged in
+- Controllers cost the island almost nothing at rest or in a game: the Steam Deck's back-button hold is looked at twice a second (10 times only while you hold L4 + R4), other pads only wake the island for Select + Start while the big island is closed, and plugging or unplugging a pad is noticed the moment it happens instead of by a look every 3 s — measured on a Steam Deck: 12 wake-ups a second and 1.6 ms of CPU a second before, 2 and 0.4 ms now
+- Downloads: looking through a Steam download's files no longer holds up the island (it happens in the background now: 32 ms each look on a 6000-file download before, 0 now), and with no download waiting the island looks every 2 minutes instead of every 15 s
+- The heat guard's temperature look now rides the island's shared beat (every 4 s, every 2 s when hot, also in games) and stops when no feature needs it
+- The small island draws far less while music plays: the spinning record is made once per song and then only turned by the graphics chip instead of being painted again every frame (0.66 ms of drawing per frame before, 0.035 ms now, measured on a Steam Deck), and the record, the sound bars and the lyric line now move together on one calm beat, 30 times a second, instead of each on its own and the record keeping the screen ticking at its full rate (60 a second)
+- The sound bars beside the song only repaint when the music really moved them, and the call bars move on the same calm beat
+- Videos and songs without lyrics: the soft breathing line under the island used to redraw the whole island at the screen's full rate (60 a second) for as long as it played — now 15 a second on the calm beat, with the same look; a long title scrolls on that beat too and simply waits between scrolls
+- A tucked-away island no longer animates anything: the record, the sound bars, the breathing line, the scrolling title, the song's position check and the sound-bar listener all stop until it slides back out
+- The pin chip and search orb beside the island no longer check on themselves while they're not showing — measured: 2 wake-ups a second for ever before, none now (they come back the moment you point at the island)
+- The island's microphone check during calls asks the sound system directly instead of starting two helper programs every 3 seconds, and the island's few small checks ride the shared beat and rest while it's hidden
+- Games and System are now made of cards like the other dashboard pages: resize, move, fold or hide them in Edit, bring one back with Add a card, Reset for the first layout — System keeps the cards you had hidden or moved before
+- Games and System let go of their memory when you haven't looked at them for a while, and come back as you left them (never while a disc waits in the player or a Care job runs)
+- Wallpapers: the 60 fps AI smoother is gone (and its 20 MB tool with it). Each video now just shows its own frame rate on its picture (30 or 60 fps), and 60 fps mode plays the videos that are really 60 fps at 60
+- Games shelf: the big PLAY button under the disc player is gone — the player's own ▶ starts the disc. It lights up when a disc is in and ready, Enter or A on a controller presses it, and its tooltip says whether you continue where you left off and what the game runs on
+- Games shelf: eject the disc with E on the keyboard or ☰ on a controller, as well as with the player's ⏏ button (the controller hint line shows it)
+- Games shelf: when the game you started from the player closes, its disc spins down and rests in the player with ▶ lit, instead of spinning — and redrawing the page about 30 times a second — until you ejected it
+- Games page: the store facts it looks up in the background (HowLongToBeat, ProtonDB, Steam) are saved at most once every 10 seconds with a faster writer, instead of rewriting the whole file after every game, about twice a second — measured 6.0 → 1.5 ms a write
+- A docked island (tucked away at the top) keeps its size and what it shows: a new song or card no longer makes the hidden sliver grow or change — the newest shows the moment it slides out
+- Notch mode looks like a real notch: small rounded bottom corners instead of the pill's round ends, and its curved shoulders stay on the screen's top edge while it is docked away (the black notch)
+- Buttons feel pressure: hold a button longer, or push and drag further, and its glass sinks deeper under your finger (three depths) — let go from deep and it springs back harder. Works with touch, mouse and trackpad; a pen's own pressure is used when there is one. Part of IKARUS's new shared morph system, which the island's keys and Spotlight use too
+- Games shelf: a game case is one object all the way — it lifts off the shelf from exactly where it stood (its tilt, light, shadow and reflection), flies and grows to the middle on springs with a little stretch as it speeds up, and the lid starts to open as it arrives; going back it shuts its lid while it flies, lands in its slot (even if the shelf scrolled) with a small settle, and the shelf copy appears in that same frame. Esc / B or a tap turns it round mid-flight without a jump, you can catch a case on its way back, and tapping another case on the shelf brings that one out too
+- Settings are much shorter: about half of them — timings, sizes, fine-tuning, the shelf's many look-and-feel switches — now sit in one folded “Advanced” section at the very bottom of each page, grouped by where they came from. Search still finds every one and opens it for you; System › Modules still lists everything
+- Games › Library with hundreds of games: only the covers near what you see are made, and they are reused as you scroll, so the library holds far less and no longer stalls — measured with 408 games on a Steam Deck: after scrolling to the end about 47 MB for the covers' cards before, about 17 MB now; a search or filter change about 300 ms of work before, 20–90 ms now; opening the library about 450 ms before, about 170 ms now; the longest pause while scrolling 50–95 ms before (the next covers being added), about 15–20 ms now. It looks and works as before, and holding a cover on a touch screen now opens its menu like right-click
+- Everything restyles faster: a tour animation rule was being checked against every widget of every IKARUS window on each change — measured 1.4–1.8 ms of every Games-library scroll frame alone, now about 0.1 ms
+- The Games library keeps at most 24 MB of cover pictures in memory (it kept every cover it had ever shown — 51 MB after one scroll to the end)
+
+</details>
+
+<details><summary><b>More new</b> · 106</summary>
+
 - Lyrics that scroll: the whole song glides by line after line, the line being sung lights up and lifts on its own, sung lines dim and the lines still to come wait a little dimmer — tap any line to jump there, or scroll / drag through the song (it comes back to the song after 3 s or with “Back to now”)
 - Liquid lyrics (the new look on the dashboard, IKARUS Music and the island card): the sung line in the middle, its words filling with colour as they're sung with a soft glow, the lines around it fainter and softer the further away they are, and the album cover slowly turning behind it all like liquid
 - Songs with two singers keep each singer's side and colour in every style, and when they sing at the same time both lines light up
@@ -607,124 +677,81 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - A widget that crashes or slows the island is switched off with a note (and Turn on again in the store) — the island stays up
 - Make your own widget: a Clock example to copy, a guide and the ikarus-widget command (install, remove, list, pack)
 
-**Changed**
-
-- Gaming Mode looks like IKARUS glass: the Steam menu and Quick Access now sit flush on the screen edge they slide out of (no floating cards with gaps), with rounded inner corners, bright glass rims and Monocraft text on every Big Picture page and the keyboard; the heavy blurs are gone, so nothing in it costs anything while a game runs. Desktop Steam keeps Steam's own font
-- Lyrics are fully lit right on time: every lift, glide and fade finishes exactly when the line or word is sung instead of starting then, and every place lyrics show runs on the same clock
-- Lyrics cost less: nothing is redrawn while the music is paused, hidden or covered, text is laid out once per song, and glows are made once instead of on every frame
-- IKARUS looks for a new version every 3 hours (it costs about a thousandth of a second) — Check now in Settings looks at once
-- Games shelf: every bit of text is in the IKARUS pixel font now — case titles, the page inside the case, the disc player's labels and the titles printed on discs
-- Inside a game case: a little stamp with how long you've played and when you last did
-- Small game cases (several open at once on a small screen): the signature and the “47” no longer overlap, and the play-time stamp takes a shorter wording instead of running off the page
-- “Biggest” order in the game library now counts Minecraft modpacks too
-- The island card's quick keys (sound, mic, screenshot, clipboard, talk) sit in one snug pill around the keys instead of being spread across the card — Settings › Island › Card › Quick keys across the card brings the wide one back
-- Home's cards are exactly as tall as what they show: no more half-empty cards, one even gap, and nothing cut off at the bottom of the window on a Steam Deck or a big screen
-- A song without synced lyrics, or nothing playing at all, shrinks to one slim line and the other cards move up
-- The version label in the corner never sits on top of a card any more
-- The tour never starts or carries on during a game, on the lock screen or while the PC is running hot — it steps aside and picks up later
-- Cards that move on by themselves stay up long enough to read, and “IKARUS close” ends the tour like Skip
-- Setup is easier to get through: the first screen asks “Everything (recommended)” or “Let me choose” — Everything goes straight to a summary, so most people are done choosing in two clicks after the licence
-- Every Setup window says where you are (“step 3 of 8”) and what it decides, in short plain sentences that fit a Steam Deck screen
-- Back works on every Setup screen and keeps what you already picked; Cancel always asks once and leaves without changing anything
-- A summary before anything is installed: the apps it adds, what IKARUS changes and what it keeps as it is, the theme, the wallpaper, the AI preset and what needs your password — Install to go, Back to change something
-- While Setup runs, one window shows what it is doing right now (“Copying IKARUS”, “Installing modules 12 / 34”, “Building the glass effect” …) with a ticking timer, so it never looks stuck — and where the full log is
-- The last Setup window is sorted into Done, Needs you (what only you can switch on, and where) and Problems (each with the exact fix), with keys to start the Grand Tour or open IKARUS Settings
-- On a Steam Deck, Setup reminds you once that STEAM + X opens the on-screen keyboard
-- IKARUS Music and the dashboard's lyrics cost less while a song plays: the turning record, the words filling with colour, the album backdrop and the music visualiser now move together on one calm beat, so the screen is redrawn about half as often, and the album backdrop is only redrawn when it has really moved
-- The small island's lyric line moves on the same calm beat
-- The desktop lyrics now use the same lyrics as everywhere else, with the round dots, the rising letters, a colour per singer and their own size. The old 3D desktop layouts (Tilt, Wheel, Slant, Stairs, Spotlight, Float) are gone. If you used one, your desktop lyrics switch by themselves to Scroll, or to Duet if you used the old two-singer layout
-- The dashboard's lyrics show the song the moment the card appears
-- Games: the library and the shelf put their games out a few at a time, one screen frame each, so opening Games, hiding a game or going back to the Library no longer freezes the dashboard for a moment
-- Games shelf: the glass door slides smoothly — the frosted shelf behind it is made once instead of on every frame
-- Think boost on the Steam Deck now asks Steam's own power service for the faster graphics clock instead of a password helper — quicker, and it never leaves the clock raised
-- Voice calls no longer make the island busy: it used to start a few small helper programs for every sound change a Discord call makes; now it listens to the sound system directly and starts none — measured on a Steam Deck by replaying a call's sound changes (15 a second for 20 s): about 36 % of one CPU core before, 0.3 % now, and no helper programs instead of 500 (without the direct link, on PCs that lack it: 1.7 %)
-- The island uses much less memory over a long session — measured on a Steam Deck: 278 MB plus 93 MB pushed into swap after 3 hours before, 161 MB and none in swap after more than 5 hours now
-- The volume, the microphone key and call mode answer straight from the sound system, and a volume sweep no longer starts a helper program for every step
-- The island's small background checks now wake up together on one shared beat instead of each on its own, pause while what they feed is hidden or a game is running, and a tucked-away island no longer re-slides itself every second — measured with the same timers on a Steam Deck: 2.3 wake-ups a second before, 0.2 now
-- The desktop lyrics now come back by themselves within 2 seconds if they ever crash (the island already did), and the island runs with a memory budget — games and apps you start from the island are never counted against it
-- The dashboard uses less memory: a page you haven't opened for 5 minutes lets go of what it holds and is made again (as you left it) the next time you visit — never the page you're on, never Music while it plays, never IKARUS mid-answer
-- Album covers, chat badges and notification pictures are kept in memory only up to a limit, and the covers are let go when the dashboard closes; freed memory is handed back to the system a few seconds later
-- Settings › System › Modules now lists every part of IKARUS that can be switched off — the lyric styles, Feel, every games shelf switch, Messages history, the Magic Dock and the power switches — grouped by where they live, each with its options folded underneath
-- The mic button no longer gets busy during voice calls: it used to start a helper program for every sound change a call makes; now it ignores the changes that aren't about its microphone and checks once per burst — measured by replaying a call's sound changes (20 a second for 10 s): 100 helper programs and 7 % of one CPU core before, none now; while a call's auto-gain keeps moving the mic level, 1.6 % instead of 7 %. It also stops checking every 10 s for an Elgato Wave that isn't plugged in
-- Controllers cost the island almost nothing at rest or in a game: the Steam Deck's back-button hold is looked at twice a second (10 times only while you hold L4 + R4), other pads only wake the island for Select + Start while the big island is closed, and plugging or unplugging a pad is noticed the moment it happens instead of by a look every 3 s — measured on a Steam Deck: 12 wake-ups a second and 1.6 ms of CPU a second before, 2 and 0.4 ms now
-- Downloads: looking through a Steam download's files no longer holds up the island (it happens in the background now: 32 ms each look on a 6000-file download before, 0 now), and with no download waiting the island looks every 2 minutes instead of every 15 s
-- The heat guard's temperature look now rides the island's shared beat (every 4 s, every 2 s when hot, also in games) and stops when no feature needs it
-- The small island draws far less while music plays: the spinning record is made once per song and then only turned by the graphics chip instead of being painted again every frame (0.66 ms of drawing per frame before, 0.035 ms now, measured on a Steam Deck), and the record, the sound bars and the lyric line now move together on one calm beat, 30 times a second, instead of each on its own and the record keeping the screen ticking at its full rate (60 a second)
-- The sound bars beside the song only repaint when the music really moved them, and the call bars move on the same calm beat
-- Videos and songs without lyrics: the soft breathing line under the island used to redraw the whole island at the screen's full rate (60 a second) for as long as it played — now 15 a second on the calm beat, with the same look; a long title scrolls on that beat too and simply waits between scrolls
-- A tucked-away island no longer animates anything: the record, the sound bars, the breathing line, the scrolling title, the song's position check and the sound-bar listener all stop until it slides back out
-- The pin chip and search orb beside the island no longer check on themselves while they're not showing — measured: 2 wake-ups a second for ever before, none now (they come back the moment you point at the island)
-- The island's microphone check during calls asks the sound system directly instead of starting two helper programs every 3 seconds, and the island's few small checks ride the shared beat and rest while it's hidden
-- Games and System are now made of cards like the other dashboard pages: resize, move, fold or hide them in Edit, bring one back with Add a card, Reset for the first layout — System keeps the cards you had hidden or moved before
-- Games and System let go of their memory when you haven't looked at them for a while, and come back as you left them (never while a disc waits in the player or a Care job runs)
-- Wallpapers: the 60 fps AI smoother is gone (and its 20 MB tool with it). Each video now just shows its own frame rate on its picture (30 or 60 fps), and 60 fps mode plays the videos that are really 60 fps at 60
-- Games shelf: the big PLAY button under the disc player is gone — the player's own ▶ starts the disc. It lights up when a disc is in and ready, Enter or A on a controller presses it, and its tooltip says whether you continue where you left off and what the game runs on
-- Games shelf: eject the disc with E on the keyboard or ☰ on a controller, as well as with the player's ⏏ button (the controller hint line shows it)
-- Games shelf: when the game you started from the player closes, its disc spins down and rests in the player with ▶ lit, instead of spinning — and redrawing the page about 30 times a second — until you ejected it
-- Games page: the store facts it looks up in the background (HowLongToBeat, ProtonDB, Steam) are saved at most once every 10 seconds with a faster writer, instead of rewriting the whole file after every game, about twice a second — measured 6.0 → 1.5 ms a write
-- A docked island (tucked away at the top) keeps its size and what it shows: a new song or card no longer makes the hidden sliver grow or change — the newest shows the moment it slides out
-- Notch mode looks like a real notch: small rounded bottom corners instead of the pill's round ends, and its curved shoulders stay on the screen's top edge while it is docked away (the black notch)
-- Buttons feel pressure: hold a button longer, or push and drag further, and its glass sinks deeper under your finger (three depths) — let go from deep and it springs back harder. Works with touch, mouse and trackpad; a pen's own pressure is used when there is one. Part of IKARUS's new shared morph system, which the island's keys and Spotlight use too
-- Games shelf: a game case is one object all the way — it lifts off the shelf from exactly where it stood (its tilt, light, shadow and reflection), flies and grows to the middle on springs with a little stretch as it speeds up, and the lid starts to open as it arrives; going back it shuts its lid while it flies, lands in its slot (even if the shelf scrolled) with a small settle, and the shelf copy appears in that same frame. Esc / B or a tap turns it round mid-flight without a jump, you can catch a case on its way back, and tapping another case on the shelf brings that one out too
-- Settings are much shorter: about half of them — timings, sizes, fine-tuning, the shelf's many look-and-feel switches — now sit in one folded “Advanced” section at the very bottom of each page, grouped by where they came from. Search still finds every one and opens it for you; System › Modules still lists everything
-- Games › Library with hundreds of games: only the covers near what you see are made, and they are reused as you scroll, so the library holds far less and no longer stalls — measured with 408 games on a Steam Deck: after scrolling to the end about 47 MB for the covers' cards before, about 17 MB now; a search or filter change about 300 ms of work before, 20–90 ms now; opening the library about 450 ms before, about 170 ms now; the longest pause while scrolling 50–95 ms before (the next covers being added), about 15–20 ms now. It looks and works as before, and holding a cover on a touch screen now opens its menu like right-click
-- Everything restyles faster: a tour animation rule was being checked against every widget of every IKARUS window on each change — measured 1.4–1.8 ms of every Games-library scroll frame alone, now about 0.1 ms
-- The Games library keeps at most 24 MB of cover pictures in memory (it kept every cover it had ever shown — 51 MB after one scroll to the end)
-
-**Bugs fixed**
-
-- Games shelf: a case opens at once even when its disc has to be made first; the disc clicks onto its hub a moment later instead of the case waiting half-open
-- Lyrics are on time with music from a web browser: the browser only says where the song is in whole seconds, which left the lyrics up to a second behind — IKARUS now finds the exact moment and keeps to it
-- Music in a web browser (Spotify, YouTube Music …): each new song gets its own lyrics — it used to keep the lyrics and the timing of the song before, or show none
-- Holding a volume key: the volume stops when you let go — it no longer keeps moving for a moment afterwards
-- Pinned dashboard: no more clear, unblurred square in the glass and no dark strip on the left edge of Now playing
-- The tour no longer crashes the island when it highlights something (it could happen on the very first start)
-- Pausing a song no longer keeps the IKARUS Music page redrawing for several seconds: the record now brakes to a stop in about a second, then nothing moves
-- Opening IKARUS Music with a controller (LB / RB) starts on the view buttons instead of the search box, and an empty search box no longer keeps a blinking cursor that redrew the page 60 times a second
-- Games shelf: no more grey squares behind the cases, the drawer's pull or the disc sleeves under the pointer — a case catches a little more light instead
-- A fresh install and Settings now agree on every default: the wake word shows as on, the brain as automatic, and the turntable speed and an old orange accent no longer slip back in
-- Games shelf: screenshots saved with transparency now get their small copy for a case's booklet like the rest (they were scaled down from the full picture every time a page turned)
-- Settings: a “&” in a setting's description (e.g. “Look & feel”) no longer blanks the whole text
-- The island no longer has a thin dark line along its top edge: its glassy highlight now starts at the very edge instead of a pixel inside it
-- The pin next to the island no longer flashes nearly white on hover: it lights up as gently as the island does
-- Lyrics: as a word is sung its letters now rise one by one and settle back, with a soft glow behind the letter being sung (Settings › Lyrics › Letters rise one by one)
-- Lyrics: the dots in instrumental breaks are now round, softly lit balls — each one lights up, rises and lands in turn — on the desktop, the dashboard, the island card and the small island
-- Desktop lyrics no longer freeze for a moment when a new song starts
-- Lyrics: each singer's colour can come from the album, a colour you pick, or plain white (Settings › Lyrics › Two singers)
-- Lyrics: every place has its own text size — desktop, dashboard + IKARUS Music, island card, small island and lock screen
-- Desktop lyrics now sit on the left of the screen by default (lyrics you already moved stay where you put them); Settings › Lyrics › Where they sit
-- Two-singer songs split left and right in every lyrics style, Focus included, and lines sung together light up together
-- The lyrics in the big island move more smoothly under the liquid glass
-- The small island's lyric line uses the same unsung brightness as the big lyrics
-- Desktop lyrics can be resized from the island: the lyrics key's panel has − / + (hold to keep going) next to the move arrows, and an on / off switch at the top
+</details>
 
 ## IKARUS 1.7 — Code revamp
 
-*10 Nov 2026*
+*10 Nov 2026 · 3 updates and hotfixes since*
 
-### 1.7 (release) — Code revamp · 10 Nov 2026
+**The big things**
 
-**Highlights**
-
-- IKARUS 1.7 — Code revamp begins: IKARUS is being rebuilt as switchable modules, each with its own files, settings and its measured cost (IKARUS Fetch is the first one)
+- **IKARUS 1.7 — Code revamp begins** — IKARUS is being rebuilt as switchable modules, each with its own files, settings and its measured cost (IKARUS Fetch is the first one)
 - A module check before every release, so the IKARUS on your PC and the one in the installer can never drift apart again
+- **The whole of IKARUS rebuilt as 34 modules (apps, look, desktop, assets, native)** — each carries its own files, settings and on / off, and installs the same way on every PC — nothing can drift out of date any more
+- **Setup's "What may IKARUS change?" is built from those modules** — 12 parts you can keep exactly as they are, and a kept part is left completely alone
+- **One-click updates** — IKARUS looks for new official builds every 6 hours (never in a game or on a metered connection), shows what's new and installs it for you — checked three ways against the maker's signature
+- **Games shelf** — real game cases on a glass shelf with reflections, discs printed with each game's own art, a real disc shader, flip a disc to its data side, open several cases and swap discs
+- **Dashboard** — a floating glass panel you can resize from any edge or corner, with snapping, keyboard sizes and a place remembered per screen; whole sections can be switched off
+- **Magic Dock** — clear liquid glass by default with four looks, glass / outline / icon-only tiles, movable round keys, endless scrolling, live window previews
+- First-start intro (IKARUS flies out of the boot screen into the island), fold-away tabs on the island card, Spotlight with scrolling, Favourites, Recent and Most used
+- IKARUS Settings sorted by where things live, with System › Modules — every feature switch in one place plus what IKARUS is using right now, program by program
+- **What's new** — every version back to the first glass desktop, in the dashboard's Help, in Settings and as a one-time note after an update
 
-**New**
-
-- IKARUS 1.7 — Code revamp begins: IKARUS is being rebuilt as switchable modules, each with its own files, settings and its measured cost (IKARUS Fetch is the first one)
-- A module check before every release, so the IKARUS on your PC and the one in the installer can never drift apart again
-
-**Changed**
-
-- The version now reads "IKARUS v1.7" at the bottom of the island card and the dashboard
-
-**Bugs fixed**
+<details><summary><b>Bug fixes</b> · 17</summary>
 
 - Terminal fetch: the Now Playing cover is never cut off any more — video thumbnails (YouTube, Shorts) lose their black bars and show whole, covers keep their shape, and the picture updates for every new video
+- The liquid-glass desktop clock has smooth edges again — no jagged, pixelated outline around the digits
+- Wallpapers: every video shows once — the same video sat in Mine, its Live folder copy and Wallpaper Engine (and a downloaded Get more video showed twice). The next-wallpaper key never repeats a video either. No files were touched
+- The white line at the bottom of the floating dashboard is exactly in the middle again
+- The three Look buttons are gone from Help (the Look is still in Settings › Dashboard)
+- The volume + / − buttons now glide smoothly with the soft knob ticks and the island's peek, just like dragging the slider — no more jump and KDE's old sound (Settings › Look › Sounds › Volume keys turns it off)
+- Glass circles (Magic Dock, island) have smooth edges again — no dark, jagged rim around them
+- Folding a dashboard card now really shrinks it to its title strip, and the cards beside and below close up — it used to keep its full height with the title floating in the middle
+- Switches that show on two pages of IKARUS Settings (a feature's own page and System › Modules) now always flip together
+- IKARUS Settings: the clear see-through square on the right of the window is gone
+- Dashboard buttons show one clean highlight — no smaller pill inside the button (Help, the ⋯ on shopping items, the Feeds card's edit key), and the Feeds tabs' sliding selection sits evenly in its track
+- Keeping your own lock screen in Setup no longer still switched you to the IKARUS lock screen
+- The shared build no longer carries the maker's own play time, search history, shown-games list or screen-recording token — every PC starts with its own
+- Keeping your own lock screen in Setup no longer still switched you to the IKARUS one
+- The dashboard no longer crashes on open; folding a card really shrinks it; switches that show on two Settings pages always flip together
+- Glass circles and the desktop clock have smooth edges again; no black panel behind the Magic Dock
+- Notification text no longer shows stray arrows from phone messages; every wallpaper video shows once
 
-### 1.7 update — ReFactor — Remade Modular System · 11 Nov 2026
+</details>
 
-**New**
+<details><summary><b>Changed</b> · 27</summary>
+
+- The version now reads "IKARUS v1.7" at the bottom of the island card and the dashboard
+- Dashboard pages open instantly on the first click too: after the dashboard opens, the other sections get ready in the background (Settings › Dashboard › Get pages ready)
+- The dashboard opens a little quicker: your keyboard shortcuts are no longer looked up again every time
+- Each game's disc is made once and kept as a file: opening a case is quicker, and every size looks just as sharp
+- No more little hitch half a minute after IKARUS starts (the Magic Dock now gets ready in small steps)
+- Records and CDs stay smooth while the dashboard is resized or a page lays out: they used to redraw every groove each frame (up to 120 ms), now a frame takes a few ms
+- Sticky notes and pinned pictures: deleting one is instant, and reloading keeps the ones that didn't change
+- A disc you put in the player stays in when you click away (a setting can send it back instead)
+- The Games page opens faster: it no longer rescans your library on every visit
+- What's new now tells the whole story: every version back to the very first glass desktop on 18 October 2026, with the real dates
+- Every pop-up, drop-down and menu is now real liquid glass — the island's, the dashboard's, IKARUS Music's, the Magic Dock's and IKARUS Settings' — exactly as round as the glass behind it, with no frosted square around it and no arrow
+- The island card's quick keys (mic, talk, screenshot, lock …) sit evenly in one full-width glass capsule that matches the sound strip under it
+- The accent colour is white again everywhere (dark on light themes) — the confusing Album art / Custom accent setting is gone
+- Magic Dock: no more black panel behind your apps — clear glass by default, and it follows your theme (Pure Black: solid)
+- Only one Magic Dock at a time: with the dashboard open, the dock key, the bottom edge and hot corners bring up the dashboard's own dock, and the desktop dock closes when the dashboard opens
+- Switching dashboard pages is smooth: pages slide in without redrawing everything, Connect and Shop keep what they show while it's fresh, and a page you point at gets ready before you click
+- The dashboard opens and closes more smoothly
+- If a screen changes while the dashboard is open, it re-fits and stays on screen
+- "What may IKARUS change?" in Setup now leaves a part you keep completely alone: none of IKARUS's files for it are
+- IKARUS starts faster: about 1.03 s to the first frame on a Steam Deck (was about 1.07 s; background services start in 83 ms instead of 137 ms)
+- Dashboard pages open on the first click: the Games page shows in 62 ms instead of 218 ms, because sections get ready in the background after the dashboard opens
+- Records and CDs stay smooth while the dashboard resizes: a CD frame takes 5.6 ms instead of 52.7 ms, a vinyl 1.6 ms instead of 77.9 ms
+- Sticky notes and pinned pictures: deleting and reloading no longer freeze for 190–250 ms, and a pinned picture opens in 133 ms instead of 279 ms
+- Opening the dashboard no longer looks up your keyboard shortcuts each time (21 ms saved on every open)
+- Game discs are made once and kept: four spinning discs cost 4.9 ms a frame; the first-start intro costs 0.73 ms a frame
+- Every pop-up, drop-down and menu is real liquid glass with the same roundness as the glass behind it
+- Checking for an update costs about 1 ms, every 6 hours
+
+</details>
+
+<details><summary><b>More new</b> · 29</summary>
 
 - IKARUS is rebuilt as 32 modules — island, dashboard, tools, AI, Magic Dock, look, icons, sounds, cursors, fonts, wallpapers, window effects, widgets, services, glass and more — each with its own files, settings and measured cost, kept in one place and installed the same way on every PC
 - Updates are cleaner: a part's files can't go out of date or drift any more, and anything you changed yourself is kept
@@ -750,136 +777,65 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Spotlight: scroll through the results (wheel, arrow keys, Page Up / Down), and before you type: Favourites, Recent and Most used, each folds open or shut — Settings › Island › Spotlight
 - Switch off a whole dashboard section you don't use (Shopping, Games, Music …): right-click it on the side rail › Hide this section, or untick it in Edit on Home or in IKARUS Settings › Dashboard › Sections (also in System › Modules). It's all one switch, every place follows at once, and a section that's off is gone from the rail and costs nothing
 - IKARUS Settings is sorted by where things live: Island, Dashboard, Magic Dock, Desktop, Lock & login, then Notifications, IKARUS AI, Music, Games and Routines, then Look & sound, Shortcuts and System
-
-**Changed**
-
-- Dashboard pages open instantly on the first click too: after the dashboard opens, the other sections get ready in the background (Settings › Dashboard › Get pages ready)
-- The dashboard opens a little quicker: your keyboard shortcuts are no longer looked up again every time
-- Each game's disc is made once and kept as a file: opening a case is quicker, and every size looks just as sharp
-- No more little hitch half a minute after IKARUS starts (the Magic Dock now gets ready in small steps)
-- Records and CDs stay smooth while the dashboard is resized or a page lays out: they used to redraw every groove each frame (up to 120 ms), now a frame takes a few ms
-- Sticky notes and pinned pictures: deleting one is instant, and reloading keeps the ones that didn't change
-- A disc you put in the player stays in when you click away (a setting can send it back instead)
-- The Games page opens faster: it no longer rescans your library on every visit
-- What's new now tells the whole story: every version back to the very first glass desktop on 18 October 2026, with the real dates
-- Every pop-up, drop-down and menu is now real liquid glass — the island's, the dashboard's, IKARUS Music's, the Magic Dock's and IKARUS Settings' — exactly as round as the glass behind it, with no frosted square around it and no arrow
-- The island card's quick keys (mic, talk, screenshot, lock …) sit evenly in one full-width glass capsule that matches the sound strip under it
-- The accent colour is white again everywhere (dark on light themes) — the confusing Album art / Custom accent setting is gone
-- Magic Dock: no more black panel behind your apps — clear glass by default, and it follows your theme (Pure Black: solid)
-- Only one Magic Dock at a time: with the dashboard open, the dock key, the bottom edge and hot corners bring up the dashboard's own dock, and the desktop dock closes when the dashboard opens
-- Switching dashboard pages is smooth: pages slide in without redrawing everything, Connect and Shop keep what they show while it's fresh, and a page you point at gets ready before you click
-- The dashboard opens and closes more smoothly
-- If a screen changes while the dashboard is open, it re-fits and stays on screen
-
-**Bugs fixed**
-
-- The liquid-glass desktop clock has smooth edges again — no jagged, pixelated outline around the digits
-- Wallpapers: every video shows once — the same video sat in Mine, its Live folder copy and Wallpaper Engine (and a downloaded Get more video showed twice). The next-wallpaper key never repeats a video either. No files were touched
-- The white line at the bottom of the floating dashboard is exactly in the middle again
-- The three Look buttons are gone from Help (the Look is still in Settings › Dashboard)
-- The volume + / − buttons now glide smoothly with the soft knob ticks and the island's peek, just like dragging the slider — no more jump and KDE's old sound (Settings › Look › Sounds › Volume keys turns it off)
-- Glass circles (Magic Dock, island) have smooth edges again — no dark, jagged rim around them
-- Folding a dashboard card now really shrinks it to its title strip, and the cards beside and below close up — it used to keep its full height with the title floating in the middle
-- Switches that show on two pages of IKARUS Settings (a feature's own page and System › Modules) now always flip together
-- IKARUS Settings: the clear see-through square on the right of the window is gone
-- Dashboard buttons show one clean highlight — no smaller pill inside the button (Help, the ⋯ on shopping items, the Feeds card's edit key), and the Feeds tabs' sliding selection sits evenly in its track
-
-### 1.7 update 2 — Updates, modular Setup, live usage · 11 Nov 2026
-
-**New**
-
 - One-click updates: IKARUS looks for a new official version every 6 hours (never while you play or on a metered
 - Updates in IKARUS Settings › System and in the dashboard's Help: the version on this PC, the newest one with its
 - After an update the island says it's installed (or, if something went wrong, exactly why), even when Setup had to
 - Settings › System › Modules shows what IKARUS is using right now — memory and CPU, program by program — and only measures while you look at it
 - Feature switches show their measured cost when it is big enough to measure (today every island switch costs less than the test can tell apart from nothing, so none is claimed)
 
-**Changed**
+</details>
 
-- "What may IKARUS change?" in Setup now leaves a part you keep completely alone: none of IKARUS's files for it are
+<details><summary><b>Updates &amp; hotfixes</b> · 3</summary>
 
-**Bugs fixed**
+- **1.7 update** — ReFactor — Remade Modular System · 11 Nov 2026
+- **1.7 update 2** — Updates, modular Setup, live usage · 11 Nov 2026
+- **1.7 update 3** — IKARUS 1.7 — everything since 1.6 · 11 Nov 2026
 
-- Keeping your own lock screen in Setup no longer still switched you to the IKARUS lock screen
-
-### 1.7 update 3 — IKARUS 1.7 — everything since 1.6 · 11 Nov 2026
-
-**Highlights**
-
-- The whole of IKARUS rebuilt as 34 modules (apps, look, desktop, assets, native): each carries its own files, settings and on / off, and installs the same way on every PC — nothing can drift out of date any more
-- Setup's "What may IKARUS change?" is built from those modules: 12 parts you can keep exactly as they are, and a kept part is left completely alone
-- One-click updates: IKARUS looks for new official builds every 6 hours (never in a game or on a metered connection), shows what's new and installs it for you — checked three ways against the maker's signature
-- Games shelf: real game cases on a glass shelf with reflections, discs printed with each game's own art, a real disc shader, flip a disc to its data side, open several cases and swap discs
-- Dashboard: a floating glass panel you can resize from any edge or corner, with snapping, keyboard sizes and a place remembered per screen; whole sections can be switched off
-- Magic Dock: clear liquid glass by default with four looks, glass / outline / icon-only tiles, movable round keys, endless scrolling, live window previews
-- First-start intro (IKARUS flies out of the boot screen into the island), fold-away tabs on the island card, Spotlight with scrolling, Favourites, Recent and Most used
-- IKARUS Settings sorted by where things live, with System › Modules — every feature switch in one place plus what IKARUS is using right now, program by program
-- What's new: every version back to the first glass desktop, in the dashboard's Help, in Settings and as a one-time note after an update
-
-**New**
-
-- The whole of IKARUS rebuilt as 34 modules (apps, look, desktop, assets, native): each carries its own files, settings and on / off, and installs the same way on every PC — nothing can drift out of date any more
-- Setup's "What may IKARUS change?" is built from those modules: 12 parts you can keep exactly as they are, and a kept part is left completely alone
-- One-click updates: IKARUS looks for new official builds every 6 hours (never in a game or on a metered connection), shows what's new and installs it for you — checked three ways against the maker's signature
-- Games shelf: real game cases on a glass shelf with reflections, discs printed with each game's own art, a real disc shader, flip a disc to its data side, open several cases and swap discs
-- Dashboard: a floating glass panel you can resize from any edge or corner, with snapping, keyboard sizes and a place remembered per screen; whole sections can be switched off
-- Magic Dock: clear liquid glass by default with four looks, glass / outline / icon-only tiles, movable round keys, endless scrolling, live window previews
-- First-start intro (IKARUS flies out of the boot screen into the island), fold-away tabs on the island card, Spotlight with scrolling, Favourites, Recent and Most used
-- IKARUS Settings sorted by where things live, with System › Modules — every feature switch in one place plus what IKARUS is using right now, program by program
-- What's new: every version back to the first glass desktop, in the dashboard's Help, in Settings and as a one-time note after an update
-
-**Changed**
-
-- IKARUS starts faster: about 1.03 s to the first frame on a Steam Deck (was about 1.07 s; background services start in 83 ms instead of 137 ms)
-- Dashboard pages open on the first click: the Games page shows in 62 ms instead of 218 ms, because sections get ready in the background after the dashboard opens
-- Records and CDs stay smooth while the dashboard resizes: a CD frame takes 5.6 ms instead of 52.7 ms, a vinyl 1.6 ms instead of 77.9 ms
-- Sticky notes and pinned pictures: deleting and reloading no longer freeze for 190–250 ms, and a pinned picture opens in 133 ms instead of 279 ms
-- Opening the dashboard no longer looks up your keyboard shortcuts each time (21 ms saved on every open)
-- Game discs are made once and kept: four spinning discs cost 4.9 ms a frame; the first-start intro costs 0.73 ms a frame
-- Every pop-up, drop-down and menu is real liquid glass with the same roundness as the glass behind it
-- Checking for an update costs about 1 ms, every 6 hours
-
-**Bugs fixed**
-
-- The shared build no longer carries the maker's own play time, search history, shown-games list or screen-recording token — every PC starts with its own
-- Keeping your own lock screen in Setup no longer still switched you to the IKARUS one
-- The dashboard no longer crashes on open; folding a card really shrinks it; switches that show on two Settings pages always flip together
-- Glass circles and the desktop clock have smooth edges again; no black panel behind the Magic Dock
-- Notification text no longer shows stray arrows from phone messages; every wallpaper video shows once
+</details>
 
 ## IKARUS 1.6 — Notch, Pure Black & the new Magic Dock
 
-*7 Nov 2026*
+*7 Nov 2026 · 3 updates and hotfixes since*
 
-### 1.6 (release) — Notch, Pure Black & the new Magic Dock · 7 Nov 2026
+**The big things**
 
-**Highlights**
-
-- Island: change its size, a notch style, a Bluetooth tab and widgets on the small island
+- **Island** — change its size, a notch style, a Bluetooth tab and widgets on the small island
 - IKARUS Pure Black, a solid black theme
 - Dark mode for your apps, everywhere
 - Glass title bars with the outline built in
 - A login screen that matches IKARUS
 - A new splash screen
-- The Magic Dock replaces the panel: your running apps, plus round buttons for the app launcher, the Control Station and the tray
-- IKARUS AI: small / medium / big presets, an AI on / off switch, a location setting and checks before anything installs
+- **The Magic Dock replaces the panel** — your running apps, plus round buttons for the app launcher, the Control Station and the tray
+- **IKARUS AI** — small / medium / big presets, an AI on / off switch, a location setting and checks before anything installs
 - Sounds when you mute and unmute the mic
-- Setup: a tour and a live wallpaper pick, a Spicetify choice, native Spotify, a health check and a setup log
+- **Setup** — a tour and a live wallpaper pick, a Spicetify choice, native Spotify, a health check and a setup log
+- IKARUS Plus (9B) on graphics cards with 11 GB or more, never while you game
+- A Claude sign-in row
+- **Magic Dock** — a real app launcher above the dock, the Plasma tray, drag to reorder and an app picker
+- **Games shelf** — slide it closed, a description and icon sticker in each case, a disc-shatter easter egg, and scroll / reorder / choose
+- **Dashboard** — Edit on every page, and an AI switch on the island card
+- **Island Messages** — reply to WhatsApp and Snapchat
+- **Notch shoulders** — the black notch melts into the top edge of the screen
+- IKARUS Doctor works from everywhere (Tools › Health, with Fix)
+- **A rebuilt tour** — 13 steps plus the Doctor
+- **What's new** — every version, update and hotfix in one place (dashboard › Help, IKARUS Settings) and a one-time "IKARUS updated" peek on the island after an update
 
-**New**
+<details><summary><b>Bug fixes</b> · 10</summary>
 
-- Island: change its size, a notch style, a Bluetooth tab and widgets on the small island
-- IKARUS Pure Black, a solid black theme
-- Dark mode for your apps, everywhere
-- Glass title bars with the outline built in
-- A login screen that matches IKARUS
-- A new splash screen
-- The Magic Dock replaces the panel: your running apps, plus round buttons for the app launcher, the Control Station and the tray
-- IKARUS AI: small / medium / big presets, an AI on / off switch, a location setting and checks before anything installs
-- Sounds when you mute and unmute the mic
-- Setup: a tour and a live wallpaper pick, a Spicetify choice, native Spotify, a health check and a setup log
+- The Care buttons work
+- The real temperature is shown
+- IKARUS Max is gone: it froze PCs with 16 GB graphics cards
+- No more false "This PC" pop-ups
+- The Claude chip leaves as soon as Claude closes
+- The 24-hour clock and battery settings apply live everywhere
+- 13 settings that did nothing now work
+- The Magic Dock's hidden Plasma panel never shows
+- Games shelf cases no longer vanish
+- Bug fixes
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 19</summary>
 
 - The dashboard is 3-5× smoother and uses less memory
 - Pin and search react to hover together
@@ -887,134 +843,73 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Discord comes to the front when you hang up a call
 - Setup: installs the tools it needs by itself, has an Apps screen, and an update keeps your preferences and your desktop icons
 - The shareable build checks privacy and export rules before it is made
-
-**Bugs fixed**
-
-- The Care buttons work
-- The real temperature is shown
-
-### 1.6 update — IKARUS Plus & a real app launcher · 8 Nov 2026
-
-**Highlights**
-
-- IKARUS Plus (9B) on graphics cards with 11 GB or more, never while you game
-- A Claude sign-in row
-- Magic Dock: a real app launcher above the dock, the Plasma tray, drag to reorder and an app picker
-- Games shelf: slide it closed, a description and icon sticker in each case, a disc-shatter easter egg, and scroll / reorder / choose
-- Dashboard: Edit on every page, and an AI switch on the island card
-- Island Messages: reply to WhatsApp and Snapchat
-
-**New**
-
-- IKARUS Plus (9B) on graphics cards with 11 GB or more, never while you game
-- A Claude sign-in row
-- Magic Dock: a real app launcher above the dock, the Plasma tray, drag to reorder and an app picker
-- Games shelf: slide it closed, a description and icon sticker in each case, a disc-shatter easter egg, and scroll / reorder / choose
-- Dashboard: Edit on every page, and an AI switch on the island card
-- Island Messages: reply to WhatsApp and Snapchat
-
-**Changed**
-
 - Lighter AI defaults
 - Magic Dock: smaller circles, scrolling on the island matches the dock look, and it opens in 18 ms
 - Vesktop keeps your own plugins and themes
 - A tidier dashboard HUD
 - The clock is always centred and the island is wider
 - The Claude chip only shows while Claude is working
-
-**Bugs fixed**
-
-- IKARUS Max is gone: it froze PCs with 16 GB graphics cards
-- No more false "This PC" pop-ups
-
-### 1.6 update 2 — Notch shoulders & a dashboard redesign · 8 Nov 2026
-
-**Highlights**
-
-- Notch shoulders: the black notch melts into the top edge of the screen
-- IKARUS Doctor works from everywhere (Tools › Health, with Fix)
-- A rebuilt tour: 13 steps plus the Doctor
-
-**New**
-
-- Notch shoulders: the black notch melts into the top edge of the screen
-- IKARUS Doctor works from everywhere (Tools › Health, with Fix)
-- A rebuilt tour: 13 steps plus the Doctor
-
-**Changed**
-
 - Dashboard redesign: one colour set, glass chrome, a clear type scale, header capsules, an album-lit hero and smoother motion
 - Settings drop-downs are real glass
 - Shortcuts moved off the Win key: now Ctrl + Alt + a letter
 - The games shelf scrolls more lightly
 - The × buttons only show in Edit mode
-
-**Bugs fixed**
-
-- The Claude chip leaves as soon as Claude closes
-- The 24-hour clock and battery settings apply live everywhere
-- 13 settings that did nothing now work
-- The Magic Dock's hidden Plasma panel never shows
-- Games shelf cases no longer vanish
-
-### 1.6 update 3 — Code revamp · 10 Nov 2026
-
-**Highlights**
-
-- What's new: every version, update and hotfix in one place (dashboard › Help, IKARUS Settings) and a one-time "IKARUS updated" peek on the island after an update
-
-**New**
-
-- What's new: every version, update and hotfix in one place (dashboard › Help, IKARUS Settings) and a one-time "IKARUS updated" peek on the island after an update
-
-**Changed**
-
 - A code revamp across IKARUS: cleaner and faster under the hood
 - The dashboard is now a real floating liquid-glass panel: no more blurred picture behind it, your desktop and windows stay visible around it, and it opens faster. Drag the white line at its bottom to move it anywhere (it remembers the spot on each screen); double-click the line to bring it back to the middle (Settings › Dashboard › Movable)
 
-**Bugs fixed**
+</details>
 
-- Bug fixes
+<details><summary><b>Updates &amp; hotfixes</b> · 3</summary>
+
+- **1.6 update** — IKARUS Plus & a real app launcher · 8 Nov 2026
+- **1.6 update 2** — Notch shoulders & a dashboard redesign · 8 Nov 2026
+- **1.6 update 3** — Code revamp · 10 Nov 2026
+
+</details>
 
 ## IKARUS 1.2 — Pick your apps
 
 *7 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - Setup has its own Apps screen with a tick box for every app (21 of them), including the ones that used to install silently: Spotify, Stremio, the Proton apps, Alpaca, Mission Center…
 
-**New**
-
-- Setup has its own Apps screen with a tick box for every app (21 of them), including the ones that used to install silently: Spotify, Stremio, the Proton apps, Alpaca, Mission Center…
-
-**Bugs fixed**
+<details><summary><b>Bug fixes</b> · 1</summary>
 
 - Spicetify is skipped when Spotify isn't installed
 
+</details>
+
 ## IKARUS 1.1 — Magic Dock everywhere
 
-*7 Nov 2026*
+*7 Nov 2026 · 2 updates and hotfixes since*
 
-### 1.1 (release) — Magic Dock everywhere · 7 Nov 2026
+**The big things**
 
-**Highlights**
-
-- The Magic Dock everywhere: Win + X, and in the dashboard (tucks away to a handle, pin it, 7 apps, edit with a tick list)
-- Games: edit your lists
-- Steam: an IKARUS button on every game
+- **The Magic Dock everywhere** — Win + X, and in the dashboard (tucks away to a handle, pin it, 7 apps, edit with a tick list)
+- **Games** — edit your lists
+- **Steam** — an IKARUS button on every game
 - A desktop lyrics panel beside the island
-- Setup: IKARUS Fetch (fastfetch) as a choice
+- **Setup** — IKARUS Fetch (fastfetch) as a choice
 
-**New**
+<details><summary><b>Hotfixes</b> · 5</summary>
 
-- The Magic Dock everywhere: Win + X, and in the dashboard (tucks away to a handle, pin it, 7 apps, edit with a tick list)
-- Games: edit your lists
-- Steam: an IKARUS button on every game
-- A desktop lyrics panel beside the island
-- Setup: IKARUS Fetch (fastfetch) as a choice
+- The Magic Dock shows again (bottom edge and Win + X)
+- Two dock settings that were lost in 1.1 are back
+- Setup installs the tools it needs (kdialog and zstd) by itself, before the licence
+- The text licence no longer opens in a pager
+- Double-clicking Setup reopens it in a terminal when something is missing (fixes Garuda Linux)
 
-**Changed**
+</details>
+
+<details><summary><b>Bug fixes</b> · 1</summary>
+
+- Wallpapers no longer freeze
+
+</details>
+
+<details><summary><b>Changed</b> · 5</summary>
 
 - A full liquid-glass dashboard with depth
 - The mic and call keys are glass orbs with refraction
@@ -1022,160 +917,81 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Setup: everything ticked by default, and themes reach every version of an app
 - The desktop clock is centred on every screen
 
-**Bugs fixed**
+</details>
 
-- Wallpapers no longer freeze
+<details><summary><b>Updates &amp; hotfixes</b> · 2</summary>
 
-### 1.1 fix — Magic Dock shows again · 7 Nov 2026
+- **1.1 fix** — Magic Dock shows again · 7 Nov 2026
+- **1.1 fix 2** — Setup fixes for more Linux distros · 7 Nov 2026
 
-**Bugs fixed**
-
-- The Magic Dock shows again (bottom edge and Win + X)
-- Two dock settings that were lost in 1.1 are back
-
-### 1.1 fix 2 — Setup fixes for more Linux distros · 7 Nov 2026
-
-**Bugs fixed**
-
-- Setup installs the tools it needs (kdialog and zstd) by itself, before the licence
-- The text licence no longer opens in a pager
-- Double-clicking Setup reopens it in a terminal when something is missing (fixes Garuda Linux)
+</details>
 
 ## IKARUS 1.0 — Welcome back & the Ultron voice
 
-*7 Nov 2026*
+*7 Nov 2026 · 10 updates and hotfixes since*
 
-### 1.0 (release) — Welcome back & the Ultron voice · 7 Nov 2026
-
-**Highlights**
+**The big things**
 
 - A welcome-back greeting on the island when you come back to the PC
 - An unlock sound
 - An away card on the lock screen
 - The Ultron voice for IKARUS
+- An IKARUS AI page
+- **IKARUS Opus** — Claude as IKARUS's brain, with no chat logs kept
+- Live captions
+- Desktop clips (GPU Screen Recorder)
+- **A daily recap** — ask "what did I do today"
+- Easter eggs
+- Talk to IKARUS from Gaming Mode (Decky)
+- Notes on the few things you switch on once yourself
+- **Barge-in** — talk over IKARUS to interrupt it
+- A warning when the mic hears nothing
+- The orb and live voice on the IKARUS page
+- **Heat guard** — heavy jobs pause at 90 °C and the local AI waits when the PC is too hot
+- The Magic Dock (Win + X), in place of the dashboard's app strip
+- Reply to WhatsApp and phone messages from the island (KDE Connect)
+- Tap a lyric to jump to it, plus controls to pick the lyrics' screen and nudge them
+- **Games** — a hidden-games view, a case-to-disc-to-player animation and new sounds
+- **Setup** — choose what IKARUS may change and keep your own setups, Wave:3 mute sync and an optional WhatsApp app
+- **The Magic Dock in the big dashboard, with an edit mode** — drag to move, × removes, + adds any app (Settings: Show in the dashboard)
+- **Steam** — an IKARUS button on every game page (custom art, non-Steam and running games too) with a pop-over IKARUS DB card
+- **Setup** — IKARUS Fetch (fastfetch) as a choice
+- **Games** — edit your lists: show or hide any list, Reset, rename / reorder / delete your collections, and pick a collection's games with ticks
 
-**New**
-
-- A welcome-back greeting on the island when you come back to the PC
-- An unlock sound
-- An away card on the lock screen
-- The Ultron voice for IKARUS
-
-**Changed**
-
-- New versions are released by hand, only once they're ready
-
-### 1.0 fix — Fresh-PC fixes · 7 Nov 2026
-
-**Changed**
+<details><summary><b>Hotfixes</b> · 8</summary>
 
 - IKARUS's code asks AI coding tools to keep out
-
-**Bugs fixed**
-
 - On a fresh PC, links into your home folder point to the right place
 - Steam Workshop and personal videos are no longer packed into Setup
 - The IKARUS sounds are installed
 - Wallpapers repair themselves
 - The panel colour preset is included
 - Missing IKARUS tool links are added
-
-### 1.0 update — The IKARUS AI page, Opus & clips · 7 Nov 2026
-
-**Highlights**
-
-- An IKARUS AI page
-- IKARUS Opus: Claude as IKARUS's brain, with no chat logs kept
-- Live captions
-- Desktop clips (GPU Screen Recorder)
-- A daily recap: ask "what did I do today"
-- Easter eggs
-- Talk to IKARUS from Gaming Mode (Decky)
-- Notes on the few things you switch on once yourself
-
-**New**
-
-- An IKARUS AI page
-- IKARUS Opus: Claude as IKARUS's brain, with no chat logs kept
-- Live captions
-- Desktop clips (GPU Screen Recorder)
-- A daily recap: ask "what did I do today"
-- Easter eggs
-- Talk to IKARUS from Gaming Mode (Decky)
-- Notes on the few things you switch on once yourself
-
-**Changed**
-
-- A faster brain that is honest about what it did
-
-### 1.0 fix 2 — Desktop clips work after Setup · 7 Nov 2026
-
-**Bugs fixed**
-
 - Setup installs GPU Screen Recorder, so desktop clips work straight away
 
-### 1.0 update 2 — Talk over IKARUS · 7 Nov 2026
+</details>
 
-**Highlights**
-
-- Barge-in: talk over IKARUS to interrupt it
-- A warning when the mic hears nothing
-- The orb and live voice on the IKARUS page
-
-**New**
-
-- Barge-in: talk over IKARUS to interrupt it
-- A warning when the mic hears nothing
-- The orb and live voice on the IKARUS page
-
-**Changed**
-
-- The dashboard rail is centred
-
-**Bugs fixed**
+<details><summary><b>Bug fixes</b> · 9</summary>
 
 - The away time is correct
-
-### 1.0 update 3 — Heat guard & tidier reminders · 7 Nov 2026
-
-**Highlights**
-
-- Heat guard: heavy jobs pause at 90 °C and the local AI waits when the PC is too hot
-
-**New**
-
-- Heat guard: heavy jobs pause at 90 °C and the local AI waits when the PC is too hot
-
-**Changed**
-
-- Reminders and timers grow out of the island and remove themselves once they're done
-- Pop-ups stay up for as long as it takes to read them, plus 2 seconds
-
-**Bugs fixed**
-
 - The weather card
 - Voice fixes
+- Typing in Spotlight
+- Pop-ups never get stuck
+- Wallpapers no longer freeze: they only pause under a maximised or full-screen window
+- Settings › Scenes no longer crashes
+- No wrongly tinted strip at the bottom of the dashboard
+- The mic button is back on real glass with refraction (no jagged ring)
 
-### 1.0 update 4 — The Magic Dock arrives · 7 Nov 2026
+</details>
 
-**Highlights**
+<details><summary><b>Changed</b> · 24</summary>
 
-- The Magic Dock (Win + X), in place of the dashboard's app strip
-- Reply to WhatsApp and phone messages from the island (KDE Connect)
-- Tap a lyric to jump to it, plus controls to pick the lyrics' screen and nudge them
-- Games: a hidden-games view, a case-to-disc-to-player animation and new sounds
-- Setup: choose what IKARUS may change and keep your own setups, Wave:3 mute sync and an optional WhatsApp app
-
-**New**
-
-- The Magic Dock (Win + X), in place of the dashboard's app strip
-- Reply to WhatsApp and phone messages from the island (KDE Connect)
-- Tap a lyric to jump to it, plus controls to pick the lyrics' screen and nudge them
-- Games: a hidden-games view, a case-to-disc-to-player animation and new sounds
-- Setup: choose what IKARUS may change and keep your own setups, Wave:3 mute sync and an optional WhatsApp app
-
-**Changed**
-
+- New versions are released by hand, only once they're ready
+- A faster brain that is honest about what it did
+- The dashboard rail is centred
+- Reminders and timers grow out of the island and remove themselves once they're done
+- Pop-ups stay up for as long as it takes to read them, plus 2 seconds
 - Every IKARUS screen and themed app follows your theme tint: dashboard, island card, Settings, Spotify, Konsole, Prism Launcher and kitty
 - Spotify starts 2× faster and the dashboard opens 2-4× faster
 - Spotlight has an appear animation
@@ -1183,106 +999,57 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Wallpapers pause behind windows and never load black
 - The shareable build leaves out Spotify account data and Discord IDs
 - Night Light is removed
-
-**Bugs fixed**
-
-- Typing in Spotlight
-- Pop-ups never get stuck
-
-### 1.0 update 5 — Magic Dock in the dashboard · 7 Nov 2026
-
-**Highlights**
-
-- The Magic Dock in the big dashboard, with an edit mode: drag to move, × removes, + adds any app (Settings: Show in the dashboard)
-- Steam: an IKARUS button on every game page (custom art, non-Steam and running games too) with a pop-over IKARUS DB card
-
-**New**
-
-- The Magic Dock in the big dashboard, with an edit mode: drag to move, × removes, + adds any app (Settings: Show in the dashboard)
-- Steam: an IKARUS button on every game page (custom art, non-Steam and running games too) with a pop-over IKARUS DB card
-
-**Changed**
-
 - The mic button and every island call key are liquid-glass orbs
 - The KDE Control Station is IKARUS liquid glass and follows the theme tint
 - Mixkit wallpapers come by download only in the shareable build
-
-**Bugs fixed**
-
-- Wallpapers no longer freeze: they only pause under a maximised or full-screen window
-
-### 1.0 update 6 — A floating dock & Setup choices · 7 Nov 2026
-
-**Highlights**
-
-- Setup: IKARUS Fetch (fastfetch) as a choice
-
-**New**
-
-- Setup: IKARUS Fetch (fastfetch) as a choice
-
-**Changed**
-
 - The dashboard's Magic Dock floats over the page and tucks away to a handle (hover or tap brings it up, pin keeps it out and makes room), so it never cuts into the cards
 - The desktop lyrics position (screen, up / down / left / right, reset) moved into the Desktop lyrics button
 - Setup: every choice and part ticked by default (fonts, bookmarks, phone, WhatsApp)
 - Themes reach every version of an app on the PC: native and Flatpak Vesktop, Discord with Vencord, Equicord, Equibop, native Prism Launcher and native Firefox
-
-**Bugs fixed**
-
-- Settings › Scenes no longer crashes
-
-### 1.0 update 7 — A full liquid-glass dashboard · 7 Nov 2026
-
-**Changed**
-
 - The dashboard is full liquid glass: a near-clear panel over the blurred wallpaper, with depth on the cards and the rail
 - Dashboard Magic Dock: centred, 7 apps at a time, an app list with ticks and Tick all / Untick all
 - The desktop lyrics controls have their own glass panel beside the island
 - Editing the dock no longer rescans every app (no more short stalls)
-
-**Bugs fixed**
-
-- No wrongly tinted strip at the bottom of the dashboard
-- The mic button is back on real glass with refraction (no jagged ring)
-
-### 1.0 update 8 — Edit your games lists · 7 Nov 2026
-
-**Highlights**
-
-- Games: edit your lists: show or hide any list, Reset, rename / reorder / delete your collections, and pick a collection's games with ticks
-
-**New**
-
-- Games: edit your lists: show or hide any list, Reset, rename / reorder / delete your collections, and pick a collection's games with ticks
-
-**Changed**
-
 - The Magic Dock is wider, so all 7 apps are a comfortable size, with liquid glass in the dashboard too
+
+</details>
+
+<details><summary><b>Updates &amp; hotfixes</b> · 10</summary>
+
+- **1.0 fix** — Fresh-PC fixes · 7 Nov 2026
+- **1.0 update** — The IKARUS AI page, Opus & clips · 7 Nov 2026
+- **1.0 fix 2** — Desktop clips work after Setup · 7 Nov 2026
+- **1.0 update 2** — Talk over IKARUS · 7 Nov 2026
+- **1.0 update 3** — Heat guard & tidier reminders · 7 Nov 2026
+- **1.0 update 4** — The Magic Dock arrives · 7 Nov 2026
+- **1.0 update 5** — Magic Dock in the dashboard · 7 Nov 2026
+- **1.0 update 6** — A floating dock & Setup choices · 7 Nov 2026
+- **1.0 update 7** — A full liquid-glass dashboard · 7 Nov 2026
+- **1.0 update 8** — Edit your games lists · 7 Nov 2026
+
+</details>
 
 ## IKARUS 0.7 — One liquid glass
 
 *6 Nov 2026*
 
-**Highlights**
+**The big things**
 
-- One liquid-glass recipe for every IKARUS app: the same glass, hover and press everywhere
-- IKARUS Music lives inside the dashboard: the Music section is the whole app
+- **One liquid-glass recipe for every IKARUS app** — the same glass, hover and press everywhere
+- **IKARUS Music lives inside the dashboard** — the Music section is the whole app
 - The island's search orb morphs into Spotlight, and its tabs slide with a liquid blob
-- Dashboard: a hero Home, a sliding rail, Control Centre and three looks to pick from
-- Your whole game library: every game you own on Steam (family and uninstalled too), GOG, Epic, Amazon, Minecraft launchers and non-Steam games
-- Charging shows everywhere: the Deck, controllers, your phone and Bluetooth devices
+- **Dashboard** — a hero Home, a sliding rail, Control Centre and three looks to pick from
+- **Your whole game library** — every game you own on Steam (family and uninstalled too), GOG, Epic, Amazon, Minecraft launchers and non-Steam games
+- **Charging shows everywhere** — the Deck, controllers, your phone and Bluetooth devices
 
-**New**
+<details><summary><b>Bug fixes</b> · 2</summary>
 
-- One liquid-glass recipe for every IKARUS app: the same glass, hover and press everywhere
-- IKARUS Music lives inside the dashboard: the Music section is the whole app
-- The island's search orb morphs into Spotlight, and its tabs slide with a liquid blob
-- Dashboard: a hero Home, a sliding rail, Control Centre and three looks to pick from
-- Your whole game library: every game you own on Steam (family and uninstalled too), GOG, Epic, Amazon, Minecraft launchers and non-Steam games
-- Charging shows everywhere: the Deck, controllers, your phone and Bluetooth devices
+- No more big empty gap above Home when the dashboard opens from the island card
+- The notification server comes back by itself after a quick island restart
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 7</summary>
 
 - IKARUS only wakes when "IKARUS" is the first word — room chatter no longer opens it — and "close", "go away", "that's all" close it at once
 - IKARUS never pretends: it never says it did something unless it really did
@@ -1292,85 +1059,68 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Mic mute stays in sync everywhere (the mic button, the card, the call row and shortcuts)
 - Lighter: the call visualiser only redraws when its bars move, files are closed right after reading
 
-**Bugs fixed**
-
-- No more big empty gap above Home when the dashboard opens from the island card
-- The notification server comes back by itself after a quick island restart
+</details>
 
 ## IKARUS 0.6 — Dashboard, Games and IKARUS Music
 
 *5 Nov 2026*
 
-**Highlights**
+**The big things**
 
-- The dashboard grows up: a side rail, cards you can arrange, an Edit mode, its own search, an app dock and a System section
-- Games: every game from Steam, GOG, Epic and Minecraft modpacks, with HowLongToBeat, ProtonDB and player stats — and a game shelf with a CD player
-- IKARUS Music: an offline FLAC player with vinyl, CD, turntable, pill and jukebox modes
+- **The dashboard grows up** — a side rail, cards you can arrange, an Edit mode, its own search, an app dock and a System section
+- **Games** — every game from Steam, GOG, Epic and Minecraft modpacks, with HowLongToBeat, ProtonDB and player stats — and a game shelf with a CD player
+- **IKARUS Music** — an offline FLAC player with vinyl, CD, turntable, pill and jukebox modes
 - Connect, sticky notes and pinned pictures on your desktop, reminder times and timers
-- Wallpapers: your own, Wallpaper Engine videos and more to download — smoothed to 60 fps
+- **Wallpapers** — your own, Wallpaper Engine videos and more to download — smoothed to 60 fps
 - Shopping with a store index, a whiteboard, a webcam card and IKARUS vision
-- IKARUS for Decky: a Gaming Mode quick-access panel
-- Game presence: the island shows the game you're playing and what you're doing in it
+- **IKARUS for Decky** — a Gaming Mode quick-access panel
+- **Game presence** — the island shows the game you're playing and what you're doing in it
 - One shortcut map for every IKARUS key, rebindable in Settings
 - The IKARUS licence, with your copy checked as authentic
 
-**New**
+<details><summary><b>Bug fixes</b> · 3</summary>
 
-- The dashboard grows up: a side rail, cards you can arrange, an Edit mode, its own search, an app dock and a System section
-- Games: every game from Steam, GOG, Epic and Minecraft modpacks, with HowLongToBeat, ProtonDB and player stats — and a game shelf with a CD player
-- IKARUS Music: an offline FLAC player with vinyl, CD, turntable, pill and jukebox modes
-- Connect, sticky notes and pinned pictures on your desktop, reminder times and timers
-- Wallpapers: your own, Wallpaper Engine videos and more to download — smoothed to 60 fps
-- Shopping with a store index, a whiteboard, a webcam card and IKARUS vision
-- IKARUS for Decky: a Gaming Mode quick-access panel
-- Game presence: the island shows the game you're playing and what you're doing in it
-- One shortcut map for every IKARUS key, rebindable in Settings
-- The IKARUS licence, with your copy checked as authentic
+- The Claude usage numbers no longer freeze
+- The mic chip no longer sits in the small island all the time
+- The desktop no longer stutters and freezes
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 4</summary>
 
 - The whole dashboard works with a controller
 - The lock screen shows the album, your next reminder and the weather
 - The orb feels alive: it leans toward your pointer, splashes when you tap it and drips while idle
 - The dashboard frees covers and pictures when it closes
 
-**Bugs fixed**
-
-- The Claude usage numbers no longer freeze
-- The mic chip no longer sits in the small island all the time
-- The desktop no longer stutters and freezes
+</details>
 
 ## IKARUS 0.5 — IKARUS AI, the orb and the first installer
 
 *4 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - IKARUS AI with its own voice (the Ultron voice) and a wake word that understands how people really say "IKARUS"
-- The orb: a liquid that thinks, speaks and reflects the room
+- **The orb** — a liquid that thinks, speaks and reflects the room
 - Ask IKARUS to play a song on Spotify, write notes, set reminders and keep lists
-- The IKARUS installer: the whole setup copied 1:1 to another PC
-- Calls on the island: round buttons, deafen, a live call visualiser
+- **The IKARUS installer** — the whole setup copied 1:1 to another PC
+- **Calls on the island** — round buttons, deafen, a live call visualiser
 - Pair your phone over wireless debugging, right from the island
-- Controllers: a connect pop-up, and hold L4 + R4 on the Deck for the big island
-- Smart speakers: automatic tuning for the Pebble V3
+- **Controllers** — a connect pop-up, and hold L4 + R4 on the Deck for the big island
+- **Smart speakers** — automatic tuning for the Pebble V3
 - Lyrics with a word wave and interlude dots, word-timed for any player
 - Pin the island so it stays down, with its own glass chip beside it
 
-**New**
+<details><summary><b>Bug fixes</b> · 3</summary>
 
-- IKARUS AI with its own voice (the Ultron voice) and a wake word that understands how people really say "IKARUS"
-- The orb: a liquid that thinks, speaks and reflects the room
-- Ask IKARUS to play a song on Spotify, write notes, set reminders and keep lists
-- The IKARUS installer: the whole setup copied 1:1 to another PC
-- Calls on the island: round buttons, deafen, a live call visualiser
-- Pair your phone over wireless debugging, right from the island
-- Controllers: a connect pop-up, and hold L4 + R4 on the Deck for the big island
-- Smart speakers: automatic tuning for the Pebble V3
-- Lyrics with a word wave and interlude dots, word-timed for any player
-- Pin the island so it stays down, with its own glass chip beside it
+- The desktop no longer goes black
+- The volume slider and its sounds are smooth instead of jittery
+- The on-screen keyboard is no longer laggy
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 5</summary>
 
 - IKARUS AI answers three times faster, and the voice speaks without gaps
 - Accurate CPU readings and real battery watts on the Deck
@@ -1378,93 +1128,76 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Media: instant player swaps, and a video steps aside for your music
 - A big sync and bug-fixing pass across everything
 
-**Bugs fixed**
-
-- The desktop no longer goes black
-- The volume slider and its sounds are smooth instead of jittery
-- The on-screen keyboard is no longer laggy
+</details>
 
 ## IKARUS 0.4 — Dashboard mode and the voice
 
 *3 Nov 2026*
 
-**Highlights**
+**The big things**
 
-- Dashboard mode: everything at a glance on one big screen
-- Voice dictation that does things: say "IKARUS …" and it acts
+- **Dashboard mode** — everything at a glance on one big screen
+- **Voice dictation that does things** — say "IKARUS …" and it acts
 - Picking up a call pauses your video
 
-**New**
+<details><summary><b>Bug fixes</b> · 1</summary>
 
-- Dashboard mode: everything at a glance on one big screen
-- Voice dictation that does things: say "IKARUS …" and it acts
-- Picking up a call pauses your video
+- Your browser bookmarks were brought back
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 2</summary>
 
 - Everything can be switched on and off
 - Desktop lyrics: move them to your main screen, up or down from the Layout tab
 
-**Bugs fixed**
-
-- Your browser bookmarks were brought back
+</details>
 
 ## IKARUS 0.3 — The Dynamic Island
 
 *2 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - Notifications on the Dynamic Island
 - A new IKARUS splash screen
-- Two themes: light and dark
+- **Two themes** — light and dark
 - An AI button on the island
 
-**New**
-
-- Notifications on the Dynamic Island
-- A new IKARUS splash screen
-- Two themes: light and dark
-- An AI button on the island
-
-**Changed**
+<details><summary><b>Changed</b> · 3</summary>
 
 - Faster: work that can't be seen is skipped
 - The island and its buttons are sized right, every button the same shape
 - Smart home controls tucked away until you need them, and everything modular and customisable
 
+</details>
+
 ## IKARUS 0.2 — IKARUS Fetch and a tidy KDE
 
 *1 Nov 2026*
 
-**Highlights**
+**The big things**
 
 - The Dynamic Island arrives on the desktop (built on Lost Island by Marco Zorn, MIT)
 - New KDE extensions and widgets, installed and organised
 
-**New**
+<details><summary><b>Bug fixes</b> · 1</summary>
 
-- The Dynamic Island arrives on the desktop (built on Lost Island by Marco Zorn, MIT)
-- New KDE extensions and widgets, installed and organised
+- Duplicate apps and the extra system monitor were removed
 
-**Changed**
+</details>
+
+<details><summary><b>Changed</b> · 1</summary>
 
 - IKARUS Fetch, the terminal greeting, made better with its own widget
 
-**Bugs fixed**
-
-- Duplicate apps and the extra system monitor were removed
+</details>
 
 ## IKARUS 0.1 — The glass desktop
 
 *18 Oct 2026*
 
-**Highlights**
-
-- Liquid glass for the whole KDE desktop (built on kwin-effects-glass, GPL-3.0)
-- The IKARUS logo (19 Oct) and a dark cursor theme
-
-**New**
+**The big things**
 
 - Liquid glass for the whole KDE desktop (built on kwin-effects-glass, GPL-3.0)
 - The IKARUS logo (19 Oct) and a dark cursor theme

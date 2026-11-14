@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/head-changelog.svg" alt="IKARUS changelog" width="100%"></p>
+
 # IKARUS changelog
 
 Every IKARUS version since the very first, newest first. Each version lists its release and every update and hotfix it got after. IKARUS shows the same list in **What's new** on your PC.
@@ -9,6 +11,8 @@ Every IKARUS version since the very first, newest first. Each version lists its 
 *14 Nov 2026*
 
 The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.
+
+### 2.0 (release) — IKARUS 2.0 · Part 1 · 14 Nov 2026
 
 **Highlights**
 
@@ -304,6 +308,14 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - Personal data never ships: the memory database, the brain vault, LocalSend's private key, router-port records and every server address you type are kept out of the public build by checked lists, with tests that fail if one is missing
 - A brain test bench: 62 real IKARUS requests (tool calls, chat and trick questions that catch made-up actions) that score any local brain on accuracy and speed — it only runs while the PC is locked, cool and free, and stops at 90 °C
 - Slow network code is loaded only when it's first needed, not while IKARUS starts (the AI part loads in 50 ms instead of 78 ms)
+
+### 2.0 fix — Welcome to 2.0 Beta + a black and blue GitHub page · 14 Nov 2026
+
+**Bugs fixed**
+
+- The Welcome to IKARUS 2.0 screen now says the version you're really on — "Welcome to IKARUS 2.0 Beta" — and it shows on your PC the first time IKARUS starts on 2.0
+- Four of 2.0's speed numbers in What's new didn't say how they were measured — now every measured number does
+- IKARUS's GitHub page looked off: it's black and blue now — one row of keys (Download, Install guide, Changelog, Report a bug, Request a feature), a 3-step install card, IKARUS 2.0 Beta by the numbers, a map of everything inside and short What's new lines
 
 ## IKARUS 1.9.2 — Music revamp, Keys & a dock you can shape
 

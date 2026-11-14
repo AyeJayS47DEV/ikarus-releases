@@ -1,17 +1,30 @@
-name: Idea
+name: Feature request
 description: Something IKARUS should do
-title: "Idea: "
-labels: [enhancement]
+title: "[Feature] "
+labels: [feature request]
 body:
+  - type: markdown
+    attributes:
+      value: "Tell us your idea! In IKARUS: the dashboard › Help › Request a feature does the same."
   - type: textarea
     id: idea
     attributes:
-      label: What would you like?
-      description: Describe it the way you'd tell a friend
+      label: "What would you like?"
+      description: "Describe it the way you'd tell a friend"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why would it help you?
-      description: Optional
+      label: "Why would it help you?"
+      description: "Optional"
+  - type: input
+    id: version
+    attributes:
+      label: "IKARUS version and PC"
+      description: "Optional"
+  - type: input
+    id: from
+    attributes:
+      label: "Your name"
+      description: "Optional — empty = anonymous"

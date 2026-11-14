@@ -8,7 +8,7 @@ Every IKARUS version since the very first, newest first: the big things on top, 
 
 ## IKARUS 2.0 Beta 2 — Part 1
 
-*14 Nov 2026 · 2 updates and hotfixes since*
+*14 Nov 2026 · 3 updates and hotfixes since*
 
 The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.
 
@@ -56,7 +56,7 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 
 </details>
 
-<details><summary><b>Bug fixes</b> · 26</summary>
+<details><summary><b>Bug fixes</b> · 27</summary>
 
 - What's new no longer mentions six lyric styles — since 1.9 the lyrics have one IKARUS look
 - Magic Dock: with several windows of one app, the window list no longer closes the moment you move onto it (and the dock no longer jumps around under it)
@@ -84,10 +84,11 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - An older brain vault gets the new look even while Obsidian has another vault open
 - Messages and Feeds have their one-line description in Add a card
 - What's new was missing three things 2.0 brought — the "what changed since your version" timeline, the one text scale and the plain-words Settings — they're listed now
+- After a choice in Setup (like "Let me choose") the next screen could open behind the terminal, so Setup looked like it had vanished — every screen now comes up in front
 
 </details>
 
-<details><summary><b>Changed</b> · 20</summary>
+<details><summary><b>Changed</b> · 21</summary>
 
 - Gaming Mode's IKARUS look fits every screen: the Steam menu and Quick Access keep their size at 1280 × 800 and on a docked screen (their glass can't stick out past them), and the in-game panels, the settings list and the tab bar follow your theme colour (Light Glass gets dark grey glass under Steam's white text)
 - One motion everywhere: the Calm motion and Reduce motion settings are gone — the island, dashboard, games shelf, tour, Spotlight and IKARUS Settings all move the same way. KDE's own Animation speed › Instant still turns movement off. The orb's Liquid motion is now Lively or Wild (a saved Calm becomes Lively), and the battery saver no longer slows the orb
@@ -109,6 +110,7 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 - The pin, search and key buttons beside the island now join it as one piece instead of floating next to it
 - Report a bug and Request a feature are now two keys in the dashboard's Help (and in Settings › System › Help). Each opens its own GitHub form with every box already filled in and the right label (bug or feature request), and the dashboard steps aside so you can see it. You still read every word before you press Submit
 - The brain vault opens on "IKARUS Brain", the centre of the graph, whatever look your desktop has
+- IKARUS Setup is black and blue — near-black glass with a soft blue light, blue switches and step dots, the main key glowing IKARUS blue, and a blue [ IKARUS ] tag in the terminal
 
 </details>
 
@@ -315,10 +317,11 @@ The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARU
 
 </details>
 
-<details><summary><b>Updates &amp; hotfixes</b> · 2</summary>
+<details><summary><b>Updates &amp; hotfixes</b> · 3</summary>
 
 - **2.0 fix** — Welcome to 2.0 Beta + a black and blue GitHub page · 14 Nov 2026
 - **2.0 update** — Beta 2: a tidy What's new, updates found by themselves, a brain that looks like one · 14 Nov 2026
+- **2.0 update 2** — Setup in black and blue, every screen in front · 14 Nov 2026
 
 </details>
 

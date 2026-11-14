@@ -1,0 +1,149 @@
+IKARUS END USER LICENCE AGREEMENT
+
+Version 1.0, 5 November 2026
+Copyright (c) 2026 AyeJayS47 · IKARUS Software. All rights reserved.
+
+Please read this agreement carefully. It is a legal agreement between you and AyeJayS47, trading as
+IKARUS Software ("we", "us"). By installing, copying or using IKARUS you agree to it. If you do not agree,
+do not install or use IKARUS.
+
+
+1. WHAT THIS AGREEMENT COVERS
+
+1.1 "IKARUS" means the IKARUS desktop software supplied to you in the public installer
+    (IKARUS-Setup-Public.run): its programs, scripts, island, dashboard, apps, themes, artwork, icons,
+    sounds, configuration, documentation and any updates we supply, but not the Third-Party Components.
+
+1.2 "Third-Party Components" means the open-source and other third-party software, themes, fonts, icons
+    and other material listed in THIRD-PARTY-NOTICES.txt, and anything IKARUS downloads from a third party
+    while it installs or runs.
+
+
+2. YOUR LICENCE
+
+2.1 We grant you a personal, non-exclusive, non-transferable, revocable licence to install and use IKARUS
+    on computers that you own or control, for your own personal, non-commercial use.
+
+2.2 IKARUS is licensed, not sold. We, and our licensors, keep all rights, title and interest in IKARUS,
+    including all copyright and other intellectual property rights. Any right not expressly granted to
+    you in this agreement is reserved.
+
+2.3 You may change IKARUS's settings, themes and preferences using its own settings screens and
+    configuration files, for your own use.
+
+
+3. WHAT YOU MUST NOT DO
+
+Except where this agreement or the law expressly allows it, you must not, and must not help anyone else to:
+
+  (a) copy IKARUS, other than the copies made automatically when you install and run it;
+  (b) sell, rent, lease, lend, sublicense, distribute, publish, share or otherwise make IKARUS or the
+      installer available to anyone else, including by uploading it to any website, file-sharing service
+      or repository;
+  (c) use IKARUS for any commercial purpose, including in a business, as part of a paid service, or
+      bundled with any product;
+  (d) reverse engineer, decompile, disassemble, deobfuscate or otherwise try to reconstruct the source
+      code, structure or design of IKARUS, except to the extent that applicable law expressly gives you
+      that right and it cannot be excluded by agreement;
+  (e) modify, adapt, translate or create derivative works of IKARUS's program code, or rebrand IKARUS or
+      present it as the work of anyone other than AyeJayS47; personal fixes on your own computer that
+      keep every credit and notice in place, and that you never share, are tolerated;
+  (f) remove, change or hide any author credit, copyright notice, licence, trade mark or the "47" marks;
+  (g) remove, bypass or interfere with the installer's signature check or IKARUS's authenticity check;
+  (h) upload, paste, feed or otherwise provide IKARUS, or any part of its code, to any artificial
+      intelligence, large language model or machine-learning tool or service (including chatbots and AI
+      code assistants), whether to analyse, explain, deobfuscate, reproduce, modify or rebrand it, or to
+      train, fine-tune or evaluate any model;
+  (i) use IKARUS in any way that breaks the law.
+
+A copy of IKARUS that has been changed after we signed it identifies itself as modified. That is by design.
+
+
+4. THIRD-PARTY COMPONENTS
+
+4.1 Third-Party Components are licensed to you by their own authors under their own licences, which are
+    listed in THIRD-PARTY-NOTICES.txt and included with each component. Nothing in this agreement limits
+    any right those licences give you.
+
+4.2 In particular, IKARUS Island is built on Lost Island by Marco Zorn. The original Lost Island files and
+    the files marked "based on Lost Island" remain under the MIT licence in IKARUS/lost-island/LICENSE.
+
+4.3 IKARUS can download apps, browser extensions, AI models, voices and wallpapers from third parties
+    (for example Flathub, Mozilla Add-ons, GitHub and Hugging Face) and can use online services such as
+    weather, lyrics and price lookups. Those are provided by their owners under their own terms. We do not
+    control them and are not responsible for them.
+
+
+5. YOUR DATA
+
+The public build of IKARUS has no analytics and does not send your personal data to us. The AI assistant
+runs on your own computer. Features that use an online service contact that service directly.
+
+
+6. CHANGES TO YOUR SYSTEM
+
+IKARUS changes your desktop settings, installs software and can change system settings (some steps ask
+for your administrator password). You are responsible for keeping your own backups before you install it.
+
+
+7. UPDATES
+
+We may, but do not have to, provide updates. This agreement applies to any update we provide, unless the
+update comes with a different agreement.
+
+
+8. NO WARRANTY
+
+IKARUS is provided free of charge, "as is" and "as available". To the fullest extent permitted by law, we
+give no warranty, condition or guarantee of any kind, express or implied, including that IKARUS will be
+free of errors, will work without interruption, or will be fit for any particular purpose.
+
+If you are a consumer, you have legal rights in relation to software that is faulty or not as described.
+Nothing in this agreement affects those rights.
+
+
+9. LIMITATION OF LIABILITY
+
+9.1 Nothing in this agreement limits or excludes our liability for death or personal injury caused by our
+    negligence, for fraud or fraudulent misrepresentation, or for anything else that cannot be limited or
+    excluded by law.
+
+9.2 Subject to 9.1, we are not liable for any loss of data, loss of profit, loss of business or
+    opportunity, or any indirect or consequential loss, however it arises.
+
+9.3 Subject to 9.1, our total liability to you under or in connection with this agreement is limited to
+    the amount you paid for IKARUS, if any.
+
+
+10. TERMINATION
+
+10.1 This agreement lasts until it ends. It ends automatically if you break any of its terms. We may also
+     end it at any time by telling you.
+
+10.2 When it ends you must stop using IKARUS and delete every copy of it that you have. Sections 2.2, 3,
+     8, 9, 11 and 12 continue to apply after it ends.
+
+
+11. GOVERNING LAW
+
+This agreement, and any dispute or claim arising from it, is governed by the law of England and Wales.
+The courts of England and Wales have jurisdiction, except that if you live in Scotland or Northern Ireland
+you may also bring proceedings there, and if you live elsewhere you keep any protection that the law of
+your country gives you and cannot be taken away by agreement.
+
+
+12. GENERAL
+
+12.1 If any part of this agreement is found to be invalid or unenforceable, the rest of it stays in force.
+12.2 If we do not enforce a right straight away, we can still enforce it later.
+12.3 You may not transfer this agreement or your licence to anyone else. We may transfer our rights and
+     obligations under it.
+12.4 This agreement, together with the open-source licences referred to in section 4, is the whole
+     agreement between you and us about IKARUS. The short LICENSE files inside the IKARUS folders are
+     summaries of the same terms. If anything in them conflicts with this agreement, this agreement wins,
+     except for the open-source licences.
+
+
+IKARUS, IKARUS Software and the IKARUS logos are names and marks of AyeJayS47.
+
+IKARUS Software · made by AyeJayS47

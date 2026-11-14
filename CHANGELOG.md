@@ -4,7 +4,7 @@ Every IKARUS version since the very first, newest first. Each version lists its 
 
 [Download the newest](https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest) · [Install guide](INSTALL.md) · [Back to IKARUS](README.md)
 
-## IKARUS 2.0 — IKARUS 2.0 · Part 1
+## IKARUS 2.0 Beta — Part 1
 
 *14 Nov 2026*
 

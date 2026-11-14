@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Install guide
     url: https://github.com/AyeJayS47DEV/ikarus-releases/blob/main/INSTALL.md
     about: How to install and update IKARUS, step by step
+  - name: Changelog
+    url: https://github.com/AyeJayS47DEV/ikarus-releases/blob/main/CHANGELOG.md
+    about: Every change in every version

@@ -4,6 +4,7 @@
 <a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="38"></a>
 <a href="INSTALL.md"><img src="assets/btn-install.svg" alt="Install guide" height="38"></a>
 <a href="CHANGELOG.md"><img src="assets/btn-changelog.svg" alt="Changelog" height="38"></a>
+<br>
 <a href="https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=bug.yml"><img src="assets/btn-bug.svg" alt="Report a bug" height="38"></a>
 <a href="https://github.com/AyeJayS47DEV/ikarus-releases/issues/new?template=idea.yml"><img src="assets/btn-feature.svg" alt="Request a feature" height="38"></a>
 </p>

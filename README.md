@@ -44,7 +44,7 @@ New to Linux or GitHub? The **[install guide](INSTALL.md)** goes one step at a t
 
 *Counted from IKARUS's own files when the installer was built — never typed by hand.*
 
-## What's new in IKARUS 2.0 — IKARUS 2.0 · Part 1
+## What's new in IKARUS 2.0 Beta — Part 1
 
 The biggest IKARUS yet: a calendar, a Magic Dock you can drop anything on, IKARUS Glass in every app, notifications that stack, games that tell you how you played, a smarter memory and its own wake model — and measured faster almost everywhere.
 
@@ -260,42 +260,42 @@ Every change in every version and update: the **[changelog](CHANGELOG.md)**.
 
 <details><summary><b>Earlier versions</b></summary>
 
-**1.9.2** · Music revamp, Keys & a dock you can shape
+**1.9.2 — Music revamp, Keys & a dock you can shape**
 - IKARUS Music, revamped: four clear views — Albums, Artists (new), Songs and Collections (new) — on one IKARUS Glass switch, each with its own sort; an album now flows from one song into the next with no silence (gapless, for real); drag any song onto the island and it plays there
 - Collections: make your own, name them, give each one your own picture as its cover, pin them to the top, keep them in folders and in your own order, add / remove / reorder their songs (drag them, or Move up / down); Spotify songs can sit in them too (add the song Spotify is playing, or search Spotify) and play in Spotify; your old playlists come along by themselves
 - Fullscreen lyrics: the ⛶ key on Now playing or on the dashboard's Lyrics card — with the album or lyrics only, previous / play / next, shuffle, repeat, seek and volume on one glass bar that fades away when you don't touch it; press ⛶ again (or F) for the whole screen; works for IKARUS Music and for Spotify or your browser (a key the player can't do is greyed out); on a controller A plays / pauses, LB / RB skip, Y shuffles, X repeats, B leaves
 - Equaliser (off until you turn it on): a preset or your own 5-band curve for IKARUS Music's songs — or for every app, Spotify included — in Settings › Music › Equaliser or with the EQ key on Now playing
 - One lyric look everywhere — the IKARUS look: the sung words fill letter by letter with a soft glow, the lines around them fade softer, round dots count down the breaks, and in a duet the lead singer sits on the left edge and the second singer on the right edge, found by itself — on the desktop, the dashboard, IKARUS Music, the island card, the small island and the lock screen. The style lists are gone: Settings › Lyrics › Where lyrics show has one switch per place (a place you had switched off stays off)
 
-**1.9** · IKARUS Overhaul · Part 2
+**1.9 — IKARUS Overhaul · Part 2**
 - Three themes — IKARUS Light Glass (clear glass, no tint anywhere), Dark Glass (one dark tint everywhere, title bars too) and Full Black — plus one Global tint colour on top of any of them, all picked in Settings › Look & sound › Theme; your own themes are one small file each and show up there too
 - Day / night: a sun / moon tile in the dashboard's Control Centre (and a switch in Settings) swaps Light Glass and Dark Glass at once and keeps your tint; changing by the clock (sunrise / sunset or your own times) is there too, off until you switch it on
 - The IKARUS orb is remade: clear liquid glass with a thin bright rim (no dark outline) and real liquid inside — blood deep red and thick, slime glowing, venom black and glossy, water clear with moving caustics, prismatic oil as a smooth rainbow slick — with a bright meniscus where it meets the glass; it leans toward your pointer, wobbles when you click it and bounces with IKARUS's voice, and it costs about half as much graphics power as before
 - IKARUS greets you when you log in and every time you unlock: the 5-second intro plays again (IKARUS OS turns into WELCOME BACK, "Good evening, sir", then the wing flies into the island). Any key or click skips it; Settings has a switch for each
 - Edit Magic Dock: right-click the dock or one of its round keys › Edit Magic Dock (or add the pencil Edit key). The dock stays up, every app and key gets a small × to take it off, drag apps and keys to move them, and a glass bar above the dock has Add (a library of live previews: the keys that aren't on, a sun / moon day-night key, your apps), Reset to default and Done (or Esc). The small island's widgets edit the same way: drag one beside the island to move it (past the middle it changes side), × removes it, + opens the same library with live previews, ↺ resets, ✓ is done — the dashboard, the dock and the island now share one edit mode, and every change saves at once
 
-**1.8** · IKARUS Overhaul · Part 1
+**1.8 — IKARUS Overhaul · Part 1**
 - Lyrics that feel sung — each word lights up and its letters rise as it's sung, round dots count down the breaks and in a duet each singer has their own side and colour — on the desktop, the dashboard + IKARUS Music, the island card and the small island (1.9 made them one IKARUS look)
 - The Grand Tour: one guided tour of the Dynamic Island and all of IKARUS OS in four chapters — IKARUS arriving on your desktop, the island, every part of IKARUS OS shown for real, and the numbers
 - Three layouts for the dashboard's Home, switched live with a smooth glide: Orb first (the new default — IKARUS big in the middle, Now playing and lyrics on the left, the clock and your devices on the right), Tight bento (Now playing across the top, the cards packed under it) and Big hero (a big album and clock scene on top, small cards underneath)
 - Every dashboard page is made of cards now, like Home: IKARUS, Music, Wallpapers, Shopping, Chats and Connect — in Edit drag a card anywhere (the others glide out of the way and it stays in the column you put it in), drag its corner to resize it (it snaps to Small, Medium, Large or Wide, and down to the page's bottom edge), or use its S M L W and ↕ keys, fold it to its title, or hide it with × and bring it back with Add a card
 - Game cases that show their life: the games you play a lot look used — rubbed corners, scuffs along the hinge, fine scratches in the clear sleeve — and cases you haven't touched in months gather a little dust (taking one off the shelf wipes it)
 
-**1.7** · Code revamp
+**1.7 — Code revamp**
 - IKARUS 1.7 — Code revamp begins: IKARUS is being rebuilt as switchable modules, each with its own files, settings and its measured cost (IKARUS Fetch is the first one)
 - A module check before every release, so the IKARUS on your PC and the one in the installer can never drift apart again
 - The whole of IKARUS rebuilt as 34 modules (apps, look, desktop, assets, native): each carries its own files, settings and on / off, and installs the same way on every PC — nothing can drift out of date any more
 - Setup's "What may IKARUS change?" is built from those modules: 12 parts you can keep exactly as they are, and a kept part is left completely alone
 - One-click updates: IKARUS looks for new official builds every 6 hours (never in a game or on a metered connection), shows what's new and installs it for you — checked three ways against the maker's signature
 
-**1.6** · Notch, Pure Black & the new Magic Dock
+**1.6 — Notch, Pure Black & the new Magic Dock**
 - Island: change its size, a notch style, a Bluetooth tab and widgets on the small island
 - IKARUS Pure Black, a solid black theme
 - Dark mode for your apps, everywhere
 - Glass title bars with the outline built in
 - A login screen that matches IKARUS
 
-**1.2** · Pick your apps
+**1.2 — Pick your apps**
 - Setup has its own Apps screen with a tick box for every app (21 of them), including the ones that used to install silently: Spotify, Stremio, the Proton apps, Alpaca, Mission Center…
 
 </details>

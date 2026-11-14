@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="IKARUS 1.9.2">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05060a"/><stop offset="1" stop-color="#10131c"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+    <radialGradient id="glow" cx=".18" cy=".5" r=".35"><stop offset="0" stop-color="#ff9f0a" stop-opacity=".35"/><stop offset="1" stop-color="#ff9f0a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="36" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="36" fill="url(#glow)"/>
+  <rect x="24" y="24" width="1232" height="272" rx="28" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".18"/>
+  <circle cx="232" cy="160" r="78" fill="none" stroke="#ff9f0a" stroke-width="10"/>
+  <circle cx="232" cy="160" r="52" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+  <text x="360" y="178" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="112" font-weight="800" letter-spacing="14">IKARUS</text>
+  <text x="364" y="236" fill="#ffffff" fill-opacity=".72" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30">The quality-of-life overhaul for KDE Plasma · 1.9.2</text>
+  <text x="1232" y="276" text-anchor="end" fill="#ffffff" fill-opacity=".45" font-family="system-ui, sans-serif" font-size="20">made by AyeJayS47 · IKARUS Software</text>
+</svg>

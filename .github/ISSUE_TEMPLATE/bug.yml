@@ -1,34 +1,36 @@
-name: Bug
+name: Bug report
 description: Something in IKARUS broke or looks wrong
-title: "Bug: "
+title: "[Bug] "
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Thanks for helping! Easiest way: IKARUS Settings › System › Help › Report a bug — it fills this in for you. Never paste passwords, e-mail addresses or anything private here: issues are public."
+      value: "Easiest way: in IKARUS open the dashboard › Help › Report a bug (or IKARUS Settings › System › Help) — it fills this in for you. Issues are public: never paste passwords, e-mail addresses or anything private."
   - type: textarea
     id: what
     attributes:
-      label: What happened?
-      description: What did you see, and what did you expect?
+      label: "What happened?"
+      description: "What did you see, and what did you expect?"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: How can we see it too?
-      description: The steps, one per line (optional)
-      placeholder: "1. Open the dashboard\n2. Click …\n3. …"
+      label: "How can we see it too?"
+      description: "The steps, one per line (optional)"
   - type: input
     id: version
     attributes:
-      label: IKARUS version
-      description: IKARUS Settings › System › About (for example 2.0 Beta)
-  - type: dropdown
-    id: pc
+      label: "IKARUS version and PC"
+      description: "IKARUS Settings › System › About (for example IKARUS 2.0 Beta · Steam Deck OLED)"
+  - type: input
+    id: from
     attributes:
-      label: Your PC
-      options:
-        - Steam Deck
-        - Another PC with KDE Plasma 6
-        - Not sure
+      label: "Your name"
+      description: "Optional — empty = anonymous"
+  - type: textarea
+    id: report
+    attributes:
+      label: "IKARUS report"
+      description: "What is working on this PC — IKARUS fills this in, nothing personal (optional)"
+      render: text

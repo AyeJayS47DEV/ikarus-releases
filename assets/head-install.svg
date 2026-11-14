@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-label="Install IKARUS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03050b"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <radialGradient id="aur1" cx=".86" cy="-.05" r=".62"><stop offset="0" stop-color="#0a84ff" stop-opacity=".42"/><stop offset=".55" stop-color="#0040b0" stop-opacity=".12"/><stop offset="1" stop-color="#0040b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aur2" cx=".08" cy="1.05" r=".55"><stop offset="0" stop-color="#5ac8fa" stop-opacity=".20"/><stop offset="1" stop-color="#5ac8fa" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity=".055"/></pattern>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ac8fa" stop-opacity=".55"/><stop offset=".5" stop-color="#0a84ff" stop-opacity=".18"/><stop offset="1" stop-color="#0a84ff" stop-opacity=".08"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd0ff" stop-opacity=".10"/><stop offset="1" stop-color="#0a84ff" stop-opacity=".03"/></linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6ecff"/><stop offset=".45" stop-color="#5ac8fa"/><stop offset="1" stop-color="#0a84ff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="210" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="210" rx="30" fill="url(#aur1)"/>
+  <rect width="1280" height="210" rx="30" fill="url(#aur2)"/>
+  <rect width="1280" height="210" rx="30" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1278" height="208" rx="29" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="112" cy="105" r="46" fill="none" stroke="#5ac8fa" stroke-width="3" stroke-opacity=".85"/>
+  <circle cx="112" cy="105" r="30" fill="#0a84ff" fill-opacity=".85"/><ellipse cx="102" cy="92" rx="13" ry="7" fill="#ffffff" fill-opacity=".45"/>
+  <text x="196" y="112" text-anchor="start" fill="#ffffff" fill-opacity="1.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="58" font-weight="800">Install IKARUS</text>
+  <text x="198" y="152" text-anchor="start" fill="#ffffff" fill-opacity="0.66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="400">One step at a time — about 15 minutes, most of it waiting</text>
+  <text x="1240" y="186" text-anchor="end" fill="#ffffff" fill-opacity="0.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="400" textLength="230" lengthAdjust="spacingAndGlyphs">IKARUS · made by AyeJayS47</text>
+</svg>

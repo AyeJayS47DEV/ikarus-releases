@@ -2,7 +2,7 @@
 
 # Installing IKARUS
 
-About 15 minutes, most of it waiting. You need a PC with **KDE Plasma 6** — a **Steam Deck** (in Desktop Mode) is perfect — and an internet connection.
+You need a PC with **KDE Plasma 6** — a **Steam Deck** (in Desktop Mode) is perfect — and an internet connection. Most of the wait is IKARUS AI downloading its brain and voice.
 
 ## 1. On a Steam Deck: go to Desktop Mode
 
@@ -41,6 +41,15 @@ IKARUS flies out of the boot screen into the **island** at the top of your scree
 ## Updates
 
 IKARUS checks for new versions by itself and tells you. **IKARUS Settings › System › Updates › Update now** installs it — your settings, memories and choices stay. What changed is in **What's new** and in the [changelog](CHANGELOG.md).
+
+## Going back
+
+Setup's **What may IKARUS change?** screen is the way to keep a part of your desktop exactly as it is. After the install:
+
+- Every feature has its own switch, and **Settings › System › Modules** lists them all in one place.
+- Every Settings page has **Reset to default**, and every option a **Default** key.
+- Turn on **Keep restore points** (Settings › System › Restore) and IKARUS keeps dated copies of its settings: open one to see what changed, then Restore.
+- If an update can't start, IKARUS puts the version before back by itself and tells you once.
 
 ## Is it safe?
 

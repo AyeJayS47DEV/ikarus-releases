@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/ikarus-banner.svg" alt="IKARUS OS: A new desktop for KDE Plasma and the Steam Deck, in one glass look." width="100%"></p>
 
 <p align="center">
-<a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="38"></a>
+<a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="36"></a>
 <a href="INSTALL.md"><img src="assets/btn-install.svg" alt="Install guide" height="38"></a>
 <a href="CHANGELOG.md"><img src="assets/btn-changelog.svg" alt="Changelog" height="38"></a>
 </p>

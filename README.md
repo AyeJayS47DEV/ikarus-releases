@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/ikarus-banner.svg" alt="IKARUS OS: A new desktop for KDE Plasma and the Steam Deck, in one glass look." width="100%"></p>
 
 <p align="center">
-<a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="36"></a>
+<a href="https://github.com/AyeJayS47DEV/ikarus-releases/releases/latest"><img src="assets/btn-download.svg" alt="Download IKARUS" height="38"></a>
 <a href="INSTALL.md"><img src="assets/btn-install.svg" alt="Install guide" height="38"></a>
 <a href="CHANGELOG.md"><img src="assets/btn-changelog.svg" alt="Changelog" height="38"></a>
 </p>
@@ -91,7 +91,7 @@ Setup asks first. Every part starts ticked; untick one and IKARUS leaves it exac
 > [!NOTE]
 > - IKARUS changes how KDE Plasma looks and works, and a few parts replace your own setup (they say “replaces”). Setup asks “What may IKARUS change?” first.
 > - It is made for KDE Plasma 6. GNOME and other desktops are not supported.
-> - There is no one-click uninstall yet. To keep part of your desktop as it is, untick it in Setup.
+> - To take IKARUS off again: Settings › System › Updates › Uninstall IKARUS, or run Setup and pick Uninstall (or `ikarus-uninstall` in a terminal). It shows what goes first; your games and your own files stay. To keep part of your desktop as it is, untick it in Setup.
 > - Download IKARUS only from this page. Official builds are signed by AyeJayS47, and Setup labels anything else “unofficial / modified build”.
 > - Start Setup with `bash IKARUS-Setup-Public.run` in Konsole. Double-clicking it or “Open with Konsole” does nothing.
 
@@ -166,7 +166,7 @@ If the island can't start after an update, IKARUS puts the version before back b
 </details>
 <details><summary><b>Can I undo it?</b></summary>
 
-Before you install: untick any part in Setup and it stays yours. Afterwards: switch any feature off in Settings › System › Modules, or use Reset to default. There is no one-click uninstall yet.
+Before you install: untick any part in Setup and it stays yours. Afterwards: switch any feature off in Settings › System › Modules, or use Reset to default. To remove IKARUS completely: Settings › System › Updates › Uninstall IKARUS, or run Setup and pick Uninstall. It shows what goes first; your games and your own files stay.
 
 </details>
 <details><summary><b>Is my download the real one?</b></summary>
@@ -370,15 +370,15 @@ Every feature has its own switch in IKARUS Settings. Open an area to see what is
 
 <details><summary>The numbers as text</summary>
 
-- **259,597** lines of code written for IKARUS
+- **256,763** lines of code written for IKARUS
 - **141** features, each with its own switch
 - **358** options, every one with Default
 - **35** modules
 - **13** UIs in one IKARUS Glass look
 - **57** UI sounds
 - **12** things IKARUS AI can do for you
-- **607 MB** unpacked, everything included
-- **0.39 s** for the encrypted code to start (measured)
+- **380 MB** unpacked, everything included
+- **0.32 s** for the encrypted code to start (measured)
 
 Counted from IKARUS's own files when the installer was built on 29 Nov 2026. Nothing is typed by hand.
 
